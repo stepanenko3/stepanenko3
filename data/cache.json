@@ -4,42 +4,42 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 20398,
-    "contributionsThisYear": 15060,
+    "contributionsTotal": 20399,
+    "contributionsThisYear": 15061,
     "languages": [
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 0.45534572254737987
+        "share": 0.4552702220104414
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.3944510989906152
+        "share": 0.3943856953460984
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06892791076784296
+        "share": 0.06891648188201989
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.03579933936805704
+        "share": 0.03596308030820444
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.035485604620904485
+        "share": 0.0354797207790898
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.00645624956865946
+        "share": 0.006455179062701228
       }
     ],
     "calendar": {
-      "total": 15083,
+      "total": 15084,
       "weeks": [
         [
           {
@@ -2339,7 +2339,7 @@
           {
             "date": "2026-12-21",
             "weekday": 1,
-            "count": 9,
+            "count": 10,
             "level": 1
           }
         ]
@@ -2555,11 +2555,11 @@
   "weather": {
     "emoji": "☁️",
     "description": "overcast",
-    "temp": 3,
-    "feelsLike": 0,
+    "temp": 4,
+    "feelsLike": 2,
     "sunrise": "07:55",
     "sunset": "15:56",
-    "fetchedAt": 1797870270760
+    "fetchedAt": 1797883840895
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2605,8 +2605,8 @@
       "version": "v7.1.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163303,
-      "monthly": 3361,
+      "downloads": 163302,
+      "monthly": 3360,
       "description": "A Laravel Nova info cards.",
       "version": "v1.11.0"
     },
@@ -2623,8 +2623,8 @@
       "version": "v1.2.3"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1193088,
-      "monthly": 33599,
+      "downloads": 1193035,
+      "monthly": 33546,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v4.5.1"
     },
@@ -2641,8 +2641,8 @@
       "version": "v1.1.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 171550,
-      "monthly": 3322,
+      "downloads": 171549,
+      "monthly": 3321,
       "description": "Get OS resources from Laravel",
       "version": "v1.1.1"
     },
@@ -2689,8 +2689,8 @@
       "version": "v0.1.3"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1414022,
-      "monthly": 22288,
+      "downloads": 1414016,
+      "monthly": 22282,
       "description": "Helpers for laravel",
       "version": "v1.3.5"
     },

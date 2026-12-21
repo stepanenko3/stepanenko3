@@ -289,6 +289,7 @@ export const about = [
     { emoji: '👦', text: 'Dad of a son, my favourite project of all' },
     { emoji: '🐶', text: 'Dog dad to a Maltipoo' },
     { emoji: '🏂', text: 'Snowboarding whenever there is snow' },
+    { emoji: '🍕', text: 'Fuelled by pizza and good coffee' },
     { emoji: '🎧', text: 'Coding to techno on', badge: { key: 'Spotify', color: '1ED760', logo: 'spotify' } },
     { emoji: '🔊', text: 'Listening at home on', badge: { key: 'Harman Kardon', color: '000000' } },
     { emoji: '🪙', text: 'Investing in crypto', badge: { key: 'Bitcoin', color: 'F7931A', logo: 'bitcoin' } },

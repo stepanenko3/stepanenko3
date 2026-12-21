@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="452" height="188" viewBox="0 -10 452 188" role="img" aria-label="Laravel Pagination v1.0.4: Great pagination generator for Laravel 171,482 downloads, 7 stars.">
-  <title>Laravel Pagination v1.0.4: Great pagination generator for Laravel 171,482 downloads, 7 stars.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="188" viewBox="0 -10 452 188" role="img" aria-label="Laravel Pagination v1.0.4: Great pagination generator for Laravel 171,446 downloads, 7 stars.">
+  <title>Laravel Pagination v1.0.4: Great pagination generator for Laravel 171,446 downloads, 7 stars.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
@@ -34,7 +34,7 @@
   <text x="83.96800000000002" y="128" class="body" style="font-size:12.5px">downloads</text>
   <text x="420" y="128" text-anchor="end" style="font-size:13px;fill:#4b5563">★ 7</text>
   <rect x="20" y="140" width="400" height="6" rx="3" fill="#ede9fe"/>
-  <clipPath id="fill"><rect x="20" y="140" width="139.2862" height="6" rx="3"/></clipPath>
+  <clipPath id="fill"><rect x="20" y="140" width="139.2874" height="6" rx="3"/></clipPath>
   <g clip-path="url(#fill)">
     <rect x="20" y="140" width="400" height="6" fill="url(#accent)"/>
     <rect x="-50" y="140" width="70" height="6" fill="url(#sheen)">

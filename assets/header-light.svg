@@ -84,6 +84,7 @@
     </g>
   <text x="48" y="236" class="sans footer">Kyiv, Ukraine  ·  10+ years in production  ·  4.2M+ package downloads</text>
 
+  <g>
   <rect x="560" y="40" width="312" height="190" rx="12" fill="#ffffff" stroke="#e4defc"/>
   <text x="576" y="61" class="mono label">cluster · prod</text>
   <text x="858" y="61" text-anchor="end" class="mono label">autoscaling ⟳</text>
@@ -206,4 +207,5 @@
     <text x="862" y="214" text-anchor="end" class="mono metric" opacity="0">6
       <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;1;0" keyTimes="0;0.325;0.575" calcMode="discrete"/>
     </text>
+  </g>
 </svg>

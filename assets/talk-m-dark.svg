@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="332" viewBox="0 0 420 332" role="img" aria-label="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.">
+  <title>Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #a78bfa; }
+      .title { font-size: 17px; font-weight: 700; fill: #f5f3ff; }
+      .body { font-size: 14px; fill: #a9a6c9; }
+      .dim { fill: #8f8cb5; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="331" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <text x="28" y="54" style="font-size:20px;font-weight:800;fill:#f5f3ff">Building something that has to</text><text x="28" y="80" style="font-size:20px;font-weight:800;fill:#f5f3ff">scale?</text>
+  <g><text x="28" y="112" class="body" style="font-size:14.5px">I'm happy to talk architecture, platforms and hard</text><text x="28" y="134" class="body" style="font-size:14.5px">problems. Email or Telegram work best.</text></g>
+
+  <g>
+    <rect x="24" y="160" width="372" height="148" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="42" cy="176" r="4.5" fill="#f87171"/><circle cx="56" cy="176" r="4.5" fill="#fbbf24"/><circle cx="70" cy="176" r="4.5" fill="#34d399"/>
+    <clipPath id="cmd"><rect x="56" y="204" height="22" width="0">
+      <animate attributeName="width" dur="8s" repeatCount="indefinite" values="0;10.06;18.12;26.18;34.24;42.3;50.36;58.42;66.48;74.54;82.6;90.66;98.72;106.78;114.84;122.9;130.96;139.02;147.08;155.14;163.2;171.26;179.32;187.38;195.44;203.5;211.56;219.62;227.68;235.74;243.8;251.86;259.92;267.98;276.04" keyTimes="0;0.0865;0.0929;0.0994;0.1059;0.1124;0.1188;0.1253;0.1318;0.1382;0.1447;0.1512;0.1576;0.1641;0.1706;0.1771;0.1835;0.19;0.1965;0.2029;0.2094;0.2159;0.2224;0.2288;0.2353;0.2418;0.2482;0.2547;0.2612;0.2676;0.2741;0.2806;0.2871;0.2935;0.3" calcMode="discrete"/>
+    </rect></clipPath>
+    <text x="42" y="220" class="mono" style="font-size:13px;fill:#a78bfa">$</text>
+    <g>
+      <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.9;0.96;1"/>
+      <text x="56" y="220" class="mono" clip-path="url(#cmd)" style="font-size:13px;fill:#f5f3ff">ping artem --topic &quot;your platform&quot;</text>
+      <text x="42" y="248" class="mono" opacity="0" style="font-size:12.5px;fill:#22c55e">✓ message delivered<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.42;0.44;1"/></text>
+      <text x="42" y="268" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">→ architecture · platforms · SaaS<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.48;0.5;1"/></text>
+      <text x="42" y="288" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">→ based in Kyiv, Ukraine<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.54;0.56;1"/></text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="1;0" keyTimes="0;0.42" calcMode="discrete"/>
+      <rect y="208" width="7.5" height="16" rx="1.5" fill="#a78bfa">
+        <animate attributeName="x" dur="8s" repeatCount="indefinite" values="57;67.06;75.12;83.18;91.24;99.3;107.36;115.42;123.48;131.54;139.6;147.66;155.72;163.78;171.84;179.9;187.96;196.02;204.08;212.14;220.2;228.26;236.32;244.38;252.44;260.5;268.56;276.62;284.68;292.74;300.8;308.86;316.92;324.98;333.04" keyTimes="0;0.0865;0.0929;0.0994;0.1059;0.1124;0.1188;0.1253;0.1318;0.1382;0.1447;0.1512;0.1576;0.1641;0.1706;0.1771;0.1835;0.19;0.1965;0.2029;0.2094;0.2159;0.2224;0.2288;0.2353;0.2418;0.2482;0.2547;0.2612;0.2676;0.2741;0.2806;0.2871;0.2935;0.3" calcMode="discrete"/>
+        <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5" calcMode="discrete"/>
+      </rect>
+    </g>
+  </g>
+</svg>

@@ -166,23 +166,30 @@ async function main() {
     }
 
     for (const theme of ['dark', 'light']) {
-        fs.writeFileSync(`./assets/header-${theme}.svg`, renderHeader(headerData, theme));
-        fs.writeFileSync(`./assets/ukraine-${theme}.svg`, renderUkraine({ day: warDay }, theme));
-        fs.writeFileSync(`./assets/layers-${theme}.svg`, renderLayers({ layers: config.layers }, theme));
-        fs.writeFileSync(`./assets/work-${theme}.svg`, renderWork({
+        // Every card has a wide version and a phone version (`-m-`), picked in the
+        // README with a max-width media query.
+        const card = (name, render) => {
+            fs.writeFileSync(`./assets/${name}-${theme}.svg`, render({ narrow: false }));
+            fs.writeFileSync(`./assets/${name}-m-${theme}.svg`, render({ narrow: true }));
+        };
+
+        card('header', o => renderHeader(headerData, theme, o));
+        card('ukraine', o => renderUkraine({ day: warDay }, theme, o));
+        card('layers', o => renderLayers({ layers: config.layers }, theme, o));
+        card('work', o => renderWork({
             building: config.building,
             built: config.builtBefore,
             footnote: '…and plenty more in the same spirit: from internal tools to products with real money flowing through them.',
-        }, theme));
-        fs.writeFileSync(`./assets/stack-${theme}.svg`, renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme));
-        fs.writeFileSync(`./assets/about-${theme}.svg`, renderAbout({ items: config.about }, theme));
-        fs.writeFileSync(`./assets/talk-${theme}.svg`, renderTalk(config.talk, theme));
+        }, theme, o));
+        card('stack', o => renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme, o));
+        card('about', o => renderAbout({ items: config.about }, theme, o));
+        card('talk', o => renderTalk(config.talk, theme, o));
 
         for (const button of buttons) {
             fs.writeFileSync(`./assets/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
         }
         for (const [i, pkg] of topPackages.entries()) {
-            fs.writeFileSync(`./assets/pkg-${pkg.repo}-${theme}.svg`, renderPackage({
+            card(`pkg-${pkg.repo}`, o => renderPackage({
                 side: i % 2 ? 'right' : 'left',
                 title: pkg.title,
                 description: pkg.rawDescription,
@@ -191,14 +198,14 @@ async function main() {
                 downloads: pkg.downloads,
                 stars: pkg.stars,
                 max: maxDownloads,
-            }, theme));
+            }, theme, o));
         }
 
-        fs.writeFileSync(`./assets/platform-${theme}.svg`, renderPlatform(theme));
-        fs.writeFileSync(`./assets/stats-${theme}.svg`, renderStats({ metrics, languages: github?.languages || [], updated }, theme));
+        card('platform', o => renderPlatform(theme, o));
+        card('stats', o => renderStats({ metrics, languages: github?.languages || [], updated }, theme, o));
 
         if (github?.calendar) {
-            fs.writeFileSync(`./assets/activity-${theme}.svg`, renderActivity(github.calendar, theme));
+            card('activity', o => renderActivity(github.calendar, theme, o));
         }
     }
 

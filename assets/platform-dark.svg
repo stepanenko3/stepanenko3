@@ -147,6 +147,7 @@
     <text x="808" y="297" text-anchor="middle" class="node">Redis</text>
     <text x="808" y="313" text-anchor="middle" class="sub">cache · queues</text>
 
+
   <rect x="322" y="348" width="554" height="34" rx="10" fill="url(#accentSoft)" stroke="#352b70"/>
   <text x="338" y="369" class="zone">observability</text>
   <text x="599" y="369" text-anchor="middle" class="sub">Sentry errors · logs · metrics · alerts from every pod</text>

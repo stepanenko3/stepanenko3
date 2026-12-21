@@ -47,7 +47,7 @@
   </g>
   <g>
     <rect x="24" y="204" width="312" height="78" rx="10" fill="#151033" stroke="#352b70"/>
-    <text x="40" y="242" class="value">20,403</text>
+    <text x="40" y="242" class="value">20,404</text>
     <text x="40" y="266" class="label" style="font-size:11px">contributions</text>
   </g>
   <text x="24" y="314" class="heading">Languages I ship in</text>

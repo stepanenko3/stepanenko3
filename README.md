@@ -18,7 +18,7 @@
 
 I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged.
 
-I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,602** times.
+I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,547** times.
 
 > Good platforms scale on their own, deploy without downtime and are boring to operate. That's the job.
 
@@ -199,7 +199,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 📦 Open source
 
-**4,164,602 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,164,547 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <details open>
 <summary><b>Laravel Nova</b></summary>
@@ -207,8 +207,8 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,193,088 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,025 | 42 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,193,035 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,029 | 42 |
 | **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,303 | 33 |
 | **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,907 | 27 |
 | **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,989 | 13 |
@@ -228,7 +228,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,022 | 7 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,016 | 7 |
 | **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,550 | 7 |
 | **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,455 | 7 |
 | **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,896 | 6 |
@@ -255,10 +255,12 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 🙂 Off the clock
 
-- 🎧 Coding to techno on <img src="https://img.shields.io/badge/-Spotify-1ED760?style=flat-square&amp;logo=spotify&amp;logoColor=black" alt="Spotify" />
-- 🪙 Investing in crypto <img src="https://img.shields.io/badge/-Bitcoin-F7931A?style=flat-square&amp;logo=bitcoin&amp;logoColor=black" alt="Bitcoin" />
+- 👦 Dad of a son, my favourite project of all
 - 🐶 Dog dad to a Maltipoo
-- 👦 Proud dad of a son
+- 🏂 Snowboarding whenever there is snow
+- 🎧 Coding to techno on <img src="https://img.shields.io/badge/-Spotify-1ED760?style=flat-square&amp;logo=spotify&amp;logoColor=black" alt="Spotify" />
+- 🔊 Listening at home on <img src="https://img.shields.io/badge/-Harman_Kardon-000000?style=flat-square" alt="Harman Kardon" />
+- 🪙 Investing in crypto <img src="https://img.shields.io/badge/-Bitcoin-F7931A?style=flat-square&amp;logo=bitcoin&amp;logoColor=black" alt="Bitcoin" />
 - 🚗 Drive an <img src="https://img.shields.io/badge/-Audi-BB0A30?style=flat-square&amp;logo=audi&amp;logoColor=white" alt="Audi" />
 
 ## 📬 Let's talk
@@ -276,7 +278,7 @@ If my packages save you time, you can <a href="https://www.buymeacoffee.com/step
 
 🌫 Right now in Kyiv: **2°C**, feels like -1°C, fog · sunrise 07:55 · sunset 15:56
 
-This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 15:58 EET
+This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 16:00 EET
 
 </sub>
 

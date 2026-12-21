@@ -24,7 +24,10 @@ async function attempt(label, task, fallback) {
     try {
         return await task();
     } catch (error) {
-        console.warn(`⚠ ${label}: ${error.message}${fallback ? ' (using cached data)' : ''}`);
+        const message = `${label}: ${error.message}${fallback ? ' (using cached data)' : ''}`;
+        // In Actions this shows as a yellow warning on the run, so a source that
+        // keeps failing (and leaves old numbers on the page) does not go unnoticed.
+        console.warn(process.env.GITHUB_ACTIONS ? `::warning title=Data source failed::${message}` : `⚠ ${message}`);
         return fallback ?? null;
     }
 }
@@ -89,7 +92,7 @@ async function main() {
             const registry = item.registry || 'packagist';
             const name = item.name || `${me.username}/${item.repo}`;
             const fetcher = registry === 'npm' ? fetchNpm : fetchPackagist;
-            const info = await attempt(`${registry} ${name}`, () => fetcher(name), cache.packages[name]);
+            const info = await attempt(`${registry} ${name}`, () => fetcher(name, cache.packages[name]), cache.packages[name]);
 
             if (info) cache.packages[name] = info;
 
@@ -159,11 +162,6 @@ async function main() {
         ...config.contacts.map((contact, i) => ({ ...contact, slug: contact.label.toLowerCase(), primary: i < 2 })),
         ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
     ];
-
-    // Package cards change with the top list, so clear old ones first.
-    for (const file of fs.readdirSync('./assets')) {
-        if (file.startsWith('pkg-') || file.startsWith('btn-')) fs.unlinkSync(`./assets/${file}`);
-    }
 
     for (const theme of ['dark', 'light']) {
         // Every card has a wide version and a phone version (`-m-`), picked in the
@@ -251,7 +249,19 @@ async function main() {
     };
 
     const template = fs.readFileSync('./main.mustache', 'utf8');
-    fs.writeFileSync('README.md', Mustache.render(template, view));
+    const readme = Mustache.render(template, view);
+    fs.writeFileSync('README.md', readme);
+
+    // Every card the README shows was just rebuilt; anything else in assets/ is
+    // left over (a package that dropped out of the top list, a removed card).
+    // A card is kept while the README links it, so the activity card stays
+    // if GitHub did not send a calendar this time.
+    const linked = new Set([...readme.matchAll(/assets\/([\w.-]+\.svg)/g)].map(m => m[1]));
+    for (const file of fs.readdirSync('./assets')) {
+        if (!linked.has(file)) fs.unlinkSync(`./assets/${file}`);
+    }
+    const missing = [...linked].filter(file => !fs.existsSync(`./assets/${file}`));
+    if (missing.length) throw new Error(`README links cards that were not built: ${missing.join(', ')}`);
 
     fs.mkdirSync('./data', { recursive: true });
     fs.writeFileSync(CACHE, `${JSON.stringify({ github: github ?? cache.github, weather: weather ?? null, packages: cache.packages }, null, 2)}\n`);

@@ -5,7 +5,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: '0 */3 * * *'
+    # Off the top of the hour: GitHub delays or drops many runs scheduled at :00.
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,10 +22,10 @@ jobs:
 
     steps:
       - name: Checkout current repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup NodeJs 22.x
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
           cache: 'npm'
@@ -46,5 +47,11 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Automated publish: $(date -u) ${GITHUB_SHA}"
-          git pull --rebase origin main
-          git push origin main
+          # Someone may push while this runs: replay on top of it (this run's
+          # generated files win) and retry a few times before giving up.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1

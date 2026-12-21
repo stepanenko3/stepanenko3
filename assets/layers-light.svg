@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="468" viewBox="0 0 900 468" role="img" aria-label="What I do, from the business problem to a running system: Product front-ends: Nuxt, Vue, TypeScript, SSR, design systems, Vitest / Playwright. Architecture: Domain-driven design, modular monoliths, event-driven flows, API contracts. High-load backends: Laravel Octane, Horizon queues, Reverb realtime, Redis, tuned PostgreSQL. Multi-tenant SaaS: Tenancy, Stripe billing, roles &amp; permissions, Filament / Nova panels. Kubernetes platforms: Custom operators &amp; CRDs, Helm, Traefik, HPA / KEDA, zero-downtime deploys. Infrastructure: Terraform, AWS, Cloudflare WAF &amp; DNSSEC, backups &amp; PITR, observability.">
+  <title>What I do, from the business problem to a running system: Product front-ends: Nuxt, Vue, TypeScript, SSR, design systems, Vitest / Playwright. Architecture: Domain-driven design, modular monoliths, event-driven flows, API contracts. High-load backends: Laravel Octane, Horizon queues, Reverb realtime, Redis, tuned PostgreSQL. Multi-tenant SaaS: Tenancy, Stripe billing, roles &amp; permissions, Filament / Nova panels. Kubernetes platforms: Custom operators &amp; CRDs, Helm, Traefik, HPA / KEDA, zero-downtime deploys. Infrastructure: Terraform, AWS, Cloudflare WAF &amp; DNSSEC, backups &amp; PITR, observability.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #7c3aed; }
+      .title { font-size: 17px; font-weight: 700; fill: #1e1b4b; }
+      .body { font-size: 14px; fill: #4b5563; }
+      .dim { fill: #5b6170; }
+      .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="467" rx="14" fill="url(#bg)" stroke="#ddd6fe"/>
+
+  <text x="24" y="38" class="kicker">▾ BUSINESS PROBLEM</text>
+  <text x="876" y="38" text-anchor="end" class="kicker" style="fill:#5b6170">I own every layer of the path</text>
+  <line x1="44" y1="46" x2="44" y2="428" stroke="#c4b5fd" stroke-width="2"/>
+  <line x1="44" y1="46" x2="44" y2="428" stroke="url(#accentV)" stroke-width="3" stroke-dasharray="0 2000">
+    <animate attributeName="stroke-dasharray" dur="8.200000000000001s" repeatCount="indefinite"
+      values="0 2000;0 2000;341 2000;341 2000;0 2000" keyTimes="0;0.0488;0.7195;0.97;1"/>
+  </line>
+  <g class="rise" style="animation-delay:0.00s">
+    <rect x="72" y="62" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="62" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.0188;0.0488;0.1688;1"/>
+    </rect>
+    <circle cx="44" cy="87" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="87" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.0188;0.0488;0.1688;1"/>
+    </circle>
+    <line x1="52" y1="87" x2="72" y2="87" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="92.5" class="title" style="font-size:15.5px">Product front-ends</text>
+    <text x="288" y="92" class="body" style="font-size:14.5px">Nuxt · Vue · TypeScript · SSR · design systems · Vitest / Playwright</text>
+  </g>
+  <g class="rise" style="animation-delay:0.06s">
+    <rect x="72" y="122" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="122" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1529;0.1829;0.3029;1"/>
+    </rect>
+    <circle cx="44" cy="147" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="147" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1529;0.1829;0.3029;1"/>
+    </circle>
+    <line x1="52" y1="147" x2="72" y2="147" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="152.5" class="title" style="font-size:15.5px">Architecture</text>
+    <text x="288" y="152" class="body" style="font-size:14.5px">Domain-driven design · modular monoliths · event-driven flows · API contracts</text>
+  </g>
+  <g class="rise" style="animation-delay:0.12s">
+    <rect x="72" y="182" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="182" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2871;0.3171;0.4371;1"/>
+    </rect>
+    <circle cx="44" cy="207" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="207" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2871;0.3171;0.4371;1"/>
+    </circle>
+    <line x1="52" y1="207" x2="72" y2="207" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="212.5" class="title" style="font-size:15.5px">High-load backends</text>
+    <text x="288" y="212" class="body" style="font-size:14.5px">Laravel Octane · Horizon queues · Reverb realtime · Redis · tuned PostgreSQL</text>
+  </g>
+  <g class="rise" style="animation-delay:0.18s">
+    <rect x="72" y="242" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="242" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4212;0.4512;0.5712;1"/>
+    </rect>
+    <circle cx="44" cy="267" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="267" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4212;0.4512;0.5712;1"/>
+    </circle>
+    <line x1="52" y1="267" x2="72" y2="267" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="272.5" class="title" style="font-size:15.5px">Multi-tenant SaaS</text>
+    <text x="288" y="272" class="body" style="font-size:14.5px">Tenancy · Stripe billing · roles &amp; permissions · Filament / Nova panels</text>
+  </g>
+  <g class="rise" style="animation-delay:0.24s">
+    <rect x="72" y="302" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="302" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.5554;0.5854;0.7054;1"/>
+    </rect>
+    <circle cx="44" cy="327" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="327" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.5554;0.5854;0.7054;1"/>
+    </circle>
+    <line x1="52" y1="327" x2="72" y2="327" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="332.5" class="title" style="font-size:15.5px">Kubernetes platforms</text>
+    <text x="288" y="332" class="body" style="font-size:14.5px">Custom operators &amp; CRDs · Helm · Traefik · HPA / KEDA · zero-downtime deploys</text>
+  </g>
+  <g class="rise" style="animation-delay:0.30s">
+    <rect x="72" y="362" width="804" height="50" rx="10" fill="#ffffff" stroke="#e4defc"/>
+    <rect x="72" y="362" width="804" height="50" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6895;0.7195;0.8395;1"/>
+    </rect>
+    <circle cx="44" cy="387" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="44" cy="387" r="6" fill="#7c3aed" opacity="0">
+      <animate attributeName="opacity" dur="8.200000000000001s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6895;0.7195;0.8395;1"/>
+    </circle>
+    <line x1="52" y1="387" x2="72" y2="387" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="392.5" class="title" style="font-size:15.5px">Infrastructure</text>
+    <text x="288" y="392" class="body" style="font-size:14.5px">Terraform · AWS · Cloudflare WAF &amp; DNSSEC · backups &amp; PITR · observability</text>
+  </g>
+  <circle cx="44" cy="87" r="9" fill="#7c3aed" opacity=".35" filter="url(#blur)">
+    <animate attributeName="cy" dur="8.200000000000001s" repeatCount="indefinite" values="87;87;387;387" keyTimes="0;0.0488;0.7195;1"/>
+  </circle>
+  <circle cx="44" cy="87" r="4" fill="#fff">
+    <animate attributeName="cy" dur="8.200000000000001s" repeatCount="indefinite" values="87;87;387;387" keyTimes="0;0.0488;0.7195;1"/>
+  </circle>
+  <text x="24" y="450" class="kicker" style="fill:#22c55e">✓ RUNNING SYSTEM</text>
+  <text x="876" y="450" text-anchor="end" class="kicker" style="fill:#5b6170">scales on its own · deploys without downtime</text>
+</svg>

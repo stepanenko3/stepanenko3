@@ -31,15 +31,19 @@ export const focus = [
     { key: 'Laravel', color: 'FF2D20', logo: 'laravel' },
 ];
 
-// What I do, drawn as the "What I do" card.
-export const capabilities = [
-    { title: 'Architecture', text: 'Domain-driven design, modular monoliths that split into services only when it pays off, event-driven flows and clear API contracts.' },
-    { title: 'Kubernetes platforms', text: 'Custom operators and CRDs, Helm, Traefik, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.' },
-    { title: 'High-load backends', text: 'Laravel Octane, Horizon queues, Redis, tuned PostgreSQL, Typesense / Elasticsearch search and realtime with Reverb.' },
-    { title: 'Reliability & security', text: 'Terraform for AWS and Cloudflare, WAF and DNSSEC, backups with point-in-time recovery, zero-downtime deploys.' },
-    { title: 'Multi-tenant SaaS', text: 'Tenancy, billing with Stripe, roles and permissions, admin panels on Filament and Nova that teams like using.' },
-    { title: 'Product front-ends', text: 'Nuxt, Vue and TypeScript with SSR and design systems, covered by Vitest and Playwright.' },
+// What I do, top to bottom: the layers a request goes through, all of them mine.
+export const layers = [
+    { title: 'Product front-ends', text: 'Nuxt · Vue · TypeScript · SSR · design systems · Vitest / Playwright' },
+    { title: 'Architecture', text: 'Domain-driven design · modular monoliths · event-driven flows · API contracts' },
+    { title: 'High-load backends', text: 'Laravel Octane · Horizon queues · Reverb realtime · Redis · tuned PostgreSQL' },
+    { title: 'Multi-tenant SaaS', text: 'Tenancy · Stripe billing · roles & permissions · Filament / Nova panels' },
+    { title: 'Kubernetes platforms', text: 'Custom operators & CRDs · Helm · Traefik · HPA / KEDA · zero-downtime deploys' },
+    { title: 'Infrastructure', text: 'Terraform · AWS · Cloudflare WAF & DNSSEC · backups & PITR · observability' },
 ];
+
+// Chips that glow in the tech stack card.
+export const highlight = ['Vue.js', 'Nuxt', 'Laravel', 'Claude', 'macOS'];
+
 
 // The "Let's talk" card.
 export const talk = {

@@ -6,7 +6,7 @@ import fs from 'fs';
 import * as config from './config.js';
 import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
 import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
-import { renderAbout, renderButton, renderCapabilities, renderPackage, renderStack, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
+import { renderAbout, renderButton, renderLayers, renderPackage, renderStack, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
 
 const CACHE = './data/cache.json';
 const { me } = config;
@@ -168,13 +168,13 @@ async function main() {
     for (const theme of ['dark', 'light']) {
         fs.writeFileSync(`./assets/header-${theme}.svg`, renderHeader(headerData, theme));
         fs.writeFileSync(`./assets/ukraine-${theme}.svg`, renderUkraine({ day: warDay }, theme));
-        fs.writeFileSync(`./assets/capabilities-${theme}.svg`, renderCapabilities({ items: config.capabilities, practices: config.practices }, theme));
+        fs.writeFileSync(`./assets/layers-${theme}.svg`, renderLayers({ layers: config.layers }, theme));
         fs.writeFileSync(`./assets/work-${theme}.svg`, renderWork({
             building: config.building,
             built: config.builtBefore,
             footnote: '…and plenty more in the same spirit: from internal tools to products with real money flowing through them.',
         }, theme));
-        fs.writeFileSync(`./assets/stack-${theme}.svg`, renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.focus }, theme));
+        fs.writeFileSync(`./assets/stack-${theme}.svg`, renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme));
         fs.writeFileSync(`./assets/about-${theme}.svg`, renderAbout({ items: config.about }, theme));
         fs.writeFileSync(`./assets/talk-${theme}.svg`, renderTalk(config.talk, theme));
 

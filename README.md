@@ -18,7 +18,7 @@
 
 I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged.
 
-I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,541** times.
+I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,547** times.
 
 > Good platforms scale on their own, deploy without downtime and are boring to operate. That's the job.
 
@@ -199,26 +199,26 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 📦 Open source
 
-**4,164,541 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,164,547 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <details open>
 <summary><b>Laravel Nova</b></summary>
 <br/>
 
-| Package | What it does | Latest | Downloads | ★ |
-| :-- | :-- | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** | Run Artisan and shell commands straight from Nova. | [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner) | 1,193,035 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** | Spread one JSON column across many validated Nova fields. | [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json) | 366,025 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** | 15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards) | 163,302 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** | A Laravel Nova tool to manage and keep track of each one of your logs files. | [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool) | 143,907 | 27 |
-| **[Nova Health](https://github.com/stepanenko3/nova-health)** | Health checks of your Laravel app inside Nova. | [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health) | 80,989 | 13 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** | Collapse Nova menu sections by default. | [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed) | 80,094 | 12 |
-| **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** | A file manager tool for Nova. | [`v7.1.1`](https://packagist.org/packages/stepanenko3/nova-filemanager) | 34,696 | 16 |
-| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** | An extended Markdown field based on the native one. | [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown) | 31,557 | 10 |
-| **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** | Nova BooleanGroup advanced field based on native Nova field | [`v1.0.3`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field) | 30,989 | 7 |
-| **[Nova Settings](https://github.com/stepanenko3/nova-settings)** | App settings managed with native Nova fields. | [`v1.1.2`](https://packagist.org/packages/stepanenko3/nova-settings) | 26,766 | 33 |
-| **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** | A Nova field for spatie/laravel-medialibrary. | [`v3.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field) | 18,104 | 18 |
-| **[Nova Image Tags](https://github.com/stepanenko3/nova-image-tags)** | An image tags picker field for Nova. | [`v1.0.2`](https://packagist.org/packages/stepanenko3/nova-image-tags) | 159 | 7 |
+| Package | Downloads | ★ |
+| :-- | --: | --: |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,193,035 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,029 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,303 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,907 | 27 |
+| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,989 | 13 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,094 | 12 |
+| **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v7.1.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,696 | 16 |
+| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,557 | 10 |
+| **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v1.0.3`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Nova BooleanGroup advanced field based on native Nova field | 30,989 | 7 |
+| **[Nova Settings](https://github.com/stepanenko3/nova-settings)** [`v1.1.2`](https://packagist.org/packages/stepanenko3/nova-settings)<br/>App settings managed with native Nova fields. | 26,766 | 33 |
+| **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** [`v3.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field)<br/>A Nova field for spatie/laravel-medialibrary. | 18,104 | 18 |
+| **[Nova Image Tags](https://github.com/stepanenko3/nova-image-tags)** [`v1.0.2`](https://packagist.org/packages/stepanenko3/nova-image-tags)<br/>An image tags picker field for Nova. | 159 | 7 |
 
 </details>
 
@@ -226,18 +226,18 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <summary><b>Laravel</b></summary>
 <br/>
 
-| Package | What it does | Latest | Downloads | ★ |
-| :-- | :-- | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** | A toolbox of everyday helpers for Laravel apps. | [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers) | 1,414,016 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** | Read CPU, RAM and disk usage of the host from Laravel. | [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources) | 171,549 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** | Great pagination generator for Laravel | [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination) | 171,455 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** | Fast and easy-to-use log viewer for your Laravel application | [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer) | 137,896 | 6 |
-| **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** | A convenient way to initialize your application | [`v1.2.3`](https://packagist.org/packages/stepanenko3/laravel-initializer) | 801 | 5 |
-| **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** | Approve or reject any Eloquent model before it goes live. | [`v1.1.0`](https://packagist.org/packages/stepanenko3/laravel-moderation) | 207 | 6 |
-| **[Laravel Version](https://github.com/stepanenko3/laravel-version)** | Take control over your Laravel app version | [`v1.4.3`](https://packagist.org/packages/stepanenko3/laravel-version) | 177 | 5 |
-| **[Laravel Runtime Config](https://github.com/stepanenko3/laravel-runtime-config)** | Runtime config based on collection for Laravel | [`v1.0.1`](https://packagist.org/packages/stepanenko3/laravel-runtime-config) | 163 | 6 |
-| **[Composer Versions Check](https://github.com/stepanenko3/composer-versions-check)** | Checks if packages are up to date to last major versions after update | [`v0.1.3`](https://packagist.org/packages/stepanenko3/composer-versions-check) | 32 | 6 |
-| **[Laravel Favorite](https://github.com/stepanenko3/laravel-favorite)** | Favorite / follow / remember for Eloquent models. | [`1.0.2`](https://packagist.org/packages/stepanenko3/laravel-favorite) | 20 | 5 |
+| Package | Downloads | ★ |
+| :-- | --: | --: |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,016 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,550 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,455 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,896 | 6 |
+| **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>A convenient way to initialize your application | 801 | 5 |
+| **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v1.1.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Approve or reject any Eloquent model before it goes live. | 207 | 6 |
+| **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v1.4.3`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Take control over your Laravel app version | 177 | 5 |
+| **[Laravel Runtime Config](https://github.com/stepanenko3/laravel-runtime-config)** [`v1.0.1`](https://packagist.org/packages/stepanenko3/laravel-runtime-config)<br/>Runtime config based on collection for Laravel | 163 | 6 |
+| **[Composer Versions Check](https://github.com/stepanenko3/composer-versions-check)** [`v0.1.3`](https://packagist.org/packages/stepanenko3/composer-versions-check)<br/>Checks if packages are up to date to last major versions after update | 32 | 6 |
+| **[Laravel Favorite](https://github.com/stepanenko3/laravel-favorite)** [`1.0.2`](https://packagist.org/packages/stepanenko3/laravel-favorite)<br/>Favorite / follow / remember for Eloquent models. | 20 | 5 |
 
 </details>
 
@@ -245,11 +245,11 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <summary><b>JavaScript &amp; TypeScript</b></summary>
 <br/>
 
-| Package | What it does | Latest | Downloads | ★ |
-| :-- | :-- | :-- | --: | --: |
-| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** | A simple drag &amp; drop hierarchical list made as a vue component. | [`3.0.3`](https://www.npmjs.com/package/vue3-nestable) | 96,324 | 14 |
-| **[JS Utils](https://github.com/stepanenko3/js-utils)** | Javascript and Typescript utils | [`1.0.7`](https://www.npmjs.com/package/@stepanenko3/js-utils) | 1,672 | 5 |
-| **[JS Toast](https://github.com/stepanenko3/js-toast)** | Toasts for Javascript and Typescript | [`1.0.1`](https://www.npmjs.com/package/@stepanenko3/js-toast) | 606 | 5 |
+| Package | Downloads | ★ |
+| :-- | --: | --: |
+| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** [`3.0.3`](https://www.npmjs.com/package/vue3-nestable)<br/>A simple drag &amp; drop hierarchical list made as a vue component. | 96,324 | 14 |
+| **[JS Utils](https://github.com/stepanenko3/js-utils)** [`1.0.7`](https://www.npmjs.com/package/@stepanenko3/js-utils)<br/>Javascript and Typescript utils | 1,672 | 5 |
+| **[JS Toast](https://github.com/stepanenko3/js-toast)** [`1.0.1`](https://www.npmjs.com/package/@stepanenko3/js-toast)<br/>Toasts for Javascript and Typescript | 606 | 5 |
 
 </details>
 
@@ -276,7 +276,7 @@ If my packages save you time, you can <a href="https://www.buymeacoffee.com/step
 
 🌫 Right now in Kyiv: **2°C**, feels like -1°C, fog · sunrise 07:55 · sunset 15:56
 
-This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 15:54 EET
+This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 15:57 EET
 
 </sub>
 

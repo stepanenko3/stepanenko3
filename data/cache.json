@@ -4,8 +4,8 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 20391,
-    "contributionsThisYear": 15053,
+    "contributionsTotal": 20392,
+    "contributionsThisYear": 15054,
     "languages": [
       {
         "name": "TypeScript",
@@ -39,7 +39,7 @@
       }
     ],
     "calendar": {
-      "total": 15076,
+      "total": 15077,
       "weeks": [
         [
           {
@@ -2339,7 +2339,7 @@
           {
             "date": "2026-12-21",
             "weekday": 1,
-            "count": 2,
+            "count": 3,
             "level": 1
           }
         ]
@@ -2559,7 +2559,7 @@
     "feelsLike": -1,
     "sunrise": "07:55",
     "sunset": "15:56",
-    "fetchedAt": 1797861636834
+    "fetchedAt": 1797861657427
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2611,8 +2611,8 @@
       "version": "v1.11.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 366029,
-      "monthly": 15473,
+      "downloads": 366025,
+      "monthly": 15469,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v4.1.3"
     },
@@ -2623,8 +2623,8 @@
       "version": "v1.2.3"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1193035,
-      "monthly": 33546,
+      "downloads": 1193088,
+      "monthly": 33599,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v4.5.1"
     },
@@ -2689,8 +2689,8 @@
       "version": "v0.1.3"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1414016,
-      "monthly": 22282,
+      "downloads": 1414022,
+      "monthly": 22288,
       "description": "Helpers for laravel",
       "version": "v1.3.5"
     },

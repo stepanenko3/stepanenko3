@@ -40,67 +40,51 @@
     <text x="66" y="221" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">coding</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.25;0.5"/></text>
     <text x="66" y="221" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">testing</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.75"/></text>
     <text x="66" y="221" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">deploying</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.75"/></text>
-    <line x1="291" y1="231" x2="420" y2="231" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
-    <rect x="295" y="221" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1695;0.2095;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="211;211;221;221;221;211" keyTimes="0;0.1695;0.2095;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="318" y="221" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2068;0.2468;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="211;211;221;221;221;211" keyTimes="0;0.2068;0.2468;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="341" y="221" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2441;0.2841;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="211;211;221;221;221;211" keyTimes="0;0.2441;0.2841;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="364" y="221" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2814;0.3214;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="211;211;221;221;221;211" keyTimes="0;0.2814;0.3214;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="387" y="221" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3186;0.3586;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="211;211;221;221;221;211" keyTimes="0;0.3186;0.3586;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="305" y="209" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3559;0.3959;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="199;199;209;209;209;199" keyTimes="0;0.3559;0.3959;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="328" y="209" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3932;0.4332;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="199;199;209;209;209;199" keyTimes="0;0.3932;0.4332;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="351" y="209" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4305;0.4705;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="199;199;209;209;209;199" keyTimes="0;0.4305;0.4705;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="374" y="209" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4678;0.5078;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="199;199;209;209;209;199" keyTimes="0;0.4678;0.5078;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="397" y="209" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5051;0.5451;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="199;199;209;209;209;199" keyTimes="0;0.5051;0.5451;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="295" y="197" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5424;0.5824;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="187;187;197;197;197;187" keyTimes="0;0.5424;0.5824;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="318" y="197" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5797;0.6197;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="187;187;197;197;197;187" keyTimes="0;0.5797;0.6197;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="341" y="197" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6169;0.6569;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="187;187;197;197;197;187" keyTimes="0;0.6169;0.6569;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="364" y="197" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6542;0.6942;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="187;187;197;197;197;187" keyTimes="0;0.6542;0.6942;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="387" y="197" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6915;0.7315;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="187;187;197;197;197;187" keyTimes="0;0.6915;0.7315;0.8644;0.9407;1"/>
-    </rect>
+    <linearGradient id="wallfade0" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="306" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="wall0" maskUnits="userSpaceOnUse" x="250" y="194" width="170" height="44">
+      <rect x="250" y="194" width="170" height="44" fill="url(#wallfade0)"/>
+    </mask>
+    <g mask="url(#wall0)">
+      <line x1="250" y1="231" x2="420" y2="231" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="2.4s" begin="0s" repeatCount="indefinite" values="0 0;0 0;-23 0;-23 0" keyTimes="0;0.6;0.9;1" calcMode="spline" keySplines="0 0 1 1;.45 0 .55 1;0 0 1 1"/>
+        <rect x="227" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="237" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="227" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="260" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="283" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="306" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="329" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="352" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="221" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="375" y="209" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="197" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="388" y="211" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.0625;0.1375;1"/>
+        <animate attributeName="y" dur="2.4s" begin="0s" repeatCount="indefinite" values="211;211;221;221" keyTimes="0;0.0625;0.1375;1"/>
+      </rect>
+        <rect x="398" y="199" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2083;0.2833;1"/>
+        <animate attributeName="y" dur="2.4s" begin="0s" repeatCount="indefinite" values="199;199;209;209" keyTimes="0;0.2083;0.2833;1"/>
+      </rect>
+        <rect x="388" y="187" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3542;0.4292;1"/>
+        <animate attributeName="y" dur="2.4s" begin="0s" repeatCount="indefinite" values="187;187;197;197" keyTimes="0;0.3542;0.4292;1"/>
+      </rect>
+      </g>
+    </g>
   </g>
   <g>
     <rect x="24" y="252" width="414" height="144" rx="10" fill="#151033" stroke="#352b70"/>
@@ -114,67 +98,51 @@
     <text x="66" y="377" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">coding</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.375;0.625"/></text>
     <text x="66" y="377" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">testing</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.625;0.875"/></text>
     <text x="66" y="377" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">building <tspan style="fill:#a78bfa">deploying</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="1;0;1" keyTimes="0;0.125;0.875"/></text>
-    <line x1="291" y1="387" x2="420" y2="387" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
-    <rect x="295" y="377" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2203;0.2603;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="367;367;377;377;377;367" keyTimes="0;0.2203;0.2603;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="318" y="377" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2576;0.2976;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="367;367;377;377;377;367" keyTimes="0;0.2576;0.2976;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="341" y="377" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2949;0.3349;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="367;367;377;377;377;367" keyTimes="0;0.2949;0.3349;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="364" y="377" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3322;0.3722;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="367;367;377;377;377;367" keyTimes="0;0.3322;0.3722;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="387" y="377" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3695;0.4095;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="367;367;377;377;377;367" keyTimes="0;0.3695;0.4095;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="305" y="365" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4068;0.4468;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="355;355;365;365;365;355" keyTimes="0;0.4068;0.4468;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="328" y="365" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4441;0.4841;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="355;355;365;365;365;355" keyTimes="0;0.4441;0.4841;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="351" y="365" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4814;0.5214;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="355;355;365;365;365;355" keyTimes="0;0.4814;0.5214;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="374" y="365" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5186;0.5586;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="355;355;365;365;365;355" keyTimes="0;0.5186;0.5586;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="397" y="365" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5559;0.5959;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="355;355;365;365;365;355" keyTimes="0;0.5559;0.5959;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="295" y="353" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5932;0.6332;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="343;343;353;353;353;343" keyTimes="0;0.5932;0.6332;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="318" y="353" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6305;0.6705;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="343;343;353;353;353;343" keyTimes="0;0.6305;0.6705;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="341" y="353" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6678;0.7078;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="343;343;353;353;353;343" keyTimes="0;0.6678;0.7078;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="364" y="353" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7051;0.7451;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="343;343;353;353;353;343" keyTimes="0;0.7051;0.7451;0.8644;0.9407;1"/>
-    </rect>
-    <rect x="387" y="353" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
-      <animate attributeName="opacity" dur="5.9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7424;0.7824;0.8644;0.9407;1"/>
-      <animate attributeName="y" dur="5.9s" repeatCount="indefinite" values="343;343;353;353;353;343" keyTimes="0;0.7424;0.7824;0.8644;0.9407;1"/>
-    </rect>
+    <linearGradient id="wallfade1" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="306" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="wall1" maskUnits="userSpaceOnUse" x="250" y="350" width="170" height="44">
+      <rect x="250" y="350" width="170" height="44" fill="url(#wallfade1)"/>
+    </mask>
+    <g mask="url(#wall1)">
+      <line x1="250" y1="387" x2="420" y2="387" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="0 0;0 0;-23 0;-23 0" keyTimes="0;0.6;0.9;1" calcMode="spline" keySplines="0 0 1 1;.45 0 .55 1;0 0 1 1"/>
+        <rect x="227" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="237" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="227" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="260" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="283" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="306" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="329" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="352" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="377" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="375" y="365" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="353" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="388" y="367" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.0625;0.1375;1"/>
+        <animate attributeName="y" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="367;367;377;377" keyTimes="0;0.0625;0.1375;1"/>
+      </rect>
+        <rect x="398" y="355" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2083;0.2833;1"/>
+        <animate attributeName="y" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="355;355;365;365" keyTimes="0;0.2083;0.2833;1"/>
+      </rect>
+        <rect x="388" y="343" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3542;0.4292;1"/>
+        <animate attributeName="y" dur="2.4s" begin="-0.9s" repeatCount="indefinite" values="343;343;353;353" keyTimes="0;0.3542;0.4292;1"/>
+      </rect>
+      </g>
+    </g>
   </g>
   <text x="462" y="39" class="kicker">BUILT BEFORE</text>
   <g>

@@ -42,7 +42,7 @@ export const layers = [
 ];
 
 // Chips that glow in the tech stack card.
-export const highlight = ['Vue.js', 'Nuxt', 'Laravel', 'Claude', 'macOS'];
+export const highlight = ['Kubernetes', 'Laravel', 'PostgreSQL', 'Redis', 'Vue.js', 'Nuxt', 'Tailwind CSS', 'Claude', 'macOS', 'GitHub'];
 
 
 // The "Let's talk" card.
@@ -192,26 +192,51 @@ export const practices = [
     'High-load APIs',
 ];
 
-// Things I used a lot before and still can, folded away under "Also worked with".
+// Things I used a lot before and still can, grouped under "Also worked with".
 export const alsoWorkedWith = [
-    { key: 'Swift', color: 'F05138', logo: 'swift' },
-    { key: 'JavaScript', color: 'F7DF1E', logo: 'javascript' },
-    { key: 'Angular', color: 'DD0031', logo: 'angular' },
-    { key: 'Vuetify', color: '1867C0', logo: 'vuetify' },
-    { key: 'Sass', color: 'CC6699', logo: 'sass' },
-    { key: 'jQuery', color: '0769AD', logo: 'jquery' },
-    { key: 'Webpack', color: '8DD6F9', logo: 'webpack' },
-    { key: 'Gulp', color: 'CF4647', logo: 'gulp' },
-    { key: 'Pug', color: 'A86454', logo: 'pug' },
-    { key: 'Yarn', color: '2C8EBB', logo: 'yarn' },
-    { key: 'npm', color: 'CB3837', logo: 'npm' },
-    { key: 'ESLint', color: '4B32C3', logo: 'eslint' },
-    { key: 'Swagger', color: '85EA2D', logo: 'swagger' },
-    { key: 'JWT', color: '000000', logo: 'jsonwebtokens' },
-    { key: 'web3.js', color: 'F16822', logo: 'web3dotjs' },
-    { key: 'Trello', color: '0052CC', logo: 'trello' },
-    { key: 'VS Code', color: '007ACC' },
-    { key: 'Bash', color: '4EAA25', logo: 'gnubash' },
+    {
+        group: 'Languages',
+        items: [
+            { key: 'JavaScript', color: 'F7DF1E', logo: 'javascript' },
+            { key: 'Swift', color: 'F05138', logo: 'swift' },
+            { key: 'Bash', color: '4EAA25', logo: 'gnubash' },
+        ],
+    },
+    {
+        group: 'Frontend',
+        items: [
+            { key: 'Angular', color: 'DD0031', logo: 'angular' },
+            { key: 'Vuetify', color: '1867C0', logo: 'vuetify' },
+            { key: 'Sass', color: 'CC6699', logo: 'sass' },
+            { key: 'jQuery', color: '0769AD', logo: 'jquery' },
+            { key: 'Pug', color: 'A86454', logo: 'pug' },
+        ],
+    },
+    {
+        group: 'Build & tooling',
+        items: [
+            { key: 'Webpack', color: '8DD6F9', logo: 'webpack' },
+            { key: 'Gulp', color: 'CF4647', logo: 'gulp' },
+            { key: 'npm', color: 'CB3837', logo: 'npm' },
+            { key: 'Yarn', color: '2C8EBB', logo: 'yarn' },
+            { key: 'ESLint', color: '4B32C3', logo: 'eslint' },
+        ],
+    },
+    {
+        group: 'APIs & Web3',
+        items: [
+            { key: 'Swagger', color: '85EA2D', logo: 'swagger' },
+            { key: 'JWT', color: '000000', logo: 'jsonwebtokens' },
+            { key: 'web3.js', color: 'F16822', logo: 'web3dotjs' },
+        ],
+    },
+    {
+        group: 'Tools',
+        items: [
+            { key: 'VS Code', color: '007ACC' },
+            { key: 'Trello', color: '0052CC', logo: 'trello' },
+        ],
+    },
 ];
 
 // Open-source packages. `repo` is the GitHub repo name, `name` the package name

@@ -216,7 +216,7 @@ async function main() {
         practices: config.practices
             .map(text => badge({ key: text }, 'primary'))
             .join(' '),
-        alsoWorkedWith: config.alsoWorkedWith.map(item => badge(item)).join(' '),
+        alsoWorkedWith: config.alsoWorkedWith.flatMap(group => group.items).map(item => badge(item)).join(' '),
         packageGroups,
         about: config.about.map(item => ({
             ...item,

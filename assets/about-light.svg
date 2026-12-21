@@ -14,36 +14,34 @@
       .title { font-size: 17px; font-weight: 700; fill: #1e1b4b; }
       .body { font-size: 14px; fill: #4b5563; }
       .dim { fill: #5b6170; }
-      .rise { opacity: 0; animation: rise .7s ease-out forwards; }
       .pulse { animation: pulse 2s ease-in-out infinite; }
-      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
       @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="899" height="239" rx="14" fill="url(#bg)" stroke="#ddd6fe"/>
 
-  <g class="rise" style="animation-delay:0.00s">
+  <g>
     <circle cx="42" cy="48" r="17" fill="#ede9fe"/>
     <text x="42" y="48" text-anchor="middle" dominant-baseline="central" style="font-size:18px">👦</text>
     <text x="72" y="53" style="font-size:14.5px;fill:#1e1b4b">Dad of a son, my favourite project of all</text>
     
     <line x1="72" y1="72" x2="430" y2="72" stroke="#e4defc"/>
   </g>
-  <g class="rise" style="animation-delay:0.05s">
+  <g>
     <circle cx="42" cy="96" r="17" fill="#ede9fe"/>
     <text x="42" y="96" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🐶</text>
     <text x="72" y="101" style="font-size:14.5px;fill:#1e1b4b">Dog dad to a Maltipoo</text>
     
     <line x1="72" y1="120" x2="430" y2="120" stroke="#e4defc"/>
   </g>
-  <g class="rise" style="animation-delay:0.10s">
+  <g>
     <circle cx="42" cy="144" r="17" fill="#ede9fe"/>
     <text x="42" y="144" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🏂</text>
     <text x="72" y="149" style="font-size:14.5px;fill:#1e1b4b">Snowboarding whenever there is snow</text>
     
     <line x1="72" y1="168" x2="430" y2="168" stroke="#e4defc"/>
   </g>
-  <g class="rise" style="animation-delay:0.15s">
+  <g>
     <circle cx="42" cy="192" r="17" fill="#ede9fe"/>
     <text x="42" y="192" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🎧</text>
     <text x="72" y="197" style="font-size:14.5px;fill:#1e1b4b">Coding to techno on</text>
@@ -51,7 +49,7 @@
     <text x="236.24" y="197" style="font-size:14.5px;font-weight:700;fill:#169b45">Spotify</text>
     
   </g>
-  <g class="rise" style="animation-delay:0.20s">
+  <g>
     <circle cx="488" cy="48" r="17" fill="#ede9fe"/>
     <text x="488" y="48" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🔊</text>
     <text x="518" y="53" style="font-size:14.5px;fill:#1e1b4b">Listening at home on</text>
@@ -59,7 +57,7 @@
     <text x="668.94" y="53" style="font-size:14.5px;font-weight:700;fill:#000000">Harman Kardon</text>
     <line x1="518" y1="72" x2="876" y2="72" stroke="#e4defc"/>
   </g>
-  <g class="rise" style="animation-delay:0.25s">
+  <g>
     <circle cx="488" cy="96" r="17" fill="#ede9fe"/>
     <text x="488" y="96" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🪙</text>
     <text x="518" y="101" style="font-size:14.5px;fill:#1e1b4b">Investing in crypto</text>
@@ -67,7 +65,7 @@
     <text x="672.96" y="101" style="font-size:14.5px;font-weight:700;fill:#de8417">Bitcoin</text>
     <line x1="518" y1="120" x2="876" y2="120" stroke="#e4defc"/>
   </g>
-  <g class="rise" style="animation-delay:0.30s">
+  <g>
     <circle cx="488" cy="144" r="17" fill="#ede9fe"/>
     <text x="488" y="144" text-anchor="middle" dominant-baseline="central" style="font-size:18px">🚗</text>
     <text x="518" y="149" style="font-size:14.5px;fill:#1e1b4b">Drive an</text>

@@ -90,50 +90,56 @@
   <circle cx="604" cy="128" r="18" fill="url(#accent)"/>
   <circle cx="604" cy="128" r="18" fill="none" stroke="#4f46e5" stroke-width="2">
     <animate attributeName="r" values="18;27" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.6;0" keyTimes="0;0.15;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <path d="M597,128 h14 M606,123 l5,5 l-5,5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="604" y="162" text-anchor="middle" class="mono label">ingress</text>
     <g opacity="1">
       <path id="route0" d="M622,128 C650,128 650,98 678,98" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.1s" begin="0.00s" repeatCount="indefinite"><mpath href="#route0"/></animateMotion>
+        <animateMotion dur="1.1s" begin="0s" repeatCount="indefinite"><mpath href="#route0"/></animateMotion>
+        <animate attributeName="opacity" dur="1.1s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="1">
       <path id="route1" d="M622,128 C650,128 650,158 678,158" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.25s" begin="0.37s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion>
+        <animateMotion dur="1.25s" begin="-0.37s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion>
+        <animate attributeName="opacity" dur="1.25s" begin="-0.37s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.225;0.6375;0.6625;1"/>
       <path id="route2" d="M622,128 C681,128 681,98 740,98" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.4000000000000001s" begin="0.74s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion>
+        <animateMotion dur="1.4s" begin="-0.74s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion>
+        <animate attributeName="opacity" dur="1.4s" begin="-0.74s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.225;0.6375;0.6625;1"/>
       <path id="route3" d="M622,128 C681,128 681,158 740,158" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.1s" begin="1.11s" repeatCount="indefinite"><mpath href="#route3"/></animateMotion>
+        <animateMotion dur="1.1s" begin="-1.11s" repeatCount="indefinite"><mpath href="#route3"/></animateMotion>
+        <animate attributeName="opacity" dur="1.1s" begin="-1.11s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.325;0.35;0.575;0.6;1"/>
       <path id="route4" d="M622,128 C712,128 712,98 802,98" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.25s" begin="1.48s" repeatCount="indefinite"><mpath href="#route4"/></animateMotion>
+        <animateMotion dur="1.25s" begin="-1.48s" repeatCount="indefinite"><mpath href="#route4"/></animateMotion>
+        <animate attributeName="opacity" dur="1.25s" begin="-1.48s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.325;0.35;0.575;0.6;1"/>
       <path id="route5" d="M622,128 C712,128 712,158 802,158" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
       <circle r="2.6" fill="#7c3aed">
-        <animateMotion dur="1.4000000000000001s" begin="1.85s" repeatCount="indefinite"><mpath href="#route5"/></animateMotion>
+        <animateMotion dur="1.4s" begin="-1.85s" repeatCount="indefinite"><mpath href="#route5"/></animateMotion>
+        <animate attributeName="opacity" dur="1.4s" begin="-1.85s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.85;1"/>
       </circle>
     </g>
     <g opacity="1">
       <rect x="678" y="76" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="678" y="76" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
       </rect>
       <rect x="689" y="89" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="689" y="97" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>
@@ -142,7 +148,7 @@
     <g opacity="1">
       <rect x="678" y="136" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="678" y="136" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="-0.4s" repeatCount="indefinite"/>
       </rect>
       <rect x="689" y="149" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="689" y="157" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>
@@ -151,7 +157,7 @@
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.225;0.6375;0.6625;1"/>
       <rect x="740" y="76" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="740" y="76" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/>
       </rect>
       <rect x="751" y="89" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="751" y="97" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>
@@ -160,7 +166,7 @@
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2;0.225;0.6375;0.6625;1"/>
       <rect x="740" y="136" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="740" y="136" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/>
       </rect>
       <rect x="751" y="149" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="751" y="157" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>
@@ -169,7 +175,7 @@
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.325;0.35;0.575;0.6;1"/>
       <rect x="802" y="76" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="802" y="76" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/>
       </rect>
       <rect x="813" y="89" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="813" y="97" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>
@@ -178,7 +184,7 @@
     <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.325;0.35;0.575;0.6;1"/>
       <rect x="802" y="136" width="44" height="44" rx="10" fill="url(#pod)"/>
       <rect x="802" y="136" width="44" height="44" rx="10" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="2.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.4s" begin="-2s" repeatCount="indefinite"/>
       </rect>
       <rect x="813" y="149" width="22" height="5" rx="2" fill="#ffffff" opacity="0.9"/>
       <rect x="813" y="157" width="22" height="5" rx="2" fill="#ffffff" opacity="0.7"/>

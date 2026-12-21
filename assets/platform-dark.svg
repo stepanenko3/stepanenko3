@@ -30,51 +30,63 @@
   
     <path id="link0" d="M128,164 C139,164 139,164 150,164" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#link0"/></animateMotion>
+      <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite"><mpath href="#link0"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link1" d="M300,164 C320,164 320,164 340,164" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.8s" begin="0.23s" repeatCount="indefinite"><mpath href="#link1"/></animateMotion>
+      <animateMotion dur="1.8s" begin="-0.23s" repeatCount="indefinite"><mpath href="#link1"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-0.23s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link2" d="M480,164 C498,164 498,96 516,96" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="2.0s" begin="0.46s" repeatCount="indefinite"><mpath href="#link2"/></animateMotion>
+      <animateMotion dur="2s" begin="-0.46s" repeatCount="indefinite"><mpath href="#link2"/></animateMotion>
+      <animate attributeName="opacity" dur="2s" begin="-0.46s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link3" d="M480,164 C498,164 498,164 516,164" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="2.2s" begin="0.69s" repeatCount="indefinite"><mpath href="#link3"/></animateMotion>
+      <animateMotion dur="2.2s" begin="-0.69s" repeatCount="indefinite"><mpath href="#link3"/></animateMotion>
+      <animate attributeName="opacity" dur="2.2s" begin="-0.69s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link4" d="M480,164 C498,164 498,232 516,232" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.6s" begin="0.92s" repeatCount="indefinite"><mpath href="#link4"/></animateMotion>
+      <animateMotion dur="1.6s" begin="-0.92s" repeatCount="indefinite"><mpath href="#link4"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="-0.92s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link5" d="M666,164 C703,164 703,96 740,96" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.8s" begin="1.15s" repeatCount="indefinite"><mpath href="#link5"/></animateMotion>
+      <animateMotion dur="1.8s" begin="-1.15s" repeatCount="indefinite"><mpath href="#link5"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-1.15s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link6" d="M666,164 C703,164 703,164 740,164" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="2.0s" begin="1.38s" repeatCount="indefinite"><mpath href="#link6"/></animateMotion>
+      <animateMotion dur="2s" begin="-1.38s" repeatCount="indefinite"><mpath href="#link6"/></animateMotion>
+      <animate attributeName="opacity" dur="2s" begin="-1.38s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link7" d="M666,164 C703,164 703,232 740,232" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="2.2s" begin="1.61s" repeatCount="indefinite"><mpath href="#link7"/></animateMotion>
+      <animateMotion dur="2.2s" begin="-1.61s" repeatCount="indefinite"><mpath href="#link7"/></animateMotion>
+      <animate attributeName="opacity" dur="2.2s" begin="-1.61s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link8" d="M666,164 C703,164 703,292 740,292" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.6s" begin="1.84s" repeatCount="indefinite"><mpath href="#link8"/></animateMotion>
+      <animateMotion dur="1.6s" begin="-1.84s" repeatCount="indefinite"><mpath href="#link8"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="-1.84s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link9" d="M740,308 C703,308 703,308 666,308" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#a78bfa">
-      <animateMotion dur="1.8s" begin="2.07s" repeatCount="indefinite"><mpath href="#link9"/></animateMotion>
+      <animateMotion dur="1.8s" begin="-2.07s" repeatCount="indefinite"><mpath href="#link9"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-2.07s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link10" d="M128,300 C139,300 139,300 150,300" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#818cf8">
-      <animateMotion dur="2.0s" begin="2.30s" repeatCount="indefinite"><mpath href="#link10"/></animateMotion>
+      <animateMotion dur="2s" begin="-2.3s" repeatCount="indefinite"><mpath href="#link10"/></animateMotion>
+      <animate attributeName="opacity" dur="2s" begin="-2.3s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <path id="link11" d="M300,300 L516,300" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
     <circle r="3" fill="#818cf8">
-      <animateMotion dur="2.2s" begin="2.53s" repeatCount="indefinite"><mpath href="#link11"/></animateMotion>
+      <animateMotion dur="2.2s" begin="-2.53s" repeatCount="indefinite"><mpath href="#link11"/></animateMotion>
+      <animate attributeName="opacity" dur="2.2s" begin="-2.53s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
     </circle>
     <text x="392" y="292" class="tiny">deploy</text>
     <path id="link12" d="M128,96 C200,96 225,106 225,141" fill="none" stroke="#3f3585" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#arrow)"/>

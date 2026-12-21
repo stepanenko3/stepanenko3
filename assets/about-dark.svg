@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Off the clock: Dad of a son, my favourite project of all; Dog dad to a Maltipoo; Snowboarding whenever there is snow; Coding to techno on Spotify; Listening at home on Harman Kardon; Investing in crypto Bitcoin; Drive an Audi.">
+  <title>Off the clock: Dad of a son, my favourite project of all; Dog dad to a Maltipoo; Snowboarding whenever there is snow; Coding to techno on Spotify; Listening at home on Harman Kardon; Investing in crypto Bitcoin; Drive an Audi.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #a78bfa; }
+      .title { font-size: 17px; font-weight: 700; fill: #f5f3ff; }
+      .body { font-size: 14px; fill: #a9a6c9; }
+      .dim { fill: #8f8cb5; }
+      .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <g class="rise" style="animation-delay:0.00s">
+    <rect x="24" y="24" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="40" y="57" style="font-size:20px">👦</text>
+    <text x="76" y="55" style="font-size:14px;fill:#f5f3ff">Dad of a son, my favourite project of all</text>
+    
+  </g>
+  <g class="rise" style="animation-delay:0.05s">
+    <rect x="24" y="84" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="40" y="117" style="font-size:20px">🐶</text>
+    <text x="76" y="115" style="font-size:14px;fill:#f5f3ff">Dog dad to a Maltipoo</text>
+    
+  </g>
+  <g class="rise" style="animation-delay:0.10s">
+    <rect x="24" y="144" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="40" y="177" style="font-size:20px">🏂</text>
+    <text x="76" y="175" style="font-size:14px;fill:#f5f3ff">Snowboarding whenever there is snow</text>
+    
+  </g>
+  <g class="rise" style="animation-delay:0.15s">
+    <rect x="24" y="204" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="40" y="237" style="font-size:20px">🎧</text>
+    <text x="76" y="235" style="font-size:14px;fill:#f5f3ff">Coding to techno on</text>
+    <path transform="translate(209.68,222) scale(0.6667)" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" fill="#1ED760"/>
+    <text x="231.68" y="235" style="font-size:14px;font-weight:700;fill:#1ED760">Spotify</text>
+  </g>
+  <g class="rise" style="animation-delay:0.20s">
+    <rect x="456" y="24" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="472" y="57" style="font-size:20px">🔊</text>
+    <text x="508" y="55" style="font-size:14px;fill:#f5f3ff">Listening at home on</text>
+    
+    <text x="650.08" y="55" style="font-size:14px;font-weight:700;fill:#7f7f7f">Harman Kardon</text>
+  </g>
+  <g class="rise" style="animation-delay:0.25s">
+    <rect x="456" y="84" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="472" y="117" style="font-size:20px">🪙</text>
+    <text x="508" y="115" style="font-size:14px;fill:#f5f3ff">Investing in crypto</text>
+    <path transform="translate(632.72,102) scale(0.6667)" d="M23.638 14.904c-1.602 6.43-8.113 10.34-14.542 8.736C2.67 22.05-1.244 15.525.362 9.105 1.962 2.67 8.475-1.243 14.9.358c6.43 1.605 10.342 8.115 8.738 14.548v-.002zm-6.35-4.613c.24-1.59-.974-2.45-2.64-3.03l.54-2.153-1.315-.33-.525 2.107c-.345-.087-.705-.167-1.064-.25l.526-2.127-1.32-.33-.54 2.165c-.285-.067-.565-.132-.84-.2l-1.815-.45-.35 1.407s.975.225.955.236c.535.136.63.486.615.766l-1.477 5.92c-.075.166-.24.406-.614.314.015.02-.96-.24-.96-.24l-.66 1.51 1.71.426.93.242-.54 2.19 1.32.327.54-2.17c.36.1.705.19 1.05.273l-.51 2.154 1.32.33.545-2.19c2.24.427 3.93.257 4.64-1.774.57-1.637-.03-2.58-1.217-3.196.854-.193 1.5-.76 1.68-1.93h.01zm-3.01 4.22c-.404 1.64-3.157.75-4.05.53l.72-2.9c.896.23 3.757.67 3.33 2.37zm.41-4.24c-.37 1.49-2.662.735-3.405.55l.654-2.64c.744.18 3.137.524 2.75 2.084v.006z" fill="#F7931A"/>
+    <text x="654.72" y="115" style="font-size:14px;font-weight:700;fill:#F7931A">Bitcoin</text>
+  </g>
+  <g class="rise" style="animation-delay:0.30s">
+    <rect x="456" y="144" width="420" height="52" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="472" y="177" style="font-size:20px">🚗</text>
+    <text x="508" y="175" style="font-size:14px;fill:#f5f3ff">Drive an</text>
+    <path transform="translate(566.92,162) scale(0.6667)" d="M19.848,7.848c-0.992,0-1.902,0.348-2.616,0.928c-0.714-0.58-1.624-0.928-2.616-0.928 c-0.992,0-1.902,0.348-2.616,0.928c-0.714-0.58-1.624-0.928-2.616-0.928c-0.992,0-1.902,0.348-2.616,0.928 c-0.714-0.58-1.624-0.928-2.616-0.928C1.859,7.848,0,9.707,0,12s1.859,4.152,4.152,4.152c0.992,0,1.902-0.348,2.616-0.928 c0.714,0.58,1.624,0.928,2.616,0.928c0.992,0,1.902-0.348,2.616-0.928c0.714,0.58,1.624,0.928,2.616,0.928 c0.992,0,1.902-0.348,2.616-0.928c0.714,0.58,1.624,0.928,2.616,0.928C22.141,16.152,24,14.293,24,12S22.141,7.848,19.848,7.848z M17.232,13.866c-0.376-0.526-0.598-1.17-0.598-1.866c0-0.696,0.222-1.34,0.598-1.866c0.376,0.526,0.598,1.17,0.598,1.866 C17.83,12.696,17.608,13.34,17.232,13.866z M12,13.866c-0.376-0.526-0.598-1.17-0.598-1.866c0-0.696,0.222-1.34,0.598-1.866 c0.376,0.526,0.598,1.17,0.598,1.866C12.598,12.696,12.376,13.34,12,13.866z M6.768,13.866C6.392,13.34,6.17,12.696,6.17,12 c0-0.696,0.222-1.34,0.598-1.866C7.144,10.66,7.366,11.304,7.366,12C7.366,12.696,7.144,13.34,6.768,13.866z M0.938,12 c0-1.775,1.439-3.214,3.214-3.214c0.736,0,1.414,0.248,1.956,0.665C5.56,10.154,5.232,11.039,5.232,12 c0,0.961,0.328,1.846,0.876,2.549c-0.542,0.416-1.22,0.665-1.956,0.665C2.377,15.214,0.938,13.775,0.938,12z M7.428,14.549 C7.976,13.846,8.304,12.961,8.304,12c0-0.961-0.328-1.846-0.876-2.549c0.542-0.416,1.22-0.665,1.956-0.665 c0.736,0,1.414,0.248,1.956,0.665c-0.549,0.704-0.876,1.588-0.876,2.549c0,0.961,0.328,1.846,0.876,2.549 c-0.542,0.416-1.22,0.665-1.956,0.665C8.648,15.214,7.97,14.966,7.428,14.549z M12.66,14.549c0.549-0.704,0.876-1.588,0.876-2.549 c0-0.961-0.328-1.846-0.876-2.55c0.542-0.416,1.22-0.665,1.956-0.665s1.414,0.248,1.956,0.665 c-0.549,0.704-0.876,1.588-0.876,2.549c0,0.961,0.328,1.846,0.876,2.549c-0.542,0.416-1.22,0.665-1.956,0.665 C13.88,15.214,13.202,14.966,12.66,14.549z M19.848,15.214c-0.736,0-1.414-0.248-1.956-0.665c0.548-0.704,0.876-1.588,0.876-2.549 c0-0.961-0.328-1.846-0.876-2.549c0.542-0.416,1.22-0.665,1.956-0.665c1.775,0,3.214,1.439,3.214,3.214 S21.623,15.214,19.848,15.214z" fill="#BB0A30"/>
+    <text x="588.92" y="175" style="font-size:14px;font-weight:700;fill:#BB0A30">Audi</text>
+  </g>
+</svg>

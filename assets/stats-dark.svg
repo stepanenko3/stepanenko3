@@ -52,12 +52,12 @@
   <text x="28" y="134" class="heading">Languages I ship in</text>
   <text x="872" y="134" text-anchor="end" class="updated">updated 21 Dec 2026</text>
   <clipPath id="barclip"><rect x="28" y="148" width="844" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barclip)"><g class="grow"><rect x="28" y="148" width="384.4073" height="10" fill="#7c3aed"/><rect x="412.4073" y="148" width="332.9995" height="10" fill="#c4b5fd"/><rect x="745.4068" y="148" width="58.1896" height="10" fill="#4f46e5"/><rect x="803.5965" y="148" width="30.0293" height="10" fill="#a78bfa"/><rect x="833.6257" y="148" width="29.9573" height="10" fill="#312e81"/><rect x="863.583" y="148" width="5.4504" height="10" fill="#818cf8"/></g></g>
+  <g clip-path="url(#barclip)"><g class="grow"><rect x="28" y="148" width="384.3118" height="10" fill="#7c3aed"/><rect x="412.3118" y="148" width="332.9167" height="10" fill="#c4b5fd"/><rect x="745.2285" y="148" width="58.1752" height="10" fill="#4f46e5"/><rect x="803.4037" y="148" width="30.2146" height="10" fill="#a78bfa"/><rect x="833.6183" y="148" width="29.9499" height="10" fill="#312e81"/><rect x="863.5682" y="148" width="5.4491" height="10" fill="#818cf8"/></g></g>
   <g class="rise" style="animation-delay:.5s">
     <circle cx="33" cy="182" r="5" fill="#7c3aed"/>
     <text x="44" y="186" class="lang">TypeScript <tspan class="share">45.5%</tspan></text>
     <circle cx="173.6667" cy="182" r="5" fill="#c4b5fd"/>
-    <text x="184.6667" y="186" class="lang">PHP <tspan class="share">39.5%</tspan></text>
+    <text x="184.6667" y="186" class="lang">PHP <tspan class="share">39.4%</tspan></text>
     <circle cx="314.3333" cy="182" r="5" fill="#4f46e5"/>
     <text x="325.3333" y="186" class="lang">Vue <tspan class="share">6.9%</tspan></text>
     <circle cx="455" cy="182" r="5" fill="#a78bfa"/>

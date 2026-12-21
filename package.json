@@ -16,6 +16,7 @@
   "homepage": "https://github.com/stepanenko3/stepanenko3#readme",
   "dependencies": {
     "dotenv": "^16.0.1",
-    "mustache": "^4.2.0"
+    "mustache": "^4.2.0",
+    "simple-icons": "^16.41.0"
   }
 }

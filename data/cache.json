@@ -10,32 +10,32 @@
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 0.455458933210542
+        "share": 0.45534572254737987
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.39454916968347675
+        "share": 0.3944510989906152
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06894504802004937
+        "share": 0.06892791076784296
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.035579690679088526
+        "share": 0.03579933936805704
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.03549442725529614
+        "share": 0.035485604620904485
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.006457854758428497
+        "share": 0.00645624956865946
       }
     ],
     "calendar": {
@@ -2553,18 +2553,18 @@
     }
   },
   "weather": {
-    "emoji": "🌫",
-    "description": "fog",
-    "temp": 2,
-    "feelsLike": -1,
+    "emoji": "☁️",
+    "description": "overcast",
+    "temp": 3,
+    "feelsLike": 0,
     "sunrise": "07:55",
     "sunset": "15:56",
-    "fetchedAt": 1797862008376
+    "fetchedAt": 1797868179107
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
-      "downloads": 80094,
-      "monthly": 12502,
+      "downloads": 80089,
+      "monthly": 12497,
       "description": "This Laravel Nova package allows you to set menu state collapsed as default",
       "version": "v1.2.2"
     },
@@ -2575,8 +2575,8 @@
       "version": "v1.0.3"
     },
     "stepanenko3/nova-markdown": {
-      "downloads": 31557,
-      "monthly": 206,
+      "downloads": 31556,
+      "monthly": 205,
       "description": "Nova Markdown advanced field",
       "version": "v2.0.2"
     },
@@ -2593,8 +2593,8 @@
       "version": "v1.0.2"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 143907,
-      "monthly": 4076,
+      "downloads": 143894,
+      "monthly": 4063,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v3.0.0"
     },
@@ -2605,14 +2605,14 @@
       "version": "v7.1.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163303,
-      "monthly": 3361,
+      "downloads": 163283,
+      "monthly": 3341,
       "description": "A Laravel Nova info cards.",
       "version": "v1.11.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 366025,
-      "monthly": 15469,
+      "downloads": 365964,
+      "monthly": 15408,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v4.1.3"
     },
@@ -2623,8 +2623,8 @@
       "version": "v1.2.3"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1193088,
-      "monthly": 33599,
+      "downloads": 1192799,
+      "monthly": 33310,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v4.5.1"
     },
@@ -2641,8 +2641,8 @@
       "version": "v1.1.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 171550,
-      "monthly": 3322,
+      "downloads": 171525,
+      "monthly": 3297,
       "description": "Get OS resources from Laravel",
       "version": "v1.1.1"
     },
@@ -2659,8 +2659,8 @@
       "version": "1.0.2"
     },
     "stepanenko3/laravel-pagination": {
-      "downloads": 171455,
-      "monthly": 4405,
+      "downloads": 171446,
+      "monthly": 4396,
       "description": "Great pagination generator for Laravel",
       "version": "v1.0.4"
     },
@@ -2677,8 +2677,8 @@
       "version": "v1.0.1"
     },
     "stepanenko3/laravel-log-viewer": {
-      "downloads": 137896,
-      "monthly": 4184,
+      "downloads": 137887,
+      "monthly": 4175,
       "description": "Fast and easy-to-use log viewer for your Laravel application",
       "version": "v1.3.3"
     },
@@ -2689,8 +2689,8 @@
       "version": "v0.1.3"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1414022,
-      "monthly": 22288,
+      "downloads": 1413917,
+      "monthly": 22183,
       "description": "Helpers for laravel",
       "version": "v1.3.5"
     },

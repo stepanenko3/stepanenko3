@@ -6,6 +6,7 @@ import fs from 'fs';
 import * as config from './config.js';
 import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
 import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
+import { renderAbout, renderButton, renderCapabilities, renderPackage, renderStack, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
 
 const CACHE = './data/cache.json';
 const { me } = config;
@@ -105,7 +106,9 @@ async function main() {
                 url: `https://github.com/${me.username}/${item.repo}`,
                 registryUrl,
                 registryLabel: registry === 'npm' ? 'npm' : 'Packagist',
+                rawDescription: item.description || info?.description || github?.repos?.[item.repo]?.description || '',
                 description: tableCell(item.description || info?.description || github?.repos?.[item.repo]?.description || ''),
+                registry,
                 version: info?.version || '',
                 downloads,
                 downloadsLabel: downloads ? number(downloads) : '—',
@@ -143,8 +146,53 @@ async function main() {
 
     const updated = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: me.timeZone });
 
+    // Days of the full-scale war, counted in Kyiv time from 24 Feb 2022.
+    const kyivToday = new Date(new Date().toLocaleDateString('en-CA', { timeZone: me.timeZone }));
+    const warDay = Math.floor((kyivToday - new Date('2022-02-24')) / 864e5) + 1;
+
+    const topPackages = packageGroups.flatMap(group => group.items)
+        .sort((a, b) => b.downloads - a.downloads)
+        .slice(0, 6);
+    const maxDownloads = topPackages[0]?.downloads || 0;
+
+    const buttons = [
+        ...config.contacts.map((contact, i) => ({ ...contact, slug: contact.label.toLowerCase(), primary: i < 2 })),
+        ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
+    ];
+
+    // Package cards change with the top list, so clear old ones first.
+    for (const file of fs.readdirSync('./assets')) {
+        if (file.startsWith('pkg-') || file.startsWith('btn-')) fs.unlinkSync(`./assets/${file}`);
+    }
+
     for (const theme of ['dark', 'light']) {
         fs.writeFileSync(`./assets/header-${theme}.svg`, renderHeader(headerData, theme));
+        fs.writeFileSync(`./assets/ukraine-${theme}.svg`, renderUkraine({ day: warDay }, theme));
+        fs.writeFileSync(`./assets/capabilities-${theme}.svg`, renderCapabilities({ items: config.capabilities, practices: config.practices }, theme));
+        fs.writeFileSync(`./assets/work-${theme}.svg`, renderWork({
+            building: config.building,
+            built: config.builtBefore,
+            footnote: '…and plenty more in the same spirit: from internal tools to products with real money flowing through them.',
+        }, theme));
+        fs.writeFileSync(`./assets/stack-${theme}.svg`, renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.focus }, theme));
+        fs.writeFileSync(`./assets/about-${theme}.svg`, renderAbout({ items: config.about }, theme));
+        fs.writeFileSync(`./assets/talk-${theme}.svg`, renderTalk(config.talk, theme));
+
+        for (const button of buttons) {
+            fs.writeFileSync(`./assets/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
+        }
+        for (const pkg of topPackages) {
+            fs.writeFileSync(`./assets/pkg-${pkg.repo}-${theme}.svg`, renderPackage({
+                title: pkg.title,
+                description: pkg.rawDescription,
+                version: pkg.version,
+                registry: pkg.registry,
+                downloads: pkg.downloads,
+                stars: pkg.stars,
+                max: maxDownloads,
+            }, theme));
+        }
+
         fs.writeFileSync(`./assets/platform-${theme}.svg`, renderPlatform(theme));
         fs.writeFileSync(`./assets/stats-${theme}.svg`, renderStats({ metrics, languages: github?.languages || [], updated }, theme));
 
@@ -173,7 +221,10 @@ async function main() {
             ...item,
             badge: item.badge ? badge(item.badge) : '',
         })),
-        focus: config.focus.map(item => badge(item, 'primary')).join(' '),
+        focus: config.focus.map(item => badge(item)).join(' '),
+        buttons,
+        topPackages: topPackages.map(pkg => ({ ...pkg, alt: `${pkg.title}: ${pkg.rawDescription}` })),
+        warDay: warDay.toLocaleString('en-US'),
         building: config.building,
         // Rows of two cards.
         builtBefore: config.builtBefore.reduce((rows, item, i) => (i % 2 ? rows[rows.length - 1].push(item) : rows.push([item]), rows), []),

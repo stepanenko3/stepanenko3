@@ -26,10 +26,28 @@ export const taglines = [
 
 // What I focus on right now.
 export const focus = [
-    { key: 'Vue.js', logo: 'vuedotjs' },
-    { key: 'Nuxt', logo: 'nuxt' },
-    { key: 'Laravel', logo: 'laravel' },
+    { key: 'Vue.js', color: '4FC08D', logo: 'vuedotjs' },
+    { key: 'Nuxt', color: '00DC82', logo: 'nuxt' },
+    { key: 'Laravel', color: 'FF2D20', logo: 'laravel' },
 ];
+
+// What I do, drawn as the "What I do" card.
+export const capabilities = [
+    { title: 'Architecture', text: 'Domain-driven design, modular monoliths that split into services only when it pays off, event-driven flows and clear API contracts.' },
+    { title: 'Kubernetes platforms', text: 'Custom operators and CRDs, Helm, Traefik, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.' },
+    { title: 'High-load backends', text: 'Laravel Octane, Horizon queues, Redis, tuned PostgreSQL, Typesense / Elasticsearch search and realtime with Reverb.' },
+    { title: 'Reliability & security', text: 'Terraform for AWS and Cloudflare, WAF and DNSSEC, backups with point-in-time recovery, zero-downtime deploys.' },
+    { title: 'Multi-tenant SaaS', text: 'Tenancy, billing with Stripe, roles and permissions, admin panels on Filament and Nova that teams like using.' },
+    { title: 'Product front-ends', text: 'Nuxt, Vue and TypeScript with SSR and design systems, covered by Vitest and Playwright.' },
+];
+
+// The "Let's talk" card.
+export const talk = {
+    headline: 'Building something that has to scale?',
+    text: "I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.",
+    command: 'ping artem --topic "your platform"',
+    reply: ['✓ message delivered', '→ architecture · platforms · SaaS', '→ based in Kyiv, Ukraine'],
+};
 
 // My own products in progress.
 export const building = [

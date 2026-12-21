@@ -5,140 +5,45 @@
   <img alt="Artem Stepanenko — Senior Software Engineer · Systems Architect" src="assets/header-light.svg" width="100%">
 </picture>
 <br/><br/>
-<a href="https://github.com/stepanenko3/StandWithUkraine"><img alt="Stand with Ukraine" src="https://img.shields.io/badge/stand_with-Ukraine-FFD500?style=flat-square&amp;labelColor=0057B7"></a>
 <a href="https://github.com/stepanenko3"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2Fstepanenko3&amp;label=profile%20views&amp;labelColor=%23312E81&amp;countColor=%237C3AED&amp;style=flat-square"></a>
 <a href="https://github.com/stepanenko3?tab=followers"><img alt="Followers" src="https://img.shields.io/badge/followers-35-7C3AED?style=flat-square&amp;labelColor=312E81&amp;logo=github&amp;logoColor=white"></a>
 <a href="#-open-source"><img alt="Package downloads" src="https://img.shields.io/badge/package_downloads-4.2M%2B-7C3AED?style=flat-square&amp;labelColor=312E81&amp;logo=packagist&amp;logoColor=white"></a>
 <br/><br/>
 </div>
 
-![Stand With Ukraine](https://raw.githubusercontent.com/stepanenko3/StandWithUkraine/main/banner2-direct.svg)
+<a href="https://github.com/stepanenko3/StandWithUkraine">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ukraine-dark.svg">
+  <img alt="Stand with Ukraine. Day 1,762 of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
+</picture>
+</a>
 
 ## Hi, I'm Artem 👋
 
-I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged.
-
-I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,602** times.
+I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged. I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms and the infrastructure-as-code underneath.
 
 > Good platforms scale on their own, deploy without downtime and are boring to operate. That's the job.
 
-**Right now I'm focused on** &nbsp; <img src="https://img.shields.io/badge/-Vue.js-7C3AED?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js" /> <img src="https://img.shields.io/badge/-Nuxt-7C3AED?style=flat-square&amp;logo=nuxt&amp;logoColor=white" alt="Nuxt" /> <img src="https://img.shields.io/badge/-Laravel-7C3AED?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+**Right now I'm focused on** &nbsp; <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=black" alt="Vue.js" /> <img src="https://img.shields.io/badge/-Nuxt-00DC82?style=flat-square&amp;logo=nuxt&amp;logoColor=black" alt="Nuxt" /> <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🏗️ Architecture</h4>
-      Domain-driven design, modular monoliths that split into services only when it pays off, event-driven flows and clear API contracts.
-    </td>
-    <td width="50%" valign="top">
-      <h4>☸️ Kubernetes platforms</h4>
-      Custom operators and CRDs, Helm charts, Traefik ingress, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚡ High-load backends</h4>
-      Laravel Octane, Horizon queues, Redis, tuned PostgreSQL, Typesense / Elasticsearch search and realtime with Reverb.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔐 Reliability &amp; security</h4>
-      Terraform for AWS and Cloudflare, WAF and DNSSEC, backups with point-in-time recovery, zero-downtime deploys, Sentry.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧩 Multi-tenant SaaS</h4>
-      Tenancy, billing with Stripe, roles and permissions, and admin panels on Filament and Nova that teams actually like using.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🖥️ Product front-ends</h4>
-      Nuxt, Vue and TypeScript with SSR and design systems, covered by Vitest and Playwright.
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg">
+  <img alt="What I do: architecture, Kubernetes platforms, high-load backends, reliability and security, multi-tenant SaaS, product front-ends" src="assets/capabilities-light.svg" width="100%">
+</picture>
 
-<p><img src="https://img.shields.io/badge/-Multi--tenant_SaaS-7C3AED?style=flat-square" alt="Multi-tenant SaaS" /> <img src="https://img.shields.io/badge/-Autoscaling_(HPA_%2F_KEDA)-7C3AED?style=flat-square" alt="Autoscaling (HPA / KEDA)" /> <img src="https://img.shields.io/badge/-Custom_K8s_operators-7C3AED?style=flat-square" alt="Custom K8s operators" /> <img src="https://img.shields.io/badge/-Infrastructure_as_Code-7C3AED?style=flat-square" alt="Infrastructure as Code" /> <img src="https://img.shields.io/badge/-Zero--downtime_deploys-7C3AED?style=flat-square" alt="Zero-downtime deploys" /> <img src="https://img.shields.io/badge/-Event--driven_architecture-7C3AED?style=flat-square" alt="Event-driven architecture" /> <img src="https://img.shields.io/badge/-Domain--driven_design-7C3AED?style=flat-square" alt="Domain-driven design" /> <img src="https://img.shields.io/badge/-Observability-7C3AED?style=flat-square" alt="Observability" /> <img src="https://img.shields.io/badge/-Backups_%26_PITR-7C3AED?style=flat-square" alt="Backups & PITR" /> <img src="https://img.shields.io/badge/-High--load_APIs-7C3AED?style=flat-square" alt="High-load APIs" /></p>
+## 🔭 Projects
 
-## 🔭 Now building
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>☸️ An ops platform for Kubernetes</h4>
-      My own platform that turns a Kubernetes cluster into a place where teams ship apps without becoming infra experts: custom Kubernetes operators, databases with backups, TLS, routing and autoscaling out of the box.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚀 A SaaS product of my own</h4>
-      Multi-tenant from day one, built on Laravel, Nuxt and the same platform underneath.
-    </td>
-  </tr>
-</table>
-
-## 🛠️ Things I've built
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📇 CRM systems</h4>
-      Sales pipelines, client records, roles and integrations.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🪙 Crypto systems</h4>
-      Crypto products and their integrations, where every transaction has to add up.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛒 E-commerce</h4>
-      Online stores and shop templates with catalogs and payments.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧭 Admin panels &amp; back-office</h4>
-      Nova and Filament tooling used by whole teams every day.
-    </td>
-  </tr>
-</table>
-
-…and plenty more in the same spirit: from internal tools to products with real money flowing through them.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img alt="Now building: an ops platform for Kubernetes and a SaaS product of my own. Built before: CRM systems, crypto systems, e-commerce, admin panels and back-office." src="assets/work-light.svg" width="100%">
+</picture>
 
 ## 🧰 Tech stack
 
-<table>
-  <tr>
-    <td><b>Platform &amp; Cloud</b></td>
-    <td><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/-Helm-0F1689?style=flat-square&amp;logo=helm&amp;logoColor=white" alt="Helm" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/-Traefik-24A1C1?style=flat-square&amp;logo=traefikproxy&amp;logoColor=white" alt="Traefik" /> <img src="https://img.shields.io/badge/-Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square" alt="AWS" /> <img src="https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/-Nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="Nginx" /> <img src="https://img.shields.io/badge/-Let's_Encrypt-003A70?style=flat-square&amp;logo=letsencrypt&amp;logoColor=white" alt="Let's Encrypt" /> <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/-Octane-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Octane" /> <img src="https://img.shields.io/badge/-Horizon-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Horizon" /> <img src="https://img.shields.io/badge/-Reverb-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Reverb" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/-Filament-FDAE4B?style=flat-square&amp;logo=filament&amp;logoColor=black" alt="Filament" /> <img src="https://img.shields.io/badge/-Nova-252D37?style=flat-square&amp;logo=laravelnova&amp;logoColor=white" alt="Nova" /> <img src="https://img.shields.io/badge/-Livewire-FB70A9?style=flat-square&amp;logo=livewire&amp;logoColor=white" alt="Livewire" /> <img src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&amp;logo=graphql&amp;logoColor=white" alt="GraphQL" /> <img src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /></td>
-  </tr>
-  <tr>
-    <td><b>Data &amp; Messaging</b></td>
-    <td><img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/-Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/-Typesense-D90368?style=flat-square" alt="Typesense" /> <img src="https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch" /> <img src="https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ" /> <img src="https://img.shields.io/badge/-S3_%2F_R2-569A31?style=flat-square" alt="S3 / R2" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=black" alt="Vue.js" /> <img src="https://img.shields.io/badge/-Nuxt-00DC82?style=flat-square&amp;logo=nuxt&amp;logoColor=black" alt="Nuxt" /> <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/-Pinia-FFD859?style=flat-square&amp;logo=pinia&amp;logoColor=black" alt="Pinia" /> <img src="https://img.shields.io/badge/-Inertia-9553E9?style=flat-square&amp;logo=inertia&amp;logoColor=white" alt="Inertia" /> <img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" /></td>
-  </tr>
-  <tr>
-    <td><b>Delivery &amp; Observability</b></td>
-    <td><img src="https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/-GitLab_CI-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab CI" /> <img src="https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins" /> <img src="https://img.shields.io/badge/-Sentry-362D59?style=flat-square&amp;logo=sentry&amp;logoColor=white" alt="Sentry" /> <img src="https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&amp;logo=vitest&amp;logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/-OpenAPI-6BA539?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" alt="OpenAPI" /></td>
-  </tr>
-  <tr>
-    <td><b>AI-assisted engineering</b></td>
-    <td><img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/-MCP-000000?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/-GitHub_Copilot-000000?style=flat-square&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" /></td>
-  </tr>
-  <tr>
-    <td><b>Daily tools</b></td>
-    <td><img src="https://img.shields.io/badge/-macOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/-Zed-084CCF?style=flat-square&amp;logo=zedindustries&amp;logoColor=white" alt="Zed" /> <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/-Bitbucket-0052CC?style=flat-square&amp;logo=bitbucket&amp;logoColor=white" alt="Bitbucket" /> <img src="https://img.shields.io/badge/-Jira-0052CC?style=flat-square&amp;logo=jira&amp;logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/-Notion-000000?style=flat-square&amp;logo=notion&amp;logoColor=white" alt="Notion" /> <img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Figma" /> <img src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" /></td>
-  </tr>
-</table>
-
-<details>
-<summary><b>➕ Also worked with</b> <i>(click to expand)</i></summary>
-<br/>
-<p><img src="https://img.shields.io/badge/-Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular" /> <img src="https://img.shields.io/badge/-Vuetify-1867C0?style=flat-square&amp;logo=vuetify&amp;logoColor=white" alt="Vuetify" /> <img src="https://img.shields.io/badge/-Sass-CC6699?style=flat-square&amp;logo=sass&amp;logoColor=white" alt="Sass" /> <img src="https://img.shields.io/badge/-jQuery-0769AD?style=flat-square&amp;logo=jquery&amp;logoColor=white" alt="jQuery" /> <img src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&amp;logo=webpack&amp;logoColor=black" alt="Webpack" /> <img src="https://img.shields.io/badge/-Gulp-CF4647?style=flat-square&amp;logo=gulp&amp;logoColor=white" alt="Gulp" /> <img src="https://img.shields.io/badge/-Pug-A86454?style=flat-square&amp;logo=pug&amp;logoColor=white" alt="Pug" /> <img src="https://img.shields.io/badge/-Yarn-2C8EBB?style=flat-square&amp;logo=yarn&amp;logoColor=white" alt="Yarn" /> <img src="https://img.shields.io/badge/-npm-CB3837?style=flat-square&amp;logo=npm&amp;logoColor=white" alt="npm" /> <img src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&amp;logo=eslint&amp;logoColor=white" alt="ESLint" /> <img src="https://img.shields.io/badge/-Swagger-85EA2D?style=flat-square&amp;logo=swagger&amp;logoColor=black" alt="Swagger" /> <img src="https://img.shields.io/badge/-JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/-web3.js-F16822?style=flat-square&amp;logo=web3dotjs&amp;logoColor=white" alt="web3.js" /> <img src="https://img.shields.io/badge/-Trello-0052CC?style=flat-square&amp;logo=trello&amp;logoColor=white" alt="Trello" /> <img src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square" alt="VS Code" /> <img src="https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" /></p>
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack: Kubernetes, Helm, Docker, Terraform, Cloudflare, PHP, Laravel, Octane, Horizon, Reverb, Nova, Filament, GraphQL, PostgreSQL, Redis, TypeScript, Vue.js, Nuxt and more" src="assets/stack-light.svg" width="100%">
+</picture>
 
 ## 🏗️ How I build a platform
 
@@ -199,58 +104,69 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 🙂 Off the clock
 
-- 👦 Dad of a son, my favourite project of all
-- 🐶 Dog dad to a Maltipoo
-- 🏂 Snowboarding whenever there is snow
-- 🎧 Coding to techno on <img src="https://img.shields.io/badge/-Spotify-1ED760?style=flat-square&amp;logo=spotify&amp;logoColor=black" alt="Spotify" />
-- 🔊 Listening at home on <img src="https://img.shields.io/badge/-Harman_Kardon-000000?style=flat-square" alt="Harman Kardon" />
-- 🪙 Investing in crypto <img src="https://img.shields.io/badge/-Bitcoin-F7931A?style=flat-square&amp;logo=bitcoin&amp;logoColor=black" alt="Bitcoin" />
-- 🚗 Drive an <img src="https://img.shields.io/badge/-Audi-BB0A30?style=flat-square&amp;logo=audi&amp;logoColor=white" alt="Audi" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img alt="Off the clock: dad of a son, Maltipoo dog, snowboarding, techno on Spotify, Harman Kardon, crypto, Audi" src="assets/about-light.svg" width="100%">
+</picture>
 
 ## 📬 Let's talk
 
-Building something that has to scale? I'm happy to talk architecture, platforms and hard problems.
-Write to **[work.stpnnk@gmail.com](mailto:work.stpnnk@gmail.com)** or ping me on Telegram **[@stepanenko3](https://t.me/stepanenko3)**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/talk-dark.svg">
+  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems." src="assets/talk-light.svg" width="100%">
+</picture>
 
-<p><a href="mailto:work.stpnnk@gmail.com"><img src="https://img.shields.io/badge/-Email-7C3AED?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a> <a href="https://t.me/stepanenko3"><img src="https://img.shields.io/badge/-Telegram-7C3AED?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a> <a href="https://github.com/stepanenko3"><img src="https://img.shields.io/badge/-GitHub-7C3AED?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a> <a href="https://instagram.com/stepanenko3"><img src="https://img.shields.io/badge/-Instagram-7C3AED?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a> </p>
+<p align="center">
+<a href="mailto:work.stpnnk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email" src="assets/btn-email-light.svg" height="40"></picture></a>
+<a href="https://t.me/stepanenko3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg"><img alt="Telegram" src="assets/btn-telegram-light.svg" height="40"></picture></a>
+<a href="https://github.com/stepanenko3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg"><img alt="GitHub" src="assets/btn-github-light.svg" height="40"></picture></a>
+<a href="https://instagram.com/stepanenko3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg"><img alt="Instagram" src="assets/btn-instagram-light.svg" height="40"></picture></a>
+<a href="https://www.buymeacoffee.com/stepanenko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-coffee-dark.svg"><img alt="Buy me a coffee" src="assets/btn-coffee-light.svg" height="40"></picture></a>
+</p>
 
-If my open-source packages below save you time, you can <a href="https://www.buymeacoffee.com/stepanenko"><img alt="Buy me a coffee" src="https://img.shields.io/badge/-Buy_me_a_coffee-312E81?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=white"></a>
+<p align="center"><sub>Email: <a href="mailto:work.stpnnk@gmail.com">work.stpnnk@gmail.com</a> · Telegram: <a href="https://t.me/stepanenko3">@stepanenko3</a></sub></p>
 
 ## 📦 Open source
 
-**4,164,602 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,164,065 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
-<details open>
-<summary><b>Laravel Nova</b></summary>
-<br/>
+<p align="center">
+<a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: A toolbox of everyday helpers for Laravel apps." src="assets/pkg-laravel-helpers-light.svg" width="49%"></picture></a>
+<a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Run Artisan and shell commands straight from Nova." src="assets/pkg-nova-command-runner-light.svg" width="49%"></picture></a>
+<a href="https://github.com/stepanenko3/nova-json"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-json-dark.svg"><img alt="Nova JSON: Spread one JSON column across many validated Nova fields." src="assets/pkg-nova-json-light.svg" width="49%"></picture></a>
+<a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: Read CPU, RAM and disk usage of the host from Laravel." src="assets/pkg-laravel-system-resources-light.svg" width="49%"></picture></a>
+<a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Great pagination generator for Laravel" src="assets/pkg-laravel-pagination-light.svg" width="49%"></picture></a>
+<a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock…" src="assets/pkg-nova-cards-light.svg" width="49%"></picture></a>
+</p>
+
+<details>
+<summary><b>📚 All 25 packages</b> <i>(click to expand)</i></summary>
+
+<h4>Laravel Nova</h4>
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,193,088 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,025 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,303 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,907 | 27 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,192,799 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 365,964 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,283 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,894 | 27 |
 | **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,989 | 13 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,094 | 12 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,089 | 12 |
 | **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v7.1.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,696 | 16 |
-| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,557 | 10 |
+| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,556 | 10 |
 | **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v1.0.3`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Nova BooleanGroup advanced field based on native Nova field | 30,989 | 7 |
 | **[Nova Settings](https://github.com/stepanenko3/nova-settings)** [`v1.1.2`](https://packagist.org/packages/stepanenko3/nova-settings)<br/>App settings managed with native Nova fields. | 26,766 | 33 |
 | **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** [`v3.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field)<br/>A Nova field for spatie/laravel-medialibrary. | 18,104 | 18 |
 | **[Nova Image Tags](https://github.com/stepanenko3/nova-image-tags)** [`v1.0.2`](https://packagist.org/packages/stepanenko3/nova-image-tags)<br/>An image tags picker field for Nova. | 159 | 7 |
 
-</details>
-
-<details open>
-<summary><b>Laravel</b></summary>
-<br/>
+<h4>Laravel</h4>
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,022 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,550 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,455 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,896 | 6 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,413,917 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,525 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,446 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,887 | 6 |
 | **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>A convenient way to initialize your application | 801 | 5 |
 | **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v1.1.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Approve or reject any Eloquent model before it goes live. | 207 | 6 |
 | **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v1.4.3`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Take control over your Laravel app version | 177 | 5 |
@@ -258,11 +174,7 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 | **[Composer Versions Check](https://github.com/stepanenko3/composer-versions-check)** [`v0.1.3`](https://packagist.org/packages/stepanenko3/composer-versions-check)<br/>Checks if packages are up to date to last major versions after update | 32 | 6 |
 | **[Laravel Favorite](https://github.com/stepanenko3/laravel-favorite)** [`1.0.2`](https://packagist.org/packages/stepanenko3/laravel-favorite)<br/>Favorite / follow / remember for Eloquent models. | 20 | 5 |
 
-</details>
-
-<details open>
-<summary><b>JavaScript &amp; TypeScript</b></summary>
-<br/>
+<h4>JavaScript &amp; TypeScript</h4>
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
@@ -276,9 +188,9 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 
 <sub>
 
-🌫 Right now in Kyiv: **2°C**, feels like -1°C, fog · sunrise 07:55 · sunset 15:56
+☁️ Right now in Kyiv: **3°C**, feels like 0°C, overcast · sunrise 07:55 · sunset 15:56
 
-This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 16:06 EET
+This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 17:49 EET
 
 </sub>
 

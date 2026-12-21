@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-label="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.">
+  <title>Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #a78bfa; }
+      .title { font-size: 17px; font-weight: 700; fill: #f5f3ff; }
+      .body { font-size: 14px; fill: #a9a6c9; }
+      .dim { fill: #8f8cb5; }
+      .rise { opacity: 0; animation: rise .7s ease-out forwards; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="195" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <text x="28" y="54" class="rise" style="font-size:22px;font-weight:800;fill:#f5f3ff">Building something that has to scale?</text>
+  <g class="rise" style="animation-delay:0.10s"><text x="28" y="86" class="body" style="font-size:15px">I'm happy to talk architecture, platforms and hard problems. Email</text><text x="28" y="108" class="body" style="font-size:15px">or Telegram work best.</text></g>
+
+  <g class="rise" style="animation-delay:0.20s">
+    <rect x="520" y="24" width="356" height="148" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="538" cy="40" r="4.5" fill="#f87171"/><circle cx="552" cy="40" r="4.5" fill="#fbbf24"/><circle cx="566" cy="40" r="4.5" fill="#34d399"/>
+    <clipPath id="cmd"><rect x="552" y="68" height="22" width="0">
+      <animate attributeName="width" dur="8s" repeatCount="indefinite" values="0;0;278.04;278.04" keyTimes="0;0.1;0.35;1"/>
+    </rect></clipPath>
+    <text x="538" y="84" class="mono" style="font-size:13px;fill:#a78bfa">$</text>
+    <text x="552" y="84" class="mono" clip-path="url(#cmd)" style="font-size:13px;fill:#f5f3ff">ping artem --topic &quot;your platform&quot;</text>
+    <text x="538" y="112" class="mono" opacity="0" style="font-size:12.5px;fill:#22c55e">✓ message delivered<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.42;0.44;1"/></text>
+    <text x="538" y="132" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">→ architecture · platforms · SaaS<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.48;0.5;1"/></text>
+    <text x="538" y="152" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">→ based in Kyiv, Ukraine<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.54;0.56;1"/></text>
+  </g>
+</svg>

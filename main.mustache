@@ -5,7 +5,6 @@
   <img alt="{{ me.firstName }} {{ me.lastName }} — {{ me.role }}" src="assets/header-light.svg" width="100%">
 </picture>
 <br/><br/>
-<a href="https://github.com/{{ me.username }}/StandWithUkraine"><img alt="Stand with Ukraine" src="https://img.shields.io/badge/stand_with-Ukraine-FFD500?style=flat-square&amp;labelColor=0057B7"></a>
 <a href="https://github.com/{{ me.username }}"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2F{{ me.username }}&amp;label=profile%20views&amp;labelColor=%23{{ brand.surface }}&amp;countColor=%23{{ brand.primary }}&amp;style=flat-square"></a>
 {{ #followers }}
 <a href="https://github.com/{{ me.username }}?tab=followers"><img alt="Followers" src="https://img.shields.io/badge/followers-{{ followers }}-{{ brand.primary }}?style=flat-square&amp;labelColor={{ brand.surface }}&amp;logo=github&amp;logoColor=white"></a>
@@ -14,99 +13,39 @@
 <br/><br/>
 </div>
 
-![Stand With Ukraine](https://raw.githubusercontent.com/{{ me.username }}/StandWithUkraine/main/banner2-direct.svg)
+<a href="https://github.com/{{ me.username }}/StandWithUkraine">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ukraine-dark.svg">
+  <img alt="Stand with Ukraine. Day {{ warDay }} of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
+</picture>
+</a>
 
 ## Hi, I'm {{ me.firstName }} 👋
 
-I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged.
-
-I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **{{ totalDownloadsExact }}** times.
+I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged. I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms and the infrastructure-as-code underneath.
 
 > Good platforms scale on their own, deploy without downtime and are boring to operate. That's the job.
 
 **Right now I'm focused on** &nbsp; {{{ focus }}}
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🏗️ Architecture</h4>
-      Domain-driven design, modular monoliths that split into services only when it pays off, event-driven flows and clear API contracts.
-    </td>
-    <td width="50%" valign="top">
-      <h4>☸️ Kubernetes platforms</h4>
-      Custom operators and CRDs, Helm charts, Traefik ingress, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚡ High-load backends</h4>
-      Laravel Octane, Horizon queues, Redis, tuned PostgreSQL, Typesense / Elasticsearch search and realtime with Reverb.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔐 Reliability &amp; security</h4>
-      Terraform for AWS and Cloudflare, WAF and DNSSEC, backups with point-in-time recovery, zero-downtime deploys, Sentry.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧩 Multi-tenant SaaS</h4>
-      Tenancy, billing with Stripe, roles and permissions, and admin panels on Filament and Nova that teams actually like using.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🖥️ Product front-ends</h4>
-      Nuxt, Vue and TypeScript with SSR and design systems, covered by Vitest and Playwright.
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg">
+  <img alt="What I do: architecture, Kubernetes platforms, high-load backends, reliability and security, multi-tenant SaaS, product front-ends" src="assets/capabilities-light.svg" width="100%">
+</picture>
 
-<p>{{{ practices }}}</p>
+## 🔭 Projects
 
-## 🔭 Now building
-
-<table>
-  <tr>
-{{ #building }}
-    <td width="50%" valign="top">
-      <h4>{{ emoji }} {{ title }}</h4>
-      {{ text }}
-    </td>
-{{ /building }}
-  </tr>
-</table>
-
-## 🛠️ Things I've built
-
-<table>
-{{ #builtBefore }}
-  <tr>
-{{ #. }}
-    <td width="50%" valign="top">
-      <h4>{{ emoji }} {{ title }}</h4>
-      {{ text }}
-    </td>
-{{ /. }}
-  </tr>
-{{ /builtBefore }}
-</table>
-
-…and plenty more in the same spirit: from internal tools to products with real money flowing through them.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img alt="Now building: an ops platform for Kubernetes and a SaaS product of my own. Built before: CRM systems, crypto systems, e-commerce, admin panels and back-office." src="assets/work-light.svg" width="100%">
+</picture>
 
 ## 🧰 Tech stack
 
-<table>
-{{ #skills }}
-  <tr>
-    <td><b>{{ group }}</b></td>
-    <td>{{{ badges }}}</td>
-  </tr>
-{{ /skills }}
-</table>
-
-<details>
-<summary><b>➕ Also worked with</b> <i>(click to expand)</i></summary>
-<br/>
-<p>{{{ alsoWorkedWith }}}</p>
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack: Kubernetes, Helm, Docker, Terraform, Cloudflare, PHP, Laravel, Octane, Horizon, Reverb, Nova, Filament, GraphQL, PostgreSQL, Redis, TypeScript, Vue.js, Nuxt and more" src="assets/stack-light.svg" width="100%">
+</picture>
 
 ## 🏗️ How I build a platform
 
@@ -169,29 +108,41 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 🙂 Off the clock
 
-{{ #about }}
-- {{ emoji }} {{ text }}{{ #badge }} {{{ badge }}}{{ /badge }}
-{{ /about }}
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img alt="Off the clock: dad of a son, Maltipoo dog, snowboarding, techno on Spotify, Harman Kardon, crypto, Audi" src="assets/about-light.svg" width="100%">
+</picture>
 
 ## 📬 Let's talk
 
-Building something that has to scale? I'm happy to talk architecture, platforms and hard problems.
-Write to **[{{ me.email }}](mailto:{{ me.email }})** or ping me on Telegram **[@{{ me.telegram }}](https://t.me/{{ me.telegram }})**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/talk-dark.svg">
+  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems." src="assets/talk-light.svg" width="100%">
+</picture>
 
-<p>{{ #contacts }}<a href="{{{ url }}}">{{{ badge }}}</a> {{ /contacts }}</p>
+<p align="center">
+{{ #buttons }}
+<a href="{{{ url }}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-{{ slug }}-dark.svg"><img alt="{{ label }}" src="assets/btn-{{ slug }}-light.svg" height="40"></picture></a>
+{{ /buttons }}
+</p>
 
-{{ #me.buymeacoffee }}
-If my open-source packages below save you time, you can <a href="https://www.buymeacoffee.com/{{ me.buymeacoffee }}"><img alt="Buy me a coffee" src="https://img.shields.io/badge/-Buy_me_a_coffee-{{ brand.surface }}?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=white"></a>
-{{ /me.buymeacoffee }}
+<p align="center"><sub>Email: <a href="mailto:{{ me.email }}">{{ me.email }}</a> · Telegram: <a href="https://t.me/{{ me.telegram }}">@{{ me.telegram }}</a></sub></p>
 
 ## 📦 Open source
 
 **{{ totalDownloadsExact }} downloads** across **{{ packageCount }} packages** for Laravel, Laravel Nova and JavaScript.
 
+<p align="center">
+{{ #topPackages }}
+<a href="{{{ url }}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-{{ repo }}-dark.svg"><img alt="{{ alt }}" src="assets/pkg-{{ repo }}-light.svg" width="49%"></picture></a>
+{{ /topPackages }}
+</p>
+
+<details>
+<summary><b>📚 All {{ packageCount }} packages</b> <i>(click to expand)</i></summary>
+
 {{ #packageGroups }}
-<details open>
-<summary><b>{{ group }}</b></summary>
-<br/>
+<h4>{{ group }}</h4>
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
@@ -199,9 +150,9 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 | **[{{ title }}]({{{ url }}})** [`{{ version }}`]({{{ registryUrl }}})<br/>{{{ description }}} | {{ downloadsLabel }} | {{ stars }} |
 {{ /items }}
 
+{{ /packageGroups }}
 </details>
 
-{{ /packageGroups }}
 ---
 
 <sub>

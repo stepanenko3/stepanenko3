@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="464" height="192" viewBox="-12 -12 464 192" role="img" aria-label="Nova Command Runner v4.5.1: Run Artisan and shell commands straight from Nova. 1,192,799 downloads, 36 stars.">
-  <title>Nova Command Runner v4.5.1: Run Artisan and shell commands straight from Nova. 1,192,799 downloads, 36 stars.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="192" viewBox="-12 -12 464 192" role="img" aria-label="Nova Command Runner v4.5.1: Run Artisan and shell commands straight from Nova. 1,193,088 downloads, 36 stars.">
+  <title>Nova Command Runner v4.5.1: Run Artisan and shell commands straight from Nova. 1,193,088 downloads, 36 stars.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
@@ -33,5 +33,5 @@
   <text x="80.15200000000002" y="128" class="body" style="font-size:12.5px">downloads</text>
   <text x="420" y="128" text-anchor="end" style="font-size:13px;fill:#a9a6c9">★ 36</text>
   <rect x="20" y="140" width="400" height="6" rx="3" fill="#251e50"/>
-  <rect x="20" y="140" width="367.3937" height="6" rx="3" fill="url(#accent)" class="grow"/>
+  <rect x="20" y="140" width="367.4245" height="6" rx="3" fill="url(#accent)" class="grow"/>
 </svg>

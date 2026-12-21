@@ -1,524 +1,206 @@
-// index.js
-import 'dotenv/config' // see https://github.com/motdotla/dotenv#how-do-i-use-dotenv-with-import
+// Builds README.md and the SVG cards in assets/ from config.js and live data.
+// Run: node index.js  (GITHUB_TOKEN or STATS_TOKEN enables the GitHub numbers)
+import 'dotenv/config';
 import Mustache from 'mustache';
-import fetch from 'node-fetch';
 import fs from 'fs';
+import * as config from './config.js';
+import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
+import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
 
-const templates = {
-    main: {
-        path: './main.mustache',
-        removeLineBreaks: false,
-    },
-    package: {
-        path: './package.mustache',
-        removeLineBreaks: true,
-    },
-};
+const CACHE = './data/cache.json';
+const { me } = config;
 
-/**
-  * DATA is the object that contains all
-  * the data to be provided to Mustache
-  * Notice the "name" and "date" property.
-*/
+function readCache() {
+    try {
+        return JSON.parse(fs.readFileSync(CACHE, 'utf8'));
+    } catch {
+        return { github: null, packages: {} };
+    }
+}
 
-function getRefreshDate() {
-    let DATA = {
-        me: {
-            first_name: 'Artem',
-            last_name: 'Stepanenko',
-            username: 'stepanenko3',
-            startWorkingYear: 2016,
-            buymeacoffee: 'stepanenko',
-        },
+// Run a fetch; on failure log it and use the last good value instead.
+async function attempt(label, task, fallback) {
+    try {
+        return await task();
+    } catch (error) {
+        console.warn(`⚠ ${label}: ${error.message}${fallback ? ' (using cached data)' : ''}`);
+        return fallback ?? null;
+    }
+}
 
-        readmeUpdatedInfo: true,
-        badgeStyle: 'flat',
+// shields.io static badge text: "-" and "_" have to be doubled, spaces become "_".
+function shieldText(text) {
+    return encodeURIComponent(text.replace(/-/g, '--').replace(/_/g, '__').replace(/ /g, '_'));
+}
 
-        skills: [
-            {
-                key: 'PHP',
-                color: '777BB4',
-                logo: 'php',
-            },
-            {
-                key: 'Laravel',
-                color: 'FF2D20',
-                logo: 'laravel',
-            },
-            {
-                key: 'Filament',
-                color: 'FDAE4B',
-                logo: 'filament',
-            },
-            {
-                key: 'Nuxt',
-                color: '00DC82',
-                logo: 'nuxt',
-            },
-            {
-                key: 'Docker',
-                color: '46a2f1',
-                logo: 'docker',
-            },
-            {
-                key: 'Nova',
-                color: '252D37',
-                logo: 'laravelnova',
-            },
-            {
-                key: 'JavaScript',
-                color: 'F7DF1E',
-                logo: 'javascript',
-            },
-            {
-                key: 'Vue.js',
-                color: '777BB4',
-                logo: 'vue.js',
-            },
-            {
-                key: 'PostgreSQL',
-                color: '316192',
-                logo: 'postgresql',
-            },
-            {
-                key: 'MySQL',
-                color: '4479A1',
-                logo: 'mysql',
-            },
-            {
-                key: 'JSON',
-                color: '0000',
-                logo: 'json',
-            },
-            {
-                key: 'Git',
-                color: 'F05032',
-                logo: 'git',
-            },
-            {
-                key: 'Redis',
-                color: 'DC382D',
-                logo: 'redis',
-            },
-            {
-                key: 'ElasticSearch',
-                color: '005571',
-                logo: 'elasticsearch',
-            },
-            {
-                key: 'HTML5',
-                color: 'E34F26',
-                logo: 'html5',
-            },
-            {
-                key: 'CSS3',
-                color: '1572B6',
-                logo: 'css3',
-            },
-            {
-                key: 'TypeScript',
-                color: '007ACC',
-                logo: 'typescript',
-            },
-            {
-                key: 'SASS',
-                color: 'CC6699',
-                logo: 'sass',
-            },
-            {
-                key: 'Markdown',
-                color: '000000',
-                logo: 'markdown',
-            },
-            {
-                key: 'Angular',
-                color: 'E23237',
-                logo: 'angular',
-            },
-            {
-                key: 'Tailwind_CSS',
-                color: '38B2AC',
-                logo: 'tailwindcss',
-            },
-            {
-                key: 'jQuery',
-                color: '0769AD',
-                logo: 'jquery',
-            },
-            {
-                key: 'Json_Web_Tokens',
-                color: '323330',
-                logo: 'json-web-tokens',
-                logoColor: 'pink',
-            },
-            {
-                key: 'Editor_Config',
-                color: '000',
-                logo: 'editorconfig',
-            },
-            {
-                key: 'Jira',
-                color: '0052CC',
-                logo: 'jira',
-            },
-            {
-                key: 'Notion',
-                color: '000',
-                logo: 'notion',
-            },
-            {
-                key: 'Trello',
-                color: '0052CC',
-                logo: 'trello',
-            },
-            {
-                key: 'GitLab',
-                color: '330F63',
-                logo: 'gitlab',
-            },
-            {
-                key: 'GitHub',
-                color: '100000',
-                logo: 'github',
-            },
-            {
-                key: 'BitBucket',
-                color: '0052CC',
-                logo: 'bitbucket',
-            },
-            {
-                key: 'Figma',
-                color: 'F24E1E',
-                logo: 'figma',
-            },
-            {
-                key: 'Webpack',
-                color: '8DD6F9',
-                logo: 'webpack',
-            },
-            {
-                key: 'NPM',
-                color: 'CB3837',
-                logo: 'npm',
-            },
-            {
-                key: 'rabbitmq',
-                color: '%23FF6600',
-                logo: 'rabbitmq',
-            },
-            {
-                key: 'eslint',
-                color: '3A33D1',
-                logo: 'eslint',
-            },
-            {
-                key: 'Jenkins',
-                color: 'D24939',
-                logo: 'Jenkins',
-            },
-            {
-                key: 'RSS',
-                color: 'FFA500',
-                logo: 'rss',
-            },
-            {
-                key: 'GitHub_Actions',
-                color: '2088FF',
-                logo: 'github-actions',
-            },
-            {
-                key: 'Gulp',
-                color: 'CF4647',
-                logo: 'gulp',
-            },
-            {
-                key: 'Postman',
-                color: 'FF6C37',
-                logo: 'postman',
-            },
-            {
-                key: 'Shell_Script',
-                color: '121011',
-                logo: 'gnu-bash',
-            },
-            {
-                key: 'Swagger',
-                color: '85EA2D',
-                logo: 'Swagger',
-            },
-            {
-                key: 'Vite',
-                color: 'B73BFE',
-                logo: 'vite',
-            },
-            {
-                key: 'web3.js',
-                color: 'F16822',
-                logo: 'web3.js',
-            },
-            {
-                key: 'Vuetify',
-                color: '1867C0',
-                logo: 'vuetify',
-            },
-            {
-                key: 'Yarn',
-                color: '2C8EBB',
-                logo: 'yarn',
-            },
-            {
-                key: 'Pug',
-                color: 'E3C29B',
-                logo: 'pug',
-            },
-            {
-                key: 'MacOS',
-                color: '000000',
-                logo: 'apple',
-            },
-            {
-                key: 'Visual_Studio_Code',
-                color: '0078D4',
-                logo: 'visual-studio-code',
-            },
-        ],
+// Every badge on the page has one shape (flat-square). Tools wear their brand
+// colour; highlights use the primary violet; anything without a colour gets
+// the dark indigo surface.
+function badge({ key, logo, color }, variant = 'tool') {
+    const fill = variant === 'primary' ? brand.primary : (color || brand.surface);
+    const params = new URLSearchParams({ style: 'flat-square' });
+    if (logo) {
+        params.set('logo', logo);
+        params.set('logoColor', isLight(fill) ? 'black' : 'white');
+    }
+    const url = `https://img.shields.io/badge/-${shieldText(key)}-${fill}?${params}`;
+    return `<img src="${url.replace(/&/g, '&amp;')}" alt="${key}" />`;
+}
 
-        novaPackages: [
-            {
-                name: 'Nova Command Runner',
-                key: 'nova-command-runner',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Logs Tool',
-                key: 'nova-logs-tool',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Settings',
-                key: 'nova-settings',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Cards',
-                key: 'nova-cards',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Media Field',
-                key: 'nova-media-field',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Boolean Group Field',
-                key: 'nova-boolean-group-field',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Health',
-                key: 'nova-health',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Markdown',
-                key: 'nova-markdown',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova JSON',
-                key: 'nova-json',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Menu Collapsed',
-                key: 'nova-menu-collapsed',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Nova Image Tags',
-                key: 'nova-image-tags',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-        ],
+// Relative luminance check, so logos on yellow or mint badges turn black.
+function isLight(hex) {
+    const [r, g, b] = [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255)
+        .map(c => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.4;
+}
 
-        laravelPackages: [
-            {
-                name: 'Laravel Initializer',
-                key: 'laravel-initializer',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Laravel System Resources',
-                key: 'laravel-system-resources',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Laravel Pagination',
-                key: 'laravel-pagination',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Laravel Helpers',
-                key: 'laravel-helpers',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Laravel Runtime Config',
-                key: 'laravel-runtime-config',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-            {
-                name: 'Laravel Log Viewer',
-                key: 'laravel-log-viewer',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-        ],
+// Text for a Markdown table cell: escape HTML and pipes, keep slashes readable.
+function tableCell(text) {
+    return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\|/g, '\\|').trim();
+}
 
-        otherPackages: [
-            {
-                name: 'Vue3 Nestable',
-                key: 'vue3-nestable',
-                manager: 'npm',
-                packagist: false,
-                npm: true,
-            },
-            {
-                name: 'Composer Versions Check',
-                key: 'composer-versions-check',
-                manager: 'packagist',
-                packagist: true,
-                npm: false,
-            },
-        ],
+function number(n) {
+    return n.toLocaleString('en-US');
+}
 
+async function main() {
+    const cache = readCache();
+    const token = process.env.STATS_TOKEN || process.env.GITHUB_TOKEN;
+    const years = new Date().getFullYear() - me.startWorkingYear;
+
+    const [github, weather] = await Promise.all([
+        attempt('GitHub stats', () => fetchGitHub(me.username, token), cache.github),
+        attempt(
+            'Weather',
+            async () => ({ ...(await fetchWeather(me)), fetchedAt: Date.now() }),
+            // A failed fetch may reuse weather up to 6 hours old, never older.
+            Date.now() - (cache.weather?.fetchedAt ?? 0) < 6 * 3600 * 1000 ? cache.weather : null,
+        ),
+    ]);
+
+    // Packages, with registry numbers merged over the cached ones.
+    const packageGroups = [];
+    let totalDownloads = 0;
+    let packageCount = 0;
+
+    for (const group of config.packages) {
+        const items = await Promise.all(group.items.map(async item => {
+            const registry = item.registry || 'packagist';
+            const name = item.name || `${me.username}/${item.repo}`;
+            const fetcher = registry === 'npm' ? fetchNpm : fetchPackagist;
+            const info = await attempt(`${registry} ${name}`, () => fetcher(name), cache.packages[name]);
+
+            if (info) cache.packages[name] = info;
+
+            const downloads = info?.downloads ?? 0;
+            const registryUrl = registry === 'npm'
+                ? `https://www.npmjs.com/package/${name}`
+                : `https://packagist.org/packages/${name}`;
+
+            totalDownloads += downloads;
+            packageCount++;
+
+            return {
+                ...item,
+                url: `https://github.com/${me.username}/${item.repo}`,
+                registryUrl,
+                registryLabel: registry === 'npm' ? 'npm' : 'Packagist',
+                description: tableCell(item.description || info?.description || github?.repos?.[item.repo]?.description || ''),
+                version: info?.version || '',
+                downloads,
+                downloadsLabel: downloads ? number(downloads) : '—',
+                stars: github?.repos?.[item.repo]?.stars ?? '—',
+            };
+        }));
+
+        items.sort((a, b) => b.downloads - a.downloads);
+        packageGroups.push({ group: group.group, items });
+    }
+
+    // SVG cards, one per colour scheme.
+    fs.mkdirSync('./assets', { recursive: true });
+
+    const headerData = {
+        name: `${me.firstName} ${me.lastName}`,
+        role: me.role,
+        prompt: `~/${me.username} $ whoami`,
+        taglines: config.taglines,
+        footer: `${me.location}  ·  ${years}+ years in production  ·  ${compact(totalDownloads)}+ package downloads`,
+    };
+
+    const metrics = [
+        { value: `${years}+`, label: 'years in production' },
+        { value: compact(totalDownloads), label: 'package downloads' },
+        { value: String(packageCount), label: 'open-source packages' },
+    ];
+
+    if (github) {
+        metrics.push(
+            { value: number(github.stars), label: 'GitHub stars' },
+            { value: number(github.contributionsTotal), label: 'contributions' },
+        );
+    }
+
+    const updated = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: me.timeZone });
+
+    for (const theme of ['dark', 'light']) {
+        fs.writeFileSync(`./assets/header-${theme}.svg`, renderHeader(headerData, theme));
+        fs.writeFileSync(`./assets/platform-${theme}.svg`, renderPlatform(theme));
+        fs.writeFileSync(`./assets/stats-${theme}.svg`, renderStats({ metrics, languages: github?.languages || [], updated }, theme));
+
+        if (github?.calendar) {
+            fs.writeFileSync(`./assets/activity-${theme}.svg`, renderActivity(github.calendar, theme));
+        }
+    }
+
+    // README
+    const view = {
+        me,
+        years,
+        totalDownloads: compact(totalDownloads),
+        totalDownloadsExact: number(totalDownloads),
+        packageCount,
+        skills: config.skills.map(group => ({
+            group: group.group,
+            badges: group.items.map(item => badge(item)).join(' '),
+        })),
+        practices: config.practices
+            .map(text => badge({ key: text }, 'primary'))
+            .join(' '),
+        alsoWorkedWith: config.alsoWorkedWith.map(item => badge(item)).join(' '),
+        packageGroups,
+        about: config.about.map(item => ({
+            ...item,
+            badge: item.badge ? badge(item.badge) : '',
+        })),
+        focus: config.focus.map(item => badge(item, 'primary')).join(' '),
+        building: config.building,
+        // Rows of two cards.
+        builtBefore: config.builtBefore.reduce((rows, item, i) => (i % 2 ? rows[rows.length - 1].push(item) : rows.push([item]), rows), []),
+        contacts: config.contacts.map(contact => ({
+            ...contact,
+            badge: badge({ key: contact.label, logo: contact.logo }, 'primary'),
+        })),
+        weather: weather && { ...weather, city: 'Kyiv' },
+        followers: github?.followers ?? null,
+        brand,
+        hasActivity: Boolean(github?.calendar) || fs.existsSync('./assets/activity-light.svg'),
         date: new Date().toLocaleDateString('en-GB', {
-            weekday: 'long',
-            month: 'long',
-            day: 'numeric',
-            hour: 'numeric',
-            minute: 'numeric',
-            timeZoneName: 'short',
-            timeZone: 'Europe/Kiev',
+            weekday: 'long', month: 'long', day: 'numeric',
+            hour: 'numeric', minute: 'numeric', timeZoneName: 'short', timeZone: me.timeZone,
         }),
     };
 
-    DATA.package = function () {
-        return {
-            npm: this.key,
-            packagist: `${DATA.me.username}/${this.key}`,
-        }[this.manager];
-    };
+    const template = fs.readFileSync('./main.mustache', 'utf8');
+    fs.writeFileSync('README.md', Mustache.render(template, view));
 
-    return DATA;
+    fs.mkdirSync('./data', { recursive: true });
+    fs.writeFileSync(CACHE, `${JSON.stringify({ github: github ?? cache.github, weather: weather ?? null, packages: cache.packages }, null, 2)}\n`);
+
+    console.log(`README.md built: ${packageCount} packages, ${number(totalDownloads)} downloads${github ? `, ${github.stars} stars` : ''}.`);
 }
 
-async function getWeatherInformation() {
-    return fetch(
-        `https://api.openweathermap.org/data/2.5/weather?q=kiev&appid=${process.env.OPEN_WEATHER_MAP_KEY}&units=metric`
-    )
-        .then(r => r.json())
-        .then(r => {
-            let refreshDate = getRefreshDate();
-            let data = {
-                ...refreshDate,
-            };
-
-            if (r.main) {
-                data.city = r.name;
-                data.city_temp = Math.round(r.main.temp);
-                data.city_temp_feels_like = Math.round(r.main.feels_like);
-                data.city_weather = r.weather[0].description;
-                data.city_weather_icon = r.weather[0].icon;
-                data.sun_rise = new Date(r.sys.sunrise * 1000).toLocaleString('en-GB', {
-                    hour: '2-digit',
-                    minute: '2-digit',
-                    timeZone: 'Europe/Kiev',
-                });
-                data.sun_set = new Date(r.sys.sunset * 1000).toLocaleString('en-GB', {
-                    hour: '2-digit',
-                    minute: '2-digit',
-                    timeZone: 'Europe/Kiev',
-                });
-            }
-
-            return data;
-        });
-}
-
-/**
-  * A - We open 'main.mustache'
-  * B - We ask Mustache to render our file with the data
-  * C - We create a README.md file with the generated output
-  */
-async function generateReadMe(data) {
-
-    const partials = {};
-
-    Object
-        .keys(templates)
-        .forEach(n => {
-            const template = templates[n];
-            let content = fs.readFileSync(template.path).toString();
-
-            if (template.removeLineBreaks) {
-                content = content
-                    .replace(/(\r\n|\n|\r)/gm, ' ')
-                    .replace(/\s\s+/g, ' ');
-            }
-
-            partials[n] = content;
-        })
-
-    const main = partials.main || '';
-
-    if (!main)
-        return;
-
-    const output = Mustache.render(main, data, partials);
-
-    fs.writeFileSync('README.md', output);
-}
-
-async function action() {
-
-    /**
-     * Fetches Weather and Generates README
-     */
-    await getWeatherInformation().then(generateReadMe);
-}
-
-action();
+main().catch(error => {
+    console.error(error);
+    process.exit(1);
+});

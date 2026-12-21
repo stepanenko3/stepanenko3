@@ -6,6 +6,14 @@ on:
       - main
   schedule:
     - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-build
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -13,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout current repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup NodeJs 22.x
         uses: actions/setup-node@v4
@@ -24,13 +32,19 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Generate README file
+      - name: Generate README and cards
         run: node index.js
         env:
-          OPEN_WEATHER_MAP_KEY: ${{ secrets.OPEN_WEATHER_MAP_KEY }}
-
-      - name: Commit and Push new README.md to the repository
-        uses: mikeal/publish-to-github-action@master
-        env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH_NAME: 'main'
+          # Optional personal token (read:user, repo) to count private repos and contributions
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "Automated Publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Automated publish: $(date -u) ${GITHUB_SHA}"
+          git pull --rebase origin main
+          git push origin main

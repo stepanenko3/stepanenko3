@@ -133,11 +133,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 **{{ totalDownloadsExact }} downloads** across **{{ packageCount }} packages** for Laravel, Laravel Nova and JavaScript.
 
-<p align="center">
-{{ #topPackages }}
-<a href="{{{ url }}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-{{ repo }}-dark.svg"><img alt="{{ alt }}" src="assets/pkg-{{ repo }}-light.svg" width="49%"></picture></a>
-{{ /topPackages }}
-</p>
+<p>{{ #topPackages }}<a href="{{{ url }}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-{{ repo }}-dark.svg"><img alt="{{ alt }}" src="assets/pkg-{{ repo }}-light.svg" width="50%"></picture></a>{{ /topPackages }}</p>
 
 <details>
 <summary><b>📚 All {{ packageCount }} packages</b> <i>(click to expand)</i></summary>

@@ -181,8 +181,9 @@ async function main() {
         for (const button of buttons) {
             fs.writeFileSync(`./assets/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
         }
-        for (const pkg of topPackages) {
+        for (const [i, pkg] of topPackages.entries()) {
             fs.writeFileSync(`./assets/pkg-${pkg.repo}-${theme}.svg`, renderPackage({
+                side: i % 2 ? 'right' : 'left',
                 title: pkg.title,
                 description: pkg.rawDescription,
                 version: pkg.version,

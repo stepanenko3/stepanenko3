@@ -167,6 +167,23 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 </picture>
 {{ /hasActivity }}
 
+## 🙂 Off the clock
+
+{{ #about }}
+- {{ emoji }} {{ text }}{{ #badge }} {{{ badge }}}{{ /badge }}
+{{ /about }}
+
+## 📬 Let's talk
+
+Building something that has to scale? I'm happy to talk architecture, platforms and hard problems.
+Write to **[{{ me.email }}](mailto:{{ me.email }})** or ping me on Telegram **[@{{ me.telegram }}](https://t.me/{{ me.telegram }})**.
+
+<p>{{ #contacts }}<a href="{{{ url }}}">{{{ badge }}}</a> {{ /contacts }}</p>
+
+{{ #me.buymeacoffee }}
+If my open-source packages below save you time, you can <a href="https://www.buymeacoffee.com/{{ me.buymeacoffee }}"><img alt="Buy me a coffee" src="https://img.shields.io/badge/-Buy_me_a_coffee-{{ brand.surface }}?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=white"></a>
+{{ /me.buymeacoffee }}
+
 ## 📦 Open source
 
 **{{ totalDownloadsExact }} downloads** across **{{ packageCount }} packages** for Laravel, Laravel Nova and JavaScript.
@@ -185,23 +202,6 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 </details>
 
 {{ /packageGroups }}
-## 🙂 Off the clock
-
-{{ #about }}
-- {{ emoji }} {{ text }}{{ #badge }} {{{ badge }}}{{ /badge }}
-{{ /about }}
-
-## 📬 Let's talk
-
-Building something that has to scale? I'm happy to talk architecture, platforms and hard problems.
-Write to **[{{ me.email }}](mailto:{{ me.email }})** or ping me on Telegram **[@{{ me.telegram }}](https://t.me/{{ me.telegram }})**.
-
-<p>{{ #contacts }}<a href="{{{ url }}}">{{{ badge }}}</a> {{ /contacts }}</p>
-
-{{ #me.buymeacoffee }}
-If my packages save you time, you can <a href="https://www.buymeacoffee.com/{{ me.buymeacoffee }}"><img alt="Buy me a coffee" src="https://img.shields.io/badge/-Buy_me_a_coffee-{{ brand.surface }}?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=white"></a>
-{{ /me.buymeacoffee }}
-
 ---
 
 <sub>

@@ -18,7 +18,7 @@
 
 I design and build **large-scale platforms for enterprise teams**: complete, healthy systems that scale on their own and take a traffic spike without anyone getting paged.
 
-I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,602** times.
+I own the whole path from a business problem to a running system: domain architecture, high-load backends, Kubernetes platforms that **scale themselves**, and the infrastructure-as-code underneath. Along the way my open-source packages for Laravel, Nova and JavaScript have been downloaded **4,164,065** times.
 
 > Good platforms scale on their own, deploy without downtime and are boring to operate. That's the job.
 
@@ -32,7 +32,7 @@ I own the whole path from a business problem to a running system: domain archite
     </td>
     <td width="50%" valign="top">
       <h4>☸️ Kubernetes platforms</h4>
-      Custom operators and CRDs in Go, Traefik ingress, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.
+      Custom operators and CRDs, Helm charts, Traefik ingress, cert-manager, CloudNativePG, network policies and HPA / KEDA autoscaling.
     </td>
   </tr>
   <tr>
@@ -65,7 +65,7 @@ I own the whole path from a business problem to a running system: domain archite
   <tr>
     <td width="50%" valign="top">
       <h4>☸️ An ops platform for Kubernetes</h4>
-      My own platform that turns a Kubernetes cluster into a place where teams ship apps without becoming infra experts: custom operators in Go, databases with backups, TLS, routing and autoscaling out of the box.
+      My own platform that turns a Kubernetes cluster into a place where teams ship apps without becoming infra experts: custom Kubernetes operators, databases with backups, TLS, routing and autoscaling out of the box.
     </td>
     <td width="50%" valign="top">
       <h4>🚀 A SaaS product of my own</h4>
@@ -110,7 +110,7 @@ I own the whole path from a business problem to a running system: domain archite
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/-Octane-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Octane" /> <img src="https://img.shields.io/badge/-Horizon-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Horizon" /> <img src="https://img.shields.io/badge/-Reverb-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Reverb" /> <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/-Filament-FDAE4B?style=flat-square&amp;logo=filament&amp;logoColor=black" alt="Filament" /> <img src="https://img.shields.io/badge/-Nova-252D37?style=flat-square&amp;logo=laravelnova&amp;logoColor=white" alt="Nova" /> <img src="https://img.shields.io/badge/-Livewire-FB70A9?style=flat-square&amp;logo=livewire&amp;logoColor=white" alt="Livewire" /> <img src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&amp;logo=graphql&amp;logoColor=white" alt="GraphQL" /> <img src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /></td>
+    <td><img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/-Octane-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Octane" /> <img src="https://img.shields.io/badge/-Horizon-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Horizon" /> <img src="https://img.shields.io/badge/-Reverb-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Reverb" /> <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/-Filament-FDAE4B?style=flat-square&amp;logo=filament&amp;logoColor=black" alt="Filament" /> <img src="https://img.shields.io/badge/-Nova-252D37?style=flat-square&amp;logo=laravelnova&amp;logoColor=white" alt="Nova" /> <img src="https://img.shields.io/badge/-Livewire-FB70A9?style=flat-square&amp;logo=livewire&amp;logoColor=white" alt="Livewire" /> <img src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&amp;logo=graphql&amp;logoColor=white" alt="GraphQL" /> <img src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /></td>
   </tr>
   <tr>
     <td><b>Data &amp; Messaging</b></td>
@@ -218,7 +218,7 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 
 ## 📦 Open source
 
-**4,164,602 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,164,065 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <details open>
 <summary><b>Laravel Nova</b></summary>
@@ -226,14 +226,14 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,193,088 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,025 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,303 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,907 | 27 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,192,799 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 365,964 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,283 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,894 | 27 |
 | **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,989 | 13 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,094 | 12 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,089 | 12 |
 | **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v7.1.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,696 | 16 |
-| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,557 | 10 |
+| **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,556 | 10 |
 | **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v1.0.3`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Nova BooleanGroup advanced field based on native Nova field | 30,989 | 7 |
 | **[Nova Settings](https://github.com/stepanenko3/nova-settings)** [`v1.1.2`](https://packagist.org/packages/stepanenko3/nova-settings)<br/>App settings managed with native Nova fields. | 26,766 | 33 |
 | **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** [`v3.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field)<br/>A Nova field for spatie/laravel-medialibrary. | 18,104 | 18 |
@@ -247,10 +247,10 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,022 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,550 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,455 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,896 | 6 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,413,917 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,525 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,446 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,887 | 6 |
 | **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>A convenient way to initialize your application | 801 | 5 |
 | **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v1.1.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Approve or reject any Eloquent model before it goes live. | 207 | 6 |
 | **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v1.4.3`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Take control over your Laravel app version | 177 | 5 |
@@ -278,7 +278,7 @@ If my open-source packages below save you time, you can <a href="https://www.buy
 
 🌫 Right now in Kyiv: **2°C**, feels like -1°C, fog · sunrise 07:55 · sunset 15:56
 
-This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 16:02 EET
+This README rebuilds itself **every 3 hours** with GitHub Actions. Last refresh: Monday 21 December at 16:06 EET
 
 </sub>
 

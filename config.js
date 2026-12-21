@@ -36,7 +36,7 @@ export const building = [
     {
         emoji: '☸️',
         title: 'An ops platform for Kubernetes',
-        text: 'My own platform that turns a Kubernetes cluster into a place where teams ship apps without becoming infra experts: custom operators in Go, databases with backups, TLS, routing and autoscaling out of the box.',
+        text: 'My own platform that turns a Kubernetes cluster into a place where teams ship apps without becoming infra experts: custom Kubernetes operators, databases with backups, TLS, routing and autoscaling out of the box.',
     },
     {
         emoji: '🚀',
@@ -87,7 +87,6 @@ export const skills = [
             { key: 'Octane', color: 'FF2D20', logo: 'laravel' },
             { key: 'Horizon', color: 'FF2D20', logo: 'laravel' },
             { key: 'Reverb', color: 'FF2D20', logo: 'laravel' },
-            { key: 'Go', color: '00ADD8', logo: 'go' },
             { key: 'Node.js', color: '5FA04E', logo: 'nodedotjs' },
             { key: 'Filament', color: 'FDAE4B', logo: 'filament' },
             { key: 'Nova', color: '252D37', logo: 'laravelnova' },

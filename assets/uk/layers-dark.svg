@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="484" viewBox="0 0 900 484" role="img" aria-label="What I do, from the business problem to a running system: Фронтенди продуктів: Nuxt, Vue, TypeScript, SSR, дизайн-системи, Vitest / Playwright. Архітектура: Domain-driven design, модульні моноліти, event-driven потоки, API-контракти. Highload-бекенди: Laravel Octane, черги Horizon, realtime на Reverb, Redis, тюнінг PostgreSQL. Multi-tenant SaaS: Тенантність, білінг на Stripe, ролі й права, панелі Filament / Nova. Платформи на K8s: Власні оператори й CRD, Helm, Traefik, HPA / KEDA, деплой без простою. Інфраструктура: Terraform, AWS, Cloudflare WAF і DNSSEC, бекапи й PITR, моніторинг.">
+  <title>What I do, from the business problem to a running system: Фронтенди продуктів: Nuxt, Vue, TypeScript, SSR, дизайн-системи, Vitest / Playwright. Архітектура: Domain-driven design, модульні моноліти, event-driven потоки, API-контракти. Highload-бекенди: Laravel Octane, черги Horizon, realtime на Reverb, Redis, тюнінг PostgreSQL. Multi-tenant SaaS: Тенантність, білінг на Stripe, ролі й права, панелі Filament / Nova. Платформи на K8s: Власні оператори й CRD, Helm, Traefik, HPA / KEDA, деплой без простою. Інфраструктура: Terraform, AWS, Cloudflare WAF і DNSSEC, бекапи й PITR, моніторинг.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #a78bfa; }
+      .title { font-size: 17px; font-weight: 700; fill: #f5f3ff; }
+      .body { font-size: 14px; fill: #a9a6c9; }
+      .dim { fill: #8f8cb5; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="483" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <text x="40.4" y="38" class="kicker">▾ БІЗНЕС-ЗАДАЧА</text>
+  <text x="876" y="38" text-anchor="end" class="kicker" style="fill:#8f8cb5">кожен шар шляху — мій</text>
+  <line x1="44" y1="46" x2="44" y2="442" stroke="#3f3585" stroke-width="2"/>
+  <line x1="44" y1="46" x2="44" y2="442" stroke="url(#accentV)" stroke-width="3" stroke-dasharray="0 2000">
+    <animate attributeName="stroke-dasharray" dur="10.3s" repeatCount="indefinite"
+      values="0 2000;41 2000;41 2000;109 2000;109 2000;177 2000;177 2000;237 2000;237 2000;297 2000;297 2000;357 2000;357 2000;396 2000;396 2000" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.9126;0.9612;1"/>
+  </line>
+  <g>
+    <rect x="72" y="62" width="804" height="50" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="62" width="804" height="50" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0097;0.0388;0.0922;0.1408;1"/>
+    </rect>
+    <circle cx="44" cy="87" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="87" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0097;0.0388;0.0922;0.1408;1"/>
+    </circle>
+    <line x1="52" y1="87" x2="72" y2="87" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="92.5" class="title" style="font-size:15.5px">Фронтенди продуктів</text>
+    <text x="288" y="92" class="body" style="font-size:14.5px">Nuxt · Vue · TypeScript · SSR · дизайн-системи · Vitest / Playwright</text>
+  </g>
+  <g>
+    <rect x="72" y="122" width="804" height="66" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="122" width="804" height="66" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1359;0.165;0.2184;0.267;1"/>
+    </rect>
+    <circle cx="44" cy="155" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="155" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1359;0.165;0.2184;0.267;1"/>
+    </circle>
+    <line x1="52" y1="155" x2="72" y2="155" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="160.5" class="title" style="font-size:15.5px">Архітектура</text>
+    <text x="288" y="150" class="body" style="font-size:14.5px">Domain-driven design · модульні моноліти · event-driven потоки ·</text>
+    <text x="288" y="170" class="body" style="font-size:14.5px">API-контракти</text>
+  </g>
+  <g>
+    <rect x="72" y="198" width="804" height="50" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="198" width="804" height="50" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2621;0.2913;0.3447;0.3932;1"/>
+    </rect>
+    <circle cx="44" cy="223" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="223" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2621;0.2913;0.3447;0.3932;1"/>
+    </circle>
+    <line x1="52" y1="223" x2="72" y2="223" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="228.5" class="title" style="font-size:15.5px">Highload-бекенди</text>
+    <text x="288" y="228" class="body" style="font-size:14.5px">Laravel Octane · черги Horizon · realtime на Reverb · Redis · тюнінг PostgreSQL</text>
+  </g>
+  <g>
+    <rect x="72" y="258" width="804" height="50" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="258" width="804" height="50" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3883;0.4175;0.4709;0.5194;1"/>
+    </rect>
+    <circle cx="44" cy="283" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="283" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3883;0.4175;0.4709;0.5194;1"/>
+    </circle>
+    <line x1="52" y1="283" x2="72" y2="283" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="288.5" class="title" style="font-size:15.5px">Multi-tenant SaaS</text>
+    <text x="288" y="288" class="body" style="font-size:14.5px">Тенантність · білінг на Stripe · ролі й права · панелі Filament / Nova</text>
+  </g>
+  <g>
+    <rect x="72" y="318" width="804" height="50" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="318" width="804" height="50" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5146;0.5437;0.5971;0.6456;1"/>
+    </rect>
+    <circle cx="44" cy="343" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="343" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5146;0.5437;0.5971;0.6456;1"/>
+    </circle>
+    <line x1="52" y1="343" x2="72" y2="343" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="348.5" class="title" style="font-size:15.5px">Платформи на K8s</text>
+    <text x="288" y="348" class="body" style="font-size:14.5px">Власні оператори й CRD · Helm · Traefik · HPA / KEDA · деплой без простою</text>
+  </g>
+  <g>
+    <rect x="72" y="378" width="804" height="50" rx="10" fill="#151033" stroke="#352b70"/>
+    <rect x="72" y="378" width="804" height="50" rx="10" fill="#a78bfa" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6408;0.6699;0.7233;0.7718;1"/>
+    </rect>
+    <circle cx="44" cy="403" r="6" fill="#0f0c24" stroke="#3f3585" stroke-width="2"/>
+    <circle cx="44" cy="403" r="6" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6408;0.6699;0.7233;0.7718;1"/>
+    </circle>
+    <line x1="52" y1="403" x2="72" y2="403" stroke="#3f3585" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="92" y="408.5" class="title" style="font-size:15.5px">Інфраструктура</text>
+    <text x="288" y="408" class="body" style="font-size:14.5px">Terraform · AWS · Cloudflare WAF і DNSSEC · бекапи й PITR · моніторинг</text>
+  </g>
+  <circle cx="44" cy="87" r="9" fill="#a78bfa" opacity="0" filter="url(#blur)">
+    <animate attributeName="cy" dur="10.3s" repeatCount="indefinite" values="87;87;87;155;155;223;223;283;283;343;343;403;403;442;442" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0.35;0.35;0;0" keyTimes="0;0.0388;0.9126;0.9612;1"/>
+  </circle>
+  <circle cx="44" cy="87" r="4" fill="#fff" opacity="0">
+    <animate attributeName="cy" dur="10.3s" repeatCount="indefinite" values="87;87;87;155;155;223;223;283;283;343;343;403;403;442;442" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.0388;0.9126;0.9612;1"/>
+  </circle>
+  <circle cx="44" cy="442" r="4" fill="none" stroke="#22c55e" stroke-width="2" opacity="0">
+    <animate attributeName="r" dur="10.3s" repeatCount="indefinite" values="4;4;18;18" keyTimes="0;0.7961;0.8835;1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.7;0;0" keyTimes="0;0.7951;0.7961;0.8835;1"/>
+  </circle>
+  <circle cx="44" cy="442" r="9" fill="#22c55e" opacity="0" filter="url(#blur)">
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.45;.45;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/>
+  </circle>
+  <circle cx="44" cy="442" r="4.5" fill="#22c55e" opacity="0">
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/>
+  </circle>
+  <text x="40.4" y="466" class="kicker" style="fill:#22c55e" opacity=".6">✓ ПРАЦЮЮЧА СИСТЕМА<animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values=".6;.6;1;1;.6;.6" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/></text>
+  <text x="40.4" y="466" class="kicker" style="fill:#22c55e" opacity="0" filter="url(#blur)">✓ ПРАЦЮЮЧА СИСТЕМА<animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.6;.6;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/></text>
+  <text x="876" y="466" text-anchor="end" class="kicker" style="fill:#8f8cb5">масштабується сама · деплой без простою</text>
+</svg>

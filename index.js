@@ -7,9 +7,49 @@ import * as config from './config.js';
 import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
 import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
 import { renderAbout, renderButton, renderLayers, renderPackage, renderStack, renderStatus, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
+import { setLang, locale, num } from './lib/i18n.js';
+import * as uk from './config.uk.js';
 
 const CACHE = './data/cache.json';
 const { me } = config;
+
+const LANGS = [
+    { code: 'en', label: 'English', readme: 'README.md', template: './main.mustache', url: `https://github.com/${me.username}` },
+    { code: 'uk', label: 'Українська', readme: 'README.uk.md', template: './main.uk.mustache', url: `https://github.com/${me.username}/${me.username}/blob/main/README.uk.md` },
+];
+
+// config.js with one language's texts laid over it. Lists are matched by
+// position (layers, about…) or by their English name (groups, labels).
+function localize(code) {
+    const base = {
+        me, taglines: config.taglines, layers: config.layers, talk: config.talk,
+        building: config.building, builtBefore: config.builtBefore,
+        footnote: '…and plenty more in the same spirit: from internal tools to products with real money flowing through them.',
+        skills: config.skills, alsoWorkedWith: config.alsoWorkedWith, about: config.about,
+        contacts: {}, groups: {}, packages: {}, weather: {}, metrics: {},
+    };
+    if (code !== 'uk') return base;
+    const byIndex = (list, over) => list.map((item, i) => ({ ...item, ...over[i] }));
+    const regroup = list => list.map(group => ({ ...group, group: uk.groups[group.group] ?? group.group }));
+    return {
+        ...base,
+        me: { ...me, ...uk.me },
+        taglines: uk.taglines,
+        layers: uk.layers,
+        talk: { ...config.talk, ...uk.talk },
+        building: byIndex(config.building, uk.building),
+        builtBefore: byIndex(config.builtBefore, uk.builtBefore),
+        footnote: uk.footnote,
+        skills: regroup(config.skills),
+        alsoWorkedWith: regroup(config.alsoWorkedWith),
+        about: byIndex(config.about, uk.about),
+        contacts: uk.contacts,
+        groups: uk.groups,
+        packages: uk.packages,
+        weather: uk.weather,
+        metrics: uk.metrics,
+    };
+}
 
 function readCache() {
     try {
@@ -123,31 +163,15 @@ async function main() {
         packageGroups.push({ group: group.group, items });
     }
 
-    // SVG cards, one per colour scheme.
-    fs.mkdirSync('./assets', { recursive: true });
-
-    const headerData = {
-        name: `${me.firstName} ${me.lastName}`,
-        role: me.role,
-        prompt: `~/${me.username} $ whoami`,
-        taglines: config.taglines,
-        footer: `${me.location}  ·  ${years}+ years in production  ·  ${compact(totalDownloads)}+ package downloads`,
-    };
-
-    const metrics = [
-        { value: `${years}+`, label: 'years in production' },
-        { value: compact(totalDownloads), label: 'package downloads' },
-        { value: String(packageCount), label: 'open-source packages' },
-    ];
-
-    if (github) {
-        metrics.push(
-            { value: number(github.stars), label: 'GitHub stars' },
-            { value: number(github.contributionsTotal), label: 'contributions' },
-        );
-    }
-
-    const updated = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: me.timeZone });
+    // When this build ran and when the next scheduled one is due (cron: minute 17
+    // of every third UTC hour; Actions often starts a few minutes late).
+    const builtAt = new Date();
+    const nextRun = new Date(builtAt);
+    nextRun.setUTCSeconds(0, 0);
+    nextRun.setUTCMinutes(17);
+    while (nextRun <= builtAt || nextRun.getUTCHours() % 3) nextRun.setUTCHours(nextRun.getUTCHours() + 1);
+    const clock = date => date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: me.timeZone });
+    const zone = builtAt.toLocaleTimeString('en-GB', { timeZoneName: 'short', timeZone: me.timeZone }).split(' ').pop();
 
     // Days of the full-scale war, counted in Kyiv time from 24 Feb 2022.
     const kyivToday = new Date(new Date().toLocaleDateString('en-CA', { timeZone: me.timeZone }));
@@ -158,123 +182,150 @@ async function main() {
         .slice(0, 6);
     const maxDownloads = topPackages[0]?.downloads || 0;
 
-    const buttons = [
-        ...config.contacts.map((contact, i) => ({ ...contact, slug: contact.label.toLowerCase(), primary: i < 2 })),
-        ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
-    ];
+    fs.mkdirSync('./assets', { recursive: true });
+    const linked = new Set();
 
-    // When this build ran and when the next scheduled one is due (cron: minute 17
-    // of every third UTC hour; Actions often starts a few minutes late).
-    const builtAt = new Date();
-    const nextRun = new Date(builtAt);
-    nextRun.setUTCSeconds(0, 0);
-    nextRun.setUTCMinutes(17);
-    while (nextRun <= builtAt || nextRun.getUTCHours() % 3) nextRun.setUTCHours(nextRun.getUTCHours() + 1);
-    const clock = date => date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: me.timeZone });
-    const status = {
-        weather,
-        city: 'Kyiv',
-        now: clock(builtAt),
-        refreshed: `${builtAt.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: me.timeZone })} · ${clock(builtAt)}`,
-        next: clock(nextRun),
-        zone: builtAt.toLocaleTimeString('en-GB', { timeZoneName: 'short', timeZone: me.timeZone }).split(' ').pop(),
-    };
+    // One README and one set of cards per language. English is README.md (the
+    // profile page); every other language is README.<lang>.md with its cards in
+    // assets/<lang>/, and both link to each other from the language switch.
+    for (const lang of LANGS) {
+        setLang(lang.code);
+        const L = localize(lang.code);
+        const dir = lang.code === 'en' ? './assets' : `./assets/${lang.code}`;
+        fs.mkdirSync(dir, { recursive: true });
 
-    for (const theme of ['dark', 'light']) {
-        // Every card has a wide version and a phone version (`-m-`), picked in the
-        // README with a max-width media query.
-        const card = (name, render) => {
-            fs.writeFileSync(`./assets/${name}-${theme}.svg`, render({ narrow: false }));
-            fs.writeFileSync(`./assets/${name}-m-${theme}.svg`, render({ narrow: true }));
+        const headerData = {
+            name: `${L.me.firstName} ${L.me.lastName}`,
+            role: L.me.role,
+            prompt: `~/${me.username} $ whoami`,
+            taglines: L.taglines,
+            footer: lang.code === 'uk'
+                ? `${L.me.location}  ·  ${years}+ років у продакшені  ·  ${compact(totalDownloads)}+ завантажень пакетів`
+                : `${me.location}  ·  ${years}+ years in production  ·  ${compact(totalDownloads)}+ package downloads`,
         };
 
-        card('header', o => renderHeader(headerData, theme, o));
-        card('ukraine', o => renderUkraine({ day: warDay }, theme, o));
-        card('layers', o => renderLayers({ layers: config.layers }, theme, o));
-        card('work', o => renderWork({
-            building: config.building,
-            built: config.builtBefore,
-            footnote: '…and plenty more in the same spirit: from internal tools to products with real money flowing through them.',
-        }, theme, o));
-        card('stack', o => renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme, o));
-        card('about', o => renderAbout({ items: config.about }, theme, o));
-        card('talk', o => renderTalk(config.talk, theme, o));
-        card('status', o => renderStatus(status, theme, o));
-
-        for (const button of buttons) {
-            fs.writeFileSync(`./assets/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
+        const metrics = [
+            { value: `${years}+`, label: 'years in production' },
+            { value: compact(totalDownloads), label: 'package downloads' },
+            { value: String(packageCount), label: 'open-source packages' },
+        ];
+        if (github) {
+            metrics.push(
+                { value: num(github.stars), label: 'GitHub stars' },
+                { value: num(github.contributionsTotal), label: 'contributions' },
+            );
         }
-        for (const [i, pkg] of topPackages.entries()) {
-            card(`pkg-${pkg.repo}`, o => renderPackage({
-                side: i % 2 ? 'right' : 'left',
-                title: pkg.title,
-                description: pkg.rawDescription,
-                version: pkg.version,
-                registry: pkg.registry,
-                downloads: pkg.downloads,
-                stars: pkg.stars,
-                max: maxDownloads,
-            }, theme, o));
+        for (const metric of metrics) metric.label = L.metrics[metric.label] ?? metric.label;
+
+        const updated = new Date().toLocaleDateString(locale(), { day: 'numeric', month: 'short', year: 'numeric', timeZone: me.timeZone });
+        const localWeather = weather && { ...weather, description: L.weather[weather.code] ?? weather.description };
+        const status = {
+            weather: localWeather,
+            city: lang.code === 'uk' ? 'Київ' : 'Kyiv',
+            now: clock(builtAt),
+            refreshed: `${builtAt.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short', timeZone: me.timeZone })} · ${clock(builtAt)}`,
+            next: clock(nextRun),
+            zone,
+        };
+
+        const buttons = [
+            ...config.contacts.map((contact, i) => ({ ...contact, slug: contact.label.toLowerCase(), primary: i < 2 })),
+            ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
+        ].map(button => ({ ...button, label: L.contacts[button.label] ?? button.label }));
+
+        // The language switch: one small button per language, the current one filled.
+        const switcher = LANGS.map(other => ({ ...other, slug: `lang-${other.code}`, primary: other.code === lang.code }));
+
+        const packagesHere = topPackages.map(pkg => ({ ...pkg, rawDescription: L.packages[pkg.repo] ?? pkg.rawDescription }));
+
+        for (const theme of ['dark', 'light']) {
+            // Every card has a wide version and a phone version (`-m-`), picked in the
+            // README with a max-width media query.
+            const card = (name, render) => {
+                fs.writeFileSync(`${dir}/${name}-${theme}.svg`, render({ narrow: false }));
+                fs.writeFileSync(`${dir}/${name}-m-${theme}.svg`, render({ narrow: true }));
+            };
+
+            card('header', o => renderHeader(headerData, theme, o));
+            card('ukraine', o => renderUkraine({ day: warDay }, theme, o));
+            card('layers', o => renderLayers({ layers: L.layers }, theme, o));
+            card('work', o => renderWork({ building: L.building, built: L.builtBefore, footnote: L.footnote }, theme, o));
+            card('stack', o => renderStack({ groups: L.skills, also: L.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme, o));
+            card('about', o => renderAbout({ items: L.about }, theme, o));
+            card('talk', o => renderTalk(L.talk, theme, o));
+            card('status', o => renderStatus(status, theme, o));
+
+            for (const button of buttons) {
+                fs.writeFileSync(`${dir}/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
+            }
+            for (const button of switcher) {
+                fs.writeFileSync(`${dir}/${button.slug}-${theme}.svg`, renderButton(button, theme, { small: true }));
+            }
+            for (const [i, pkg] of packagesHere.entries()) {
+                card(`pkg-${pkg.repo}`, o => renderPackage({
+                    side: i % 2 ? 'right' : 'left',
+                    title: pkg.title,
+                    description: pkg.rawDescription,
+                    version: pkg.version,
+                    registry: pkg.registry,
+                    downloads: pkg.downloads,
+                    stars: pkg.stars,
+                    max: maxDownloads,
+                }, theme, o));
+            }
+
+            card('platform', o => renderPlatform(theme, o));
+            card('stats', o => renderStats({ metrics, languages: github?.languages || [], updated }, theme, o));
+
+            if (github?.calendar) {
+                card('activity', o => renderActivity(github.calendar, theme, o));
+            }
         }
 
-        card('platform', o => renderPlatform(theme, o));
-        card('stats', o => renderStats({ metrics, languages: github?.languages || [], updated }, theme, o));
+        const view = {
+            me: { ...me, ...L.me },
+            years,
+            totalDownloads: compact(totalDownloads),
+            totalDownloadsExact: num(totalDownloads),
+            packageCount,
+            packageGroups: packageGroups.map(group => ({
+                group: L.groups[group.group] ?? group.group,
+                items: group.items.map(item => ({
+                    ...item,
+                    description: tableCell(L.packages[item.repo] ?? item.rawDescription),
+                    downloadsLabel: item.downloads ? num(item.downloads) : '—',
+                })),
+            })),
+            buttons,
+            switcher,
+            topPackages: packagesHere.map(pkg => ({ ...pkg, alt: `${pkg.title}: ${pkg.rawDescription}` })),
+            warDay: num(warDay),
+            brand,
+            hasActivity: Boolean(github?.calendar) || fs.existsSync(`${dir}/activity-light.svg`),
+            statusAlt: lang.code === 'uk'
+                ? [
+                    localWeather && `Зараз у Києві: ${localWeather.temp}°C, відчувається як ${localWeather.feelsLike}°C, ${localWeather.description}. Схід сонця ${localWeather.sunrise}, захід ${localWeather.sunset}.`,
+                    `Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: ${status.refreshed} ${zone}.`,
+                ].filter(Boolean).join(' ')
+                : [
+                    localWeather && `Right now in Kyiv: ${localWeather.temp}°C, feels like ${localWeather.feelsLike}°C, ${localWeather.description}. Sunrise ${localWeather.sunrise}, sunset ${localWeather.sunset}.`,
+                    `This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: ${status.refreshed} ${zone}.`,
+                ].filter(Boolean).join(' '),
+        };
 
-        if (github?.calendar) {
-            card('activity', o => renderActivity(github.calendar, theme, o));
-        }
+        const template = fs.readFileSync(lang.template, 'utf8');
+        const readme = Mustache.render(template, view);
+        fs.writeFileSync(lang.readme, readme);
+        for (const m of readme.matchAll(/assets\/([\w./-]+\.svg)/g)) linked.add(m[1]);
     }
+    setLang('en');
 
-    // README
-    const view = {
-        me,
-        years,
-        totalDownloads: compact(totalDownloads),
-        totalDownloadsExact: number(totalDownloads),
-        packageCount,
-        skills: config.skills.map(group => ({
-            group: group.group,
-            badges: group.items.map(item => badge(item)).join(' '),
-        })),
-        practices: config.practices
-            .map(text => badge({ key: text }, 'primary'))
-            .join(' '),
-        alsoWorkedWith: config.alsoWorkedWith.flatMap(group => group.items).map(item => badge(item)).join(' '),
-        packageGroups,
-        about: config.about.map(item => ({
-            ...item,
-            badge: item.badge ? badge(item.badge) : '',
-        })),
-        focus: config.focus.map(item => badge(item)).join(' '),
-        buttons,
-        topPackages: topPackages.map(pkg => ({ ...pkg, alt: `${pkg.title}: ${pkg.rawDescription}` })),
-        warDay: warDay.toLocaleString('en-US'),
-        building: config.building,
-        // Rows of two cards.
-        builtBefore: config.builtBefore.reduce((rows, item, i) => (i % 2 ? rows[rows.length - 1].push(item) : rows.push([item]), rows), []),
-        contacts: config.contacts.map(contact => ({
-            ...contact,
-            badge: badge({ key: contact.label, logo: contact.logo }, 'primary'),
-        })),
-        brand,
-        statusAlt: [
-            weather && `Right now in Kyiv: ${weather.temp}°C, feels like ${weather.feelsLike}°C, ${weather.description}. Sunrise ${weather.sunrise}, sunset ${weather.sunset}.`,
-            `This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: ${status.refreshed} ${status.zone}.`,
-        ].filter(Boolean).join(' '),
-        hasActivity: Boolean(github?.calendar) || fs.existsSync('./assets/activity-light.svg'),
-    };
-
-    const template = fs.readFileSync('./main.mustache', 'utf8');
-    const readme = Mustache.render(template, view);
-    fs.writeFileSync('README.md', readme);
-
-    // Every card the README shows was just rebuilt; anything else in assets/ is
+    // Every card a README shows was just rebuilt; anything else in assets/ is
     // left over (a package that dropped out of the top list, a removed card).
-    // A card is kept while the README links it, so the activity card stays
+    // A card is kept while a README links it, so the activity card stays
     // if GitHub did not send a calendar this time.
-    const linked = new Set([...readme.matchAll(/assets\/([\w.-]+\.svg)/g)].map(m => m[1]));
-    for (const file of fs.readdirSync('./assets')) {
-        if (!linked.has(file)) fs.unlinkSync(`./assets/${file}`);
+    for (const file of fs.readdirSync('./assets', { recursive: true })) {
+        if (file.endsWith('.svg') && !linked.has(file)) fs.unlinkSync(`./assets/${file}`);
     }
     const missing = [...linked].filter(file => !fs.existsSync(`./assets/${file}`));
     if (missing.length) throw new Error(`README links cards that were not built: ${missing.join(', ')}`);

@@ -4,8 +4,8 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 20409,
-    "contributionsThisYear": 15071,
+    "contributionsTotal": 20413,
+    "contributionsThisYear": 15075,
     "languages": [
       {
         "name": "TypeScript",
@@ -39,7 +39,7 @@
       }
     ],
     "calendar": {
-      "total": 15094,
+      "total": 15098,
       "weeks": [
         [
           {
@@ -2345,7 +2345,7 @@
           {
             "date": "2026-12-22",
             "weekday": 2,
-            "count": 3,
+            "count": 7,
             "level": 1
           }
         ]
@@ -2566,7 +2566,7 @@
     "feelsLike": 5,
     "sunrise": "07:56",
     "sunset": "15:56",
-    "fetchedAt": 1797924679706
+    "fetchedAt": 1797925135092
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2600,8 +2600,8 @@
       "version": "v1.0.2"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 143986,
-      "monthly": 4133,
+      "downloads": 143964,
+      "monthly": 4111,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v3.0.0"
     },
@@ -2612,8 +2612,8 @@
       "version": "v7.1.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163354,
-      "monthly": 3296,
+      "downloads": 163353,
+      "monthly": 3295,
       "description": "A Laravel Nova info cards.",
       "version": "v1.11.0"
     },
@@ -2630,8 +2630,8 @@
       "version": "v1.2.3"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1195555,
-      "monthly": 35893,
+      "downloads": 1195554,
+      "monthly": 35892,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v4.5.1"
     },
@@ -2696,8 +2696,8 @@
       "version": "v0.1.3"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1414748,
-      "monthly": 22789,
+      "downloads": 1414747,
+      "monthly": 22788,
       "description": "Helpers for laravel",
       "version": "v1.3.5"
     },

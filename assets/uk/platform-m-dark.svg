@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640" role="img" aria-label="Platform architecture: Cloudflare, Kubernetes with autoscaled Laravel Octane and Horizon, PostgreSQL, Redis, Typesense, S3, CI/CD and Terraform">
+  <title>How I build a platform</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.18"/><stop offset="1" stop-color="#818cf8" stop-opacity="0.18"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#3f3585"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .node { font-size: 12.5px; font-weight: 700; fill: #f5f3ff; }
+      .sub { font-size: 10.5px; fill: #a9a6c9; }
+      .tiny { font-size: 10.5px; fill: #8f8cb5; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .zone { font-size: 11px; fill: #8f8cb5; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 0.3px; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="359" height="639" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <text x="24" y="44" class="zone">джерела</text>
+  <rect x="12" y="196" width="336" height="243" rx="14" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-dasharray="6 5"/>
+  <text x="24" y="214" class="zone">kubernetes</text>
+  <text x="336" y="214" text-anchor="end" class="zone">HPA · KEDA</text>
+  <text x="24" y="463" class="zone">дані</text>
+  
+    <path id="link0" d="M180,99 C180,114 180,114 180,129" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite"><mpath href="#link0"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link1" d="M180,175 C180,202 180,202 180,229" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="1.8s" begin="-0.23s" repeatCount="indefinite"><mpath href="#link1"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-0.23s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link2" d="M180,275 C180,290 72.6667,290 72.6667,305" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="2s" begin="-0.46s" repeatCount="indefinite"><mpath href="#link2"/></animateMotion>
+      <animate attributeName="opacity" dur="2s" begin="-0.46s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link3" d="M180,275 C180,290 180,290 180,305" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="2.2s" begin="-0.69s" repeatCount="indefinite"><mpath href="#link3"/></animateMotion>
+      <animate attributeName="opacity" dur="2.2s" begin="-0.69s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link4" d="M180,275 C180,290 287.3333,290 287.3333,305" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="1.6s" begin="-0.92s" repeatCount="indefinite"><mpath href="#link4"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="-0.92s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link5" d="M180,351 C180,366 180,366 180,381" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="1.8s" begin="-1.15s" repeatCount="indefinite"><mpath href="#link5"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-1.15s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link6" d="M180,427 C180,450 99.5,450 99.5,473" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="2s" begin="-1.38s" repeatCount="indefinite"><mpath href="#link6"/></animateMotion>
+      <animate attributeName="opacity" dur="2s" begin="-1.38s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link7" d="M180,427 C180,450 260.5,450 260.5,473" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#a78bfa">
+      <animateMotion dur="2.2s" begin="-1.61s" repeatCount="indefinite"><mpath href="#link7"/></animateMotion>
+      <animate attributeName="opacity" dur="2.2s" begin="-1.61s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link8" d="M287.3333,99 C287.3333,114 287.3333,114 287.3333,129" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#818cf8">
+      <animateMotion dur="1.6s" begin="-1.84s" repeatCount="indefinite"><mpath href="#link8"/></animateMotion>
+      <animate attributeName="opacity" dur="1.6s" begin="-1.84s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <path id="link9" d="M287.3333,175 L287.3333,196" fill="none" stroke="#3f3585" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <circle r="3" fill="#818cf8">
+      <animateMotion dur="1.8s" begin="-2.07s" repeatCount="indefinite"><mpath href="#link9"/></animateMotion>
+      <animate attributeName="opacity" dur="1.8s" begin="-2.07s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+    <text x="295.3333" y="190" class="tiny">деплой</text>
+    <path id="link10" d="M72.6667,99 C72.6667,152 107.3333,152 131.3333,152" fill="none" stroke="#3f3585" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+    <text x="80.6667" y="120" class="tiny">створює</text>
+  
+    <rect x="24" y="53" width="97.33333333333333" height="46" rx="23" fill="url(#accentSoft)" stroke="#352b70"/>
+    <text x="72.66666666666666" y="73" text-anchor="middle" class="node">Terraform</text>
+    <text x="72.66666666666666" y="89" text-anchor="middle" class="sub">AWS · Cloudflare</text>
+    <rect x="131.33333333333331" y="53" width="97.33333333333333" height="46" rx="23" fill="url(#accentSoft)" stroke="#352b70"/>
+    <text x="179.99999999999997" y="73" text-anchor="middle" class="node">Користувачі</text>
+    <text x="179.99999999999997" y="89" text-anchor="middle" class="sub">веб · мобайл</text>
+    <rect x="238.66666666666666" y="53" width="97.33333333333333" height="46" rx="23" fill="url(#accentSoft)" stroke="#352b70"/>
+    <text x="287.3333333333333" y="73" text-anchor="middle" class="node">git push</text>
+    <text x="287.3333333333333" y="89" text-anchor="middle" class="sub">кожна зміна</text>
+    <rect x="131.33333333333331" y="129" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="179.99999999999997" y="149" text-anchor="middle" class="node">Cloudflare</text>
+    <text x="179.99999999999997" y="165" text-anchor="middle" class="sub">CDN · WAF</text>
+    <rect x="238.66666666666666" y="129" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="287.3333333333333" y="149" text-anchor="middle" class="node">CI/CD</text>
+    <text x="287.3333333333333" y="165" text-anchor="middle" class="sub">тести → образ</text>
+    <rect x="90" y="229" width="180" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="180" y="249" text-anchor="middle" class="node">Traefik ingress</text>
+    <text x="180" y="265" text-anchor="middle" class="sub">TLS від cert-manager</text>
+    <rect x="24" y="305" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="72.66666666666666" y="325" text-anchor="middle" class="node">Nuxt SSR</text>
+    <text x="72.66666666666666" y="341" text-anchor="middle" class="sub">веб-застосунок</text>
+    <rect x="141.33333333333331" y="315" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#a78bfa" stroke-opacity="0.55" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.25;0.7;0.8;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="136.33333333333331" y="310" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#a78bfa" stroke-opacity="0.55" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.35;0.6;0.7000000000000001;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="131.33333333333331" y="305" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#a78bfa"/>
+    <text x="179.99999999999997" y="325" text-anchor="middle" class="node">Octane API</text>
+    <text x="179.99999999999997" y="341" text-anchor="middle" class="sub">автоскейл</text>
+    <rect x="238.66666666666666" y="305" width="97.33333333333333" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="287.3333333333333" y="325" text-anchor="middle" class="node">Reverb</text>
+    <text x="287.3333333333333" y="341" text-anchor="middle" class="sub">вебсокети</text>
+    <rect x="100" y="391" width="180" height="46" rx="10" fill="#151033" stroke="#a78bfa" stroke-opacity="0.55" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.25;0.7;0.8;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="95" y="386" width="180" height="46" rx="10" fill="#151033" stroke="#a78bfa" stroke-opacity="0.55" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.35;0.6;0.7000000000000001;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="90" y="381" width="180" height="46" rx="10" fill="#151033" stroke="#a78bfa"/>
+    <text x="180" y="401" text-anchor="middle" class="node">Horizon workers</text>
+    <text x="180" y="417" text-anchor="middle" class="sub">черги · автоскейл</text>
+    <rect x="24" y="473" width="151" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="99.5" y="493" text-anchor="middle" class="node">PostgreSQL</text>
+    <text x="99.5" y="509" text-anchor="middle" class="sub">CloudNativePG · PITR</text>
+    <rect x="185" y="473" width="151" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="260.5" y="493" text-anchor="middle" class="node">Redis</text>
+    <text x="260.5" y="509" text-anchor="middle" class="sub">кеш · черги</text>
+    <rect x="24" y="533" width="151" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="99.5" y="553" text-anchor="middle" class="node">Typesense</text>
+    <text x="99.5" y="569" text-anchor="middle" class="sub">миттєвий пошук</text>
+    <rect x="185" y="533" width="151" height="46" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="260.5" y="553" text-anchor="middle" class="node">S3 / R2</text>
+    <text x="260.5" y="569" text-anchor="middle" class="sub">файли · бекапи</text>
+
+  <rect x="24" y="590" width="312" height="34" rx="10" fill="url(#accentSoft)" stroke="#352b70"/>
+  <text x="38" y="611" class="zone">моніторинг</text>
+  <text x="322" y="611" text-anchor="end" class="sub">Sentry · логи · метрики · алерти</text>
+</svg>

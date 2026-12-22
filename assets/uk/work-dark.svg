@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-label="Now building: Ops-платформа для Kubernetes. Власна платформа, що перетворює Kubernetes-кластер на місце, де команди випускають застосунки й не мусять ставати експертами з інфраструктури: власні Kubernetes-оператори, бази даних із бекапами, TLS, маршрутизація та автоскейлінг з коробки. Власний SaaS-продукт. Multi-tenant з першого дня, на Laravel, Nuxt і тій самій платформі під капотом. Built before: CRM-системи. Воронки продажів, картки клієнтів, ролі та інтеграції. Крипто-системи. Крипто-продукти та їхні інтеграції, де кожна транзакція має зійтися. E-commerce. Інтернет-магазини й шаблони магазинів з каталогами та оплатами. Адмінки та бек-офіс. Інструменти на Nova та Filament, якими щодня користуються цілі команди.">
+  <title>Now building: Ops-платформа для Kubernetes. Власна платформа, що перетворює Kubernetes-кластер на місце, де команди випускають застосунки й не мусять ставати експертами з інфраструктури: власні Kubernetes-оператори, бази даних із бекапами, TLS, маршрутизація та автоскейлінг з коробки. Власний SaaS-продукт. Multi-tenant з першого дня, на Laravel, Nuxt і тій самій платформі під капотом. Built before: CRM-системи. Воронки продажів, картки клієнтів, ролі та інтеграції. Крипто-системи. Крипто-продукти та їхні інтеграції, де кожна транзакція має зійтися. E-commerce. Інтернет-магазини й шаблони магазинів з каталогами та оплатами. Адмінки та бек-офіс. Інструменти на Nova та Filament, якими щодня користуються цілі команди.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .kicker { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 1.5px; fill: #a78bfa; }
+      .title { font-size: 17px; font-weight: 700; fill: #f5f3ff; }
+      .body { font-size: 14px; fill: #a9a6c9; }
+      .dim { fill: #8f8cb5; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 1s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="479" rx="14" fill="url(#bg)" stroke="#2e2560"/>
+
+  <g>
+    <circle cx="29" cy="34" r="5" fill="#22c55e" class="pulse"/>
+    <text x="42" y="39" class="kicker">ЗАРАЗ БУДУЮ</text>
+  </g>
+  <g>
+    <rect x="24" y="56" width="414" height="204" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="42" y="86" class="title">Ops-платформа для Kubernetes</text>
+    <text x="42" y="112" class="body">Власна платформа, що перетворює Kubernetes-кластер</text>
+    <text x="42" y="132" class="body">на місце, де команди випускають застосунки й не</text>
+    <text x="42" y="152" class="body">мусять ставати експертами з інфраструктури: власні</text>
+    <text x="42" y="172" class="body">Kubernetes-оператори, бази даних із бекапами, TLS,</text>
+    <text x="42" y="192" class="body">маршрутизація та автоскейлінг з коробки.</text>
+    <line x1="42" y1="215" x2="420" y2="215" stroke="#352b70" stroke-dasharray="4 4"/>
+    <circle cx="50" cy="237" r="6" fill="none" stroke="#251e50" stroke-width="2.5"/>
+    <circle cx="50" cy="237" r="6" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="10 28" stroke-linecap="round" class="spin"/>
+    <text x="66" y="241" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">проєктування</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.25"/></text>
+    <text x="66" y="241" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">розробка</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.25;0.5"/></text>
+    <text x="66" y="241" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">тестування</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.75"/></text>
+    <text x="66" y="241" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">деплой</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.75"/></text>
+    <linearGradient id="wallfade0" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="306" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="wall0" maskUnits="userSpaceOnUse" x="250" y="214" width="170" height="44">
+      <rect x="250" y="214" width="170" height="44" fill="url(#wallfade0)"/>
+    </mask>
+    <g mask="url(#wall0)">
+      <line x1="250" y1="251" x2="420" y2="251" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="1.4s" begin="0s" repeatCount="indefinite" values="0 0;-23 0"/>
+        <rect x="227" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="237" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="227" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="260" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="283" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="306" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="329" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="352" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="241" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="375" y="229" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="217" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="388" y="231" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.0357;0.1786;1"/>
+        <animate attributeName="y" dur="1.4s" begin="0s" repeatCount="indefinite" values="231;231;241;241" keyTimes="0;0.0357;0.1786;1"/>
+      </rect>
+        <rect x="398" y="219" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2714;0.4143;1"/>
+        <animate attributeName="y" dur="1.4s" begin="0s" repeatCount="indefinite" values="219;219;229;229" keyTimes="0;0.2714;0.4143;1"/>
+      </rect>
+        <rect x="388" y="207" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.5071;0.65;1"/>
+        <animate attributeName="y" dur="1.4s" begin="0s" repeatCount="indefinite" values="207;207;217;217" keyTimes="0;0.5071;0.65;1"/>
+      </rect>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="272" width="414" height="144" rx="10" fill="#151033" stroke="#352b70"/>
+    <text x="42" y="302" class="title">Власний SaaS-продукт</text>
+    <text x="42" y="328" class="body">Multi-tenant з першого дня, на Laravel, Nuxt і тій</text>
+    <text x="42" y="348" class="body">самій платформі під капотом.</text>
+    <line x1="42" y1="371" x2="420" y2="371" stroke="#352b70" stroke-dasharray="4 4"/>
+    <circle cx="50" cy="393" r="6" fill="none" stroke="#251e50" stroke-width="2.5"/>
+    <circle cx="50" cy="393" r="6" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="10 28" stroke-linecap="round" class="spin"/>
+    <text x="66" y="397" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">проєктування</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.125;0.375"/></text>
+    <text x="66" y="397" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">розробка</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.375;0.625"/></text>
+    <text x="66" y="397" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">тестування</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.625;0.875"/></text>
+    <text x="66" y="397" class="mono" opacity="0" style="font-size:12.5px;fill:#a9a6c9">етап: <tspan style="fill:#a78bfa">деплой</tspan>…<animate attributeName="opacity" dur="6.4s" repeatCount="indefinite" calcMode="discrete" values="1;0;1" keyTimes="0;0.125;0.875"/></text>
+    <linearGradient id="wallfade1" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="306" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="wall1" maskUnits="userSpaceOnUse" x="250" y="370" width="170" height="44">
+      <rect x="250" y="370" width="170" height="44" fill="url(#wallfade1)"/>
+    </mask>
+    <g mask="url(#wall1)">
+      <line x1="250" y1="407" x2="420" y2="407" stroke="#3f3585" stroke-width="2" stroke-linecap="round"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="0 0;-23 0"/>
+        <rect x="227" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="237" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="227" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="260" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="250" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="283" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="273" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="306" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="296" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="329" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="319" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="352" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="342" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="397" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="375" y="385" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="365" y="373" width="20" height="9" rx="2" fill="url(#accent)"/>
+        <rect x="388" y="387" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.0357;0.1786;1"/>
+        <animate attributeName="y" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="387;387;397;397" keyTimes="0;0.0357;0.1786;1"/>
+      </rect>
+        <rect x="398" y="375" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2714;0.4143;1"/>
+        <animate attributeName="y" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="375;375;385;385" keyTimes="0;0.2714;0.4143;1"/>
+      </rect>
+        <rect x="388" y="363" width="20" height="9" rx="2" fill="url(#accent)" opacity="0">
+        <animate attributeName="opacity" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.5071;0.65;1"/>
+        <animate attributeName="y" dur="1.4s" begin="-0.9s" repeatCount="indefinite" values="363;363;373;373" keyTimes="0;0.5071;0.65;1"/>
+      </rect>
+      </g>
+    </g>
+  </g>
+  <text x="462" y="39" class="kicker">ВЖЕ БУДУВАВ</text>
+  <g>
+    <rect x="462" y="56" width="414" height="86" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="488" cy="81" r="10" fill="url(#accent)"/>
+    <path d="M483 81.5l3.4 3.4 6.4-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="508" y="86" class="title" style="font-size:16px">CRM-системи</text>
+    <text x="508" y="110" class="body">Воронки продажів, картки клієнтів, ролі та</text>
+    <text x="508" y="130" class="body">інтеграції.</text>
+  </g>
+  <g>
+    <rect x="462" y="152" width="414" height="86" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="488" cy="177" r="10" fill="url(#accent)"/>
+    <path d="M483 177.5l3.4 3.4 6.4-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="508" y="182" class="title" style="font-size:16px">Крипто-системи</text>
+    <text x="508" y="206" class="body">Крипто-продукти та їхні інтеграції, де кожна</text>
+    <text x="508" y="226" class="body">транзакція має зійтися.</text>
+  </g>
+  <g>
+    <rect x="462" y="248" width="414" height="86" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="488" cy="273" r="10" fill="url(#accent)"/>
+    <path d="M483 273.5l3.4 3.4 6.4-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="508" y="278" class="title" style="font-size:16px">E-commerce</text>
+    <text x="508" y="302" class="body">Інтернет-магазини й шаблони магазинів з</text>
+    <text x="508" y="322" class="body">каталогами та оплатами.</text>
+  </g>
+  <g>
+    <rect x="462" y="344" width="414" height="86" rx="10" fill="#151033" stroke="#352b70"/>
+    <circle cx="488" cy="369" r="10" fill="url(#accent)"/>
+    <path d="M483 369.5l3.4 3.4 6.4-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="508" y="374" class="title" style="font-size:16px">Адмінки та бек-офіс</text>
+    <text x="508" y="398" class="body">Інструменти на Nova та Filament, якими щодня</text>
+    <text x="508" y="418" class="body">користуються цілі команди.</text>
+  </g>
+  <text x="450" y="456" text-anchor="middle" class="body dim" style="font-size:13px">…і ще багато подібного: від внутрішніх інструментів до продуктів, через які проходять реальні гроші.</text>
+</svg>

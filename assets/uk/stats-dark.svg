@@ -47,13 +47,13 @@
   </g>
   <g>
     <rect x="712.8" y="24" width="159.2" height="78" rx="10" fill="#151033" stroke="#352b70"/>
-    <text x="728.8" y="62" class="value">20 416</text>
+    <text x="728.8" y="62" class="value">20 466</text>
     <text x="728.8" y="86" class="label">внесків</text>
   </g>
   <text x="28" y="134" class="heading">Мови, якими пишу</text>
   <text x="872" y="134" text-anchor="end" class="updated">оновлено 22 груд. 2026 р.</text>
   <clipPath id="barclip"><rect x="28" y="148" width="844" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barclip)"><rect x="28" y="148" width="384.2056" height="10" fill="#7c3aed"/><rect x="412.2056" y="148" width="332.8247" height="10" fill="#c4b5fd"/><rect x="745.0304" y="148" width="58.1591" height="10" fill="#4f46e5"/><rect x="803.1894" y="148" width="30.4348" height="10" fill="#a78bfa"/><rect x="833.6242" y="148" width="29.9416" height="10" fill="#312e81"/><rect x="863.5658" y="148" width="5.4476" height="10" fill="#818cf8"/>
+  <g clip-path="url(#barclip)"><rect x="28" y="148" width="383.9067" height="10" fill="#7c3aed"/><rect x="411.9067" y="148" width="332.827" height="10" fill="#c4b5fd"/><rect x="744.7337" y="148" width="58.1613" height="10" fill="#4f46e5"/><rect x="802.895" y="148" width="30.5726" height="10" fill="#a78bfa"/><rect x="833.4676" y="148" width="30.0531" height="10" fill="#312e81"/><rect x="863.5207" y="148" width="5.4464" height="10" fill="#818cf8"/>
     <rect x="-42" y="148" width="70" height="10" fill="url(#sheen)">
       <animate attributeName="x" dur="7s" begin="-4.5005s" repeatCount="indefinite" values="-42;872;872" keyTimes="0;0.35;1"/>
     </rect>
@@ -68,7 +68,7 @@
     <circle cx="455" cy="182" r="5" fill="#a78bfa"/>
     <text x="466" y="186" class="lang">JavaScript <tspan class="share">3.6%</tspan></text>
     <circle cx="595.6667" cy="182" r="5" fill="#312e81"/>
-    <text x="606.6667" y="186" class="lang">Swift <tspan class="share">3.5%</tspan></text>
+    <text x="606.6667" y="186" class="lang">Swift <tspan class="share">3.6%</tspan></text>
     <circle cx="736.3333" cy="182" r="5" fill="#818cf8"/>
     <text x="747.3333" y="186" class="lang">Python <tspan class="share">0.6%</tspan></text>
   </g>

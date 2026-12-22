@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="181" height="226" viewBox="0 -6 181 226" role="img" aria-label="Laravel Pagination v1.0.4: Зручний генератор пагінації для Laravel. 171,511 downloads, 7 stars.">
-  <title>Laravel Pagination v1.0.4: Зручний генератор пагінації для Laravel. 171,511 downloads, 7 stars.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="226" viewBox="0 -6 181 226" role="img" aria-label="Laravel Pagination v1.0.4: Зручний генератор пагінації для Laravel. 171,528 downloads, 7 stars.">
+  <title>Laravel Pagination v1.0.4: Зручний генератор пагінації для Laravel. 171,528 downloads, 7 stars.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
@@ -34,7 +34,7 @@
   <text x="13" y="180" style="font-size:19px;font-weight:800;fill:url(#accent)">172K</text>
   <text x="163" y="180" text-anchor="end" style="font-size:12.5px;fill:#a9a6c9">★ 7</text>
   <rect x="13" y="192" width="150" height="6" rx="3" fill="#251e50"/>
-  <clipPath id="fill"><rect x="13" y="192" width="52.2284" height="6" rx="3"/></clipPath>
+  <clipPath id="fill"><rect x="13" y="192" width="52.2299" height="6" rx="3"/></clipPath>
   <g clip-path="url(#fill)">
     <rect x="13" y="192" width="150" height="6" fill="url(#accent)"/>
     <rect x="-57" y="192" width="70" height="6" fill="url(#sheen)">

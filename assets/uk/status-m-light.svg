@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460" role="img" aria-label="Right now in Київ: 8°C, feels like 5°C, хмарно. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: вт, 22 груд. · 09:41 EET.">
-  <title>Right now in Київ: 8°C, feels like 5°C, хмарно. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: вт, 22 груд. · 09:41 EET.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460" role="img" aria-label="Right now in Київ: 8°C, feels like 5°C, хмарно. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: вт, 22 груд. · 09:43 EET.">
+  <title>Right now in Київ: 8°C, feels like 5°C, хмарно. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: вт, 22 груд. · 09:43 EET.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
@@ -38,10 +38,10 @@
   <path d="M38,272 A142,50 0 0 1 322,272" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
   <text x="38" y="292" class="mono" style="font-size:11.5px;fill:#4b5563">↑ 07:56</text>
   <text x="322" y="292" text-anchor="end" class="mono" style="font-size:11.5px;fill:#4b5563">15:56 ↓</text>
-  <path d="M38,272 A142,50 0 0 1 70.2325,240.2803" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="70.2325" cy="240.2803" r="14" fill="#fbbf24" opacity=".25" filter="url(#soft)"><animate attributeName="r" dur="3s" repeatCount="indefinite" values="11;16;11" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></circle>
-  <circle cx="70.2325" cy="240.2803" r="7" fill="#fbbf24"/>
-  <text x="180" y="292" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">зараз 09:41</text>
+  <path d="M38,272 A142,50 0 0 1 71.4211,239.7771" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="71.4211" cy="239.7771" r="14" fill="#fbbf24" opacity=".25" filter="url(#soft)"><animate attributeName="r" dur="3s" repeatCount="indefinite" values="11;16;11" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></circle>
+  <circle cx="71.4211" cy="239.7771" r="7" fill="#fbbf24"/>
+  <text x="180" y="292" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">зараз 09:43</text>
   <line x1="24" y1="322" x2="336" y2="322" stroke="#e4defc"/>
   <text x="24" y="346" class="kicker">АВТООНОВЛЕННЯ</text>
   <circle cx="30" cy="371" r="5" fill="#22c55e"/>
@@ -51,6 +51,6 @@
   </circle>
   <text x="46" y="376" style="font-size:16px;font-weight:700;fill:#1e1b4b">кожні 3 години</text>
   <text x="24" y="398" style="font-size:12.5px;fill:#4b5563">збирає GitHub Actions</text>
-  <text x="24" y="426" class="mono" style="font-size:12px;fill:#5b6170">оновлено <tspan style="fill:#1e1b4b">вт, 22 груд. · 09:41 EET</tspan></text>
+  <text x="24" y="426" class="mono" style="font-size:12px;fill:#5b6170">оновлено <tspan style="fill:#1e1b4b">вт, 22 груд. · 09:43 EET</tspan></text>
   <text x="24" y="446" class="mono" style="font-size:12px;fill:#5b6170">наступне <tspan style="fill:#1e1b4b">~11:17</tspan></text>
 </svg>

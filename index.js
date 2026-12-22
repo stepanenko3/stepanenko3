@@ -6,7 +6,7 @@ import fs from 'fs';
 import * as config from './config.js';
 import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
 import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
-import { renderAbout, renderButton, renderLayers, renderPackage, renderStack, renderStatus, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
+import { renderAbout, renderButton, renderLangSwitch, renderLayers, renderPackage, renderStack, renderStatus, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
 import { setLang, locale, num } from './lib/i18n.js';
 import * as uk from './config.uk.js';
 
@@ -14,8 +14,8 @@ const CACHE = './data/cache.json';
 const { me } = config;
 
 const LANGS = [
-    { code: 'en', label: 'English', readme: 'README.md', template: './main.mustache', url: `https://github.com/${me.username}` },
-    { code: 'uk', label: 'Українська', readme: 'README.uk.md', template: './main.uk.mustache', url: `https://github.com/${me.username}/${me.username}/blob/main/README.uk.md` },
+    { code: 'en', label: 'English', switchLabel: 'English', readme: 'README.md', template: './main.mustache', url: `https://github.com/${me.username}` },
+    { code: 'uk', label: 'Українська', switchLabel: 'Українською', readme: 'README.uk.md', template: './main.uk.mustache', url: `https://github.com/${me.username}/${me.username}/blob/main/README.uk.md` },
 ];
 
 // config.js with one language's texts laid over it. Lists are matched by
@@ -233,8 +233,8 @@ async function main() {
             ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
         ].map(button => ({ ...button, label: L.contacts[button.label] ?? button.label }));
 
-        // The language switch: one small button per language, the current one filled.
-        const switcher = LANGS.map(other => ({ ...other, slug: `lang-${other.code}`, primary: other.code === lang.code }));
+        // The language switch shows only where you can go: the other language.
+        const switcher = LANGS.filter(other => other.code !== lang.code).map(other => ({ ...other, slug: `lang-${other.code}` }));
 
         const packagesHere = topPackages.map(pkg => ({ ...pkg, rawDescription: L.packages[pkg.repo] ?? pkg.rawDescription }));
 
@@ -259,7 +259,7 @@ async function main() {
                 fs.writeFileSync(`${dir}/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
             }
             for (const button of switcher) {
-                fs.writeFileSync(`${dir}/${button.slug}-${theme}.svg`, renderButton(button, theme, { small: true }));
+                fs.writeFileSync(`${dir}/${button.slug}-${theme}.svg`, renderLangSwitch({ label: button.switchLabel, flag: button.code }, theme));
             }
             for (const [i, pkg] of packagesHere.entries()) {
                 card(`pkg-${pkg.repo}`, o => renderPackage({

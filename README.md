@@ -5,10 +5,6 @@
   <img alt="Artem Stepanenko — Senior Software Engineer · Systems Architect" src="assets/header-light.svg" width="100%">
 </picture>
 <br/><br/>
-<a href="https://github.com/stepanenko3"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2Fstepanenko3&amp;label=profile%20views&amp;labelColor=%23312E81&amp;countColor=%237C3AED&amp;style=flat-square"></a>
-<a href="https://github.com/stepanenko3?tab=followers"><img alt="Followers" src="https://img.shields.io/badge/followers-35-7C3AED?style=flat-square&amp;labelColor=312E81&amp;logo=github&amp;logoColor=white"></a>
-<a href="#-open-source"><img alt="Package downloads" src="https://img.shields.io/badge/package_downloads-4.2M%2B-7C3AED?style=flat-square&amp;labelColor=312E81&amp;logo=packagist&amp;logoColor=white"></a>
-<br/><br/>
 </div>
 
 <a href="https://github.com/stepanenko3/StandWithUkraine">
@@ -111,7 +107,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/talk-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/talk-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/talk-dark.svg">
-  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems." src="assets/talk-light.svg" width="100%">
+  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email: work.stpnnk@gmail.com. Telegram: @stepanenko3." src="assets/talk-light.svg" width="100%">
 </picture>
 
 <br/>
@@ -125,11 +121,9 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="https://www.buymeacoffee.com/stepanenko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-coffee-dark.svg"><img alt="Buy me a coffee" src="assets/btn-coffee-light.svg" height="48"></picture></a>
 </p>
 
-<p align="center"><sub>Email: <a href="mailto:work.stpnnk@gmail.com">work.stpnnk@gmail.com</a> · Telegram: <a href="https://t.me/stepanenko3">@stepanenko3</a></sub></p>
-
 ## 📦 Open source
 
-**4,168,521 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,168,886 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <p><a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-helpers-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-helpers-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: A toolbox of everyday helpers for Laravel apps." src="assets/pkg-laravel-helpers-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-command-runner-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-command-runner-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Run Artisan and shell commands straight from Nova." src="assets/pkg-nova-command-runner-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-json"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-json-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-json-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-json-dark.svg"><img alt="Nova JSON: Spread one JSON column across many validated Nova fields." src="assets/pkg-nova-json-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-system-resources-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-system-resources-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: Read CPU, RAM and disk usage of the host from Laravel." src="assets/pkg-laravel-system-resources-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-pagination-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-pagination-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Great pagination generator for Laravel" src="assets/pkg-laravel-pagination-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-cards-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock…" src="assets/pkg-nova-cards-light.svg" width="50%"></picture></a></p>
 
@@ -140,12 +134,12 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,195,479 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,215 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,347 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,963 | 27 |
-| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,996 | 13 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,500 | 12 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v4.5.1`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,195,554 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v4.1.3`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 366,294 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v1.11.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 163,353 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 143,964 | 27 |
+| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 80,999 | 13 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v1.2.2`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 80,595 | 12 |
 | **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v7.1.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,696 | 16 |
 | **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v2.0.2`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,557 | 10 |
 | **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v1.0.3`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Nova BooleanGroup advanced field based on native Nova field | 30,989 | 7 |
@@ -157,10 +151,10 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,689 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,595 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,511 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,952 | 6 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v1.3.5`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,414,747 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v1.1.1`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 171,601 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v1.0.4`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 171,528 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v1.3.3`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 137,977 | 6 |
 | **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v1.2.3`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>A convenient way to initialize your application | 801 | 5 |
 | **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v1.1.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Approve or reject any Eloquent model before it goes live. | 207 | 6 |
 | **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v1.4.3`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Take control over your Laravel app version | 177 | 5 |
@@ -180,8 +174,11 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ---
 
-<sub>☁️ Right now in Kyiv: <b>7°C</b>, feels like 5°C, overcast · sunrise 07:56 · sunset 15:56</sub>
+<a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
+  <img alt="Right now in Kyiv: 8°C, feels like 5°C, overcast. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Tue 22 Dec · 09:30 EET." src="assets/status-light.svg" width="100%">
+</picture>
+</a>
 
-<sub>This README rebuilds itself <b>every 3 hours</b> with GitHub Actions. Last refresh: Tuesday 22 December at 04:41 EET</sub>
-
-[![README build](https://img.shields.io/github/actions/workflow/status/stepanenko3/stepanenko3/main.yaml?style=flat-square&label=README%20build&labelColor=312E81&logo=githubactions&logoColor=white)](https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml)
+<p align="center"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2Fstepanenko3&amp;label=profile%20views&amp;labelColor=%23312E81&amp;countColor=%237C3AED&amp;style=flat-square"></p>

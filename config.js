@@ -50,7 +50,8 @@ export const talk = {
     headline: 'Building something that has to scale?',
     text: "I'm happy to talk architecture, platforms and hard problems. Email or Telegram work best.",
     command: 'ping artem --topic "your platform"',
-    reply: ['✓ message delivered', '→ architecture · platforms · SaaS', '→ based in Kyiv, Ukraine'],
+    // The addresses are shown here as text; the buttons under the card carry the links.
+    reply: ['✓ message delivered', `→ ${me.email}`, `→ t.me/${me.telegram}`],
 };
 
 // My own products in progress.

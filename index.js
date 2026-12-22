@@ -6,7 +6,7 @@ import fs from 'fs';
 import * as config from './config.js';
 import { fetchGitHub, fetchNpm, fetchPackagist, fetchWeather } from './lib/sources.js';
 import { brand, compact, renderActivity, renderHeader, renderPlatform, renderStats } from './lib/svg.js';
-import { renderAbout, renderButton, renderLayers, renderPackage, renderStack, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
+import { renderAbout, renderButton, renderLayers, renderPackage, renderStack, renderStatus, renderTalk, renderUkraine, renderWork } from './lib/cards.js';
 
 const CACHE = './data/cache.json';
 const { me } = config;
@@ -163,6 +163,23 @@ async function main() {
         ...(me.buymeacoffee ? [{ label: 'Buy me a coffee', logo: 'buymeacoffee', url: `https://www.buymeacoffee.com/${me.buymeacoffee}`, slug: 'coffee' }] : []),
     ];
 
+    // When this build ran and when the next scheduled one is due (cron: minute 17
+    // of every third UTC hour; Actions often starts a few minutes late).
+    const builtAt = new Date();
+    const nextRun = new Date(builtAt);
+    nextRun.setUTCSeconds(0, 0);
+    nextRun.setUTCMinutes(17);
+    while (nextRun <= builtAt || nextRun.getUTCHours() % 3) nextRun.setUTCHours(nextRun.getUTCHours() + 1);
+    const clock = date => date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: me.timeZone });
+    const status = {
+        weather,
+        city: 'Kyiv',
+        now: clock(builtAt),
+        refreshed: `${builtAt.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: me.timeZone })} · ${clock(builtAt)}`,
+        next: clock(nextRun),
+        zone: builtAt.toLocaleTimeString('en-GB', { timeZoneName: 'short', timeZone: me.timeZone }).split(' ').pop(),
+    };
+
     for (const theme of ['dark', 'light']) {
         // Every card has a wide version and a phone version (`-m-`), picked in the
         // README with a max-width media query.
@@ -182,6 +199,7 @@ async function main() {
         card('stack', o => renderStack({ groups: config.skills, also: config.alsoWorkedWith, focus: config.highlight.map(key => ({ key })) }, theme, o));
         card('about', o => renderAbout({ items: config.about }, theme, o));
         card('talk', o => renderTalk(config.talk, theme, o));
+        card('status', o => renderStatus(status, theme, o));
 
         for (const button of buttons) {
             fs.writeFileSync(`./assets/btn-${button.slug}-${theme}.svg`, renderButton(button, theme));
@@ -238,14 +256,12 @@ async function main() {
             ...contact,
             badge: badge({ key: contact.label, logo: contact.logo }, 'primary'),
         })),
-        weather: weather && { ...weather, city: 'Kyiv' },
-        followers: github?.followers ?? null,
         brand,
+        statusAlt: [
+            weather && `Right now in Kyiv: ${weather.temp}°C, feels like ${weather.feelsLike}°C, ${weather.description}. Sunrise ${weather.sunrise}, sunset ${weather.sunset}.`,
+            `This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: ${status.refreshed} ${status.zone}.`,
+        ].filter(Boolean).join(' '),
         hasActivity: Boolean(github?.calendar) || fs.existsSync('./assets/activity-light.svg'),
-        date: new Date().toLocaleDateString('en-GB', {
-            weekday: 'long', month: 'long', day: 'numeric',
-            hour: 'numeric', minute: 'numeric', timeZoneName: 'short', timeZone: me.timeZone,
-        }),
     };
 
     const template = fs.readFileSync('./main.mustache', 'utf8');

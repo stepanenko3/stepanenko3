@@ -24,22 +24,22 @@
   </defs>
   <rect x="0.5" y="0.5" width="359" height="729" rx="14" fill="url(#bg)" stroke="#ddd6fe"/>
 
-  <text x="24" y="38" class="kicker">▾ BUSINESS PROBLEM</text>
+  <text x="26.4" y="38" class="kicker">▾ BUSINESS PROBLEM</text>
   
-  <line x1="30" y1="46" x2="30" y2="690" stroke="#c4b5fd" stroke-width="2"/>
-  <line x1="30" y1="46" x2="30" y2="690" stroke="url(#accentV)" stroke-width="3" stroke-dasharray="0 2000">
-    <animate attributeName="stroke-dasharray" dur="9.4s" repeatCount="indefinite"
-      values="0 2000;51 2000;51 2000;152.5 2000;152.5 2000;263.5 2000;263.5 2000;365 2000;365 2000;466.5 2000;466.5 2000;577.5 2000;577.5 2000" keyTimes="0;0.0426;0.1011;0.1809;0.2394;0.3191;0.3777;0.4574;0.516;0.5957;0.6543;0.734;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.7979;0.8511;1"/>
+  <line x1="30" y1="46" x2="30" y2="688" stroke="#c4b5fd" stroke-width="2"/>
+  <line x1="30" y1="46" x2="30" y2="688" stroke="url(#accentV)" stroke-width="3" stroke-dasharray="0 2000">
+    <animate attributeName="stroke-dasharray" dur="10.3s" repeatCount="indefinite"
+      values="0 2000;51 2000;51 2000;152.5 2000;152.5 2000;263.5 2000;263.5 2000;365 2000;365 2000;466.5 2000;466.5 2000;577.5 2000;577.5 2000;642 2000;642 2000" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.9126;0.9612;1"/>
   </line>
   <g>
     <rect x="52" y="56" width="284" height="82" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="56" width="284" height="82" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0106;0.0426;0.1011;0.1543;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0097;0.0388;0.0922;0.1408;1"/>
     </rect>
     <circle cx="30" cy="97" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="97" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0106;0.0426;0.1011;0.1543;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0097;0.0388;0.0922;0.1408;1"/>
     </circle>
     <line x1="38" y1="97" x2="52" y2="97" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="82" class="title" style="font-size:15.5px">Product front-ends</text>
@@ -49,11 +49,11 @@
   <g>
     <rect x="52" y="148" width="284" height="101" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="148" width="284" height="101" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1489;0.1809;0.2394;0.2926;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1359;0.165;0.2184;0.267;1"/>
     </rect>
     <circle cx="30" cy="198.5" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="198.5" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1489;0.1809;0.2394;0.2926;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1359;0.165;0.2184;0.267;1"/>
     </circle>
     <line x1="38" y1="198.5" x2="52" y2="198.5" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="174" class="title" style="font-size:15.5px">Architecture</text>
@@ -64,11 +64,11 @@
   <g>
     <rect x="52" y="259" width="284" height="101" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="259" width="284" height="101" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2872;0.3191;0.3777;0.4309;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2621;0.2913;0.3447;0.3932;1"/>
     </rect>
     <circle cx="30" cy="309.5" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="309.5" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2872;0.3191;0.3777;0.4309;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2621;0.2913;0.3447;0.3932;1"/>
     </circle>
     <line x1="38" y1="309.5" x2="52" y2="309.5" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="285" class="title" style="font-size:15.5px">High-load backends</text>
@@ -79,11 +79,11 @@
   <g>
     <rect x="52" y="370" width="284" height="82" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="370" width="284" height="82" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4255;0.4574;0.516;0.5691;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3883;0.4175;0.4709;0.5194;1"/>
     </rect>
     <circle cx="30" cy="411" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="411" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4255;0.4574;0.516;0.5691;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3883;0.4175;0.4709;0.5194;1"/>
     </circle>
     <line x1="38" y1="411" x2="52" y2="411" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="396" class="title" style="font-size:15.5px">Multi-tenant SaaS</text>
@@ -93,11 +93,11 @@
   <g>
     <rect x="52" y="462" width="284" height="101" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="462" width="284" height="101" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5638;0.5957;0.6543;0.7074;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5146;0.5437;0.5971;0.6456;1"/>
     </rect>
     <circle cx="30" cy="512.5" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="512.5" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5638;0.5957;0.6543;0.7074;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5146;0.5437;0.5971;0.6456;1"/>
     </circle>
     <line x1="38" y1="512.5" x2="52" y2="512.5" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="488" class="title" style="font-size:15.5px">Kubernetes platforms</text>
@@ -108,11 +108,11 @@
   <g>
     <rect x="52" y="573" width="284" height="101" rx="10" fill="#ffffff" stroke="#e4defc"/>
     <rect x="52" y="573" width="284" height="101" rx="10" fill="#7c3aed" fill-opacity=".08" stroke="url(#accent)" stroke-width="1.5" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7021;0.734;0.7926;0.8457;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6408;0.6699;0.7233;0.7718;1"/>
     </rect>
     <circle cx="30" cy="623.5" r="6" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
     <circle cx="30" cy="623.5" r="6" fill="#7c3aed" opacity="0">
-      <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7021;0.734;0.7926;0.8457;1"/>
+      <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6408;0.6699;0.7233;0.7718;1"/>
     </circle>
     <line x1="38" y1="623.5" x2="52" y2="623.5" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 4"/>
     <text x="68" y="599" class="title" style="font-size:15.5px">Infrastructure</text>
@@ -121,13 +121,24 @@
     <text x="68" y="658" class="body" style="font-size:13.5px">observability</text>
   </g>
   <circle cx="30" cy="97" r="9" fill="#7c3aed" opacity="0" filter="url(#blur)">
-    <animate attributeName="cy" dur="9.4s" repeatCount="indefinite" values="97;97;97;198.5;198.5;309.5;309.5;411;411;512.5;512.5;623.5;623.5" keyTimes="0;0.0426;0.1011;0.1809;0.2394;0.3191;0.3777;0.4574;0.516;0.5957;0.6543;0.734;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;0.35;0.35;0;0" keyTimes="0;0.0426;0.7979;0.8511;1"/>
+    <animate attributeName="cy" dur="10.3s" repeatCount="indefinite" values="97;97;97;198.5;198.5;309.5;309.5;411;411;512.5;512.5;623.5;623.5;688;688" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0.35;0.35;0;0" keyTimes="0;0.0388;0.9126;0.9612;1"/>
   </circle>
   <circle cx="30" cy="97" r="4" fill="#fff" opacity="0">
-    <animate attributeName="cy" dur="9.4s" repeatCount="indefinite" values="97;97;97;198.5;198.5;309.5;309.5;411;411;512.5;512.5;623.5;623.5" keyTimes="0;0.0426;0.1011;0.1809;0.2394;0.3191;0.3777;0.4574;0.516;0.5957;0.6543;0.734;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
-    <animate attributeName="opacity" dur="9.4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.0426;0.7979;0.8511;1"/>
+    <animate attributeName="cy" dur="10.3s" repeatCount="indefinite" values="97;97;97;198.5;198.5;309.5;309.5;411;411;512.5;512.5;623.5;623.5;688;688" keyTimes="0;0.0388;0.0922;0.165;0.2184;0.2913;0.3447;0.4175;0.4709;0.5437;0.5971;0.6699;0.7233;0.7961;1" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.0388;0.9126;0.9612;1"/>
   </circle>
-  <text x="24" y="712" class="kicker" style="fill:#22c55e">✓ RUNNING SYSTEM</text>
+  <circle cx="30" cy="688" r="4" fill="none" stroke="#22c55e" stroke-width="2" opacity="0">
+    <animate attributeName="r" dur="10.3s" repeatCount="indefinite" values="4;4;18;18" keyTimes="0;0.7961;0.8835;1"/>
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.7;0;0" keyTimes="0;0.7951;0.7961;0.8835;1"/>
+  </circle>
+  <circle cx="30" cy="688" r="9" fill="#22c55e" opacity="0" filter="url(#blur)">
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.45;.45;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/>
+  </circle>
+  <circle cx="30" cy="688" r="4.5" fill="#22c55e" opacity="0">
+    <animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/>
+  </circle>
+  <text x="26.4" y="712" class="kicker" style="fill:#22c55e" opacity=".6">✓ RUNNING SYSTEM<animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values=".6;.6;1;1;.6;.6" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/></text>
+  <text x="26.4" y="712" class="kicker" style="fill:#22c55e" opacity="0" filter="url(#blur)">✓ RUNNING SYSTEM<animate attributeName="opacity" dur="10.3s" repeatCount="indefinite" values="0;0;.6;.6;0;0" keyTimes="0;0.7816;0.7961;0.9126;0.9612;1"/></text>
   
 </svg>

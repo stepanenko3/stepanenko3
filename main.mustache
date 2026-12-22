@@ -5,12 +5,6 @@
   <img alt="{{ me.firstName }} {{ me.lastName }} — {{ me.role }}" src="assets/header-light.svg" width="100%">
 </picture>
 <br/><br/>
-<a href="https://github.com/{{ me.username }}"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2F{{ me.username }}&amp;label=profile%20views&amp;labelColor=%23{{ brand.surface }}&amp;countColor=%23{{ brand.primary }}&amp;style=flat-square"></a>
-{{ #followers }}
-<a href="https://github.com/{{ me.username }}?tab=followers"><img alt="Followers" src="https://img.shields.io/badge/followers-{{ followers }}-{{ brand.primary }}?style=flat-square&amp;labelColor={{ brand.surface }}&amp;logo=github&amp;logoColor=white"></a>
-{{ /followers }}
-<a href="#-open-source"><img alt="Package downloads" src="https://img.shields.io/badge/package_downloads-{{ totalDownloads }}%2B-{{ brand.primary }}?style=flat-square&amp;labelColor={{ brand.surface }}&amp;logo=packagist&amp;logoColor=white"></a>
-<br/><br/>
 </div>
 
 <a href="https://github.com/{{ me.username }}/StandWithUkraine">
@@ -115,7 +109,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/talk-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/talk-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/talk-dark.svg">
-  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems." src="assets/talk-light.svg" width="100%">
+  <img alt="Building something that has to scale? I'm happy to talk architecture, platforms and hard problems. Email: {{ me.email }}. Telegram: @{{ me.telegram }}." src="assets/talk-light.svg" width="100%">
 </picture>
 
 <br/>
@@ -126,8 +120,6 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="{{{ url }}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-{{ slug }}-dark.svg"><img alt="{{ label }}" src="assets/btn-{{ slug }}-light.svg" height="48"></picture></a>
 {{ /buttons }}
 </p>
-
-<p align="center"><sub>Email: <a href="mailto:{{ me.email }}">{{ me.email }}</a> · Telegram: <a href="https://t.me/{{ me.telegram }}">@{{ me.telegram }}</a></sub></p>
 
 ## 📦 Open source
 
@@ -152,10 +144,11 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ---
 
-{{ #weather }}
-<sub>{{ emoji }} Right now in {{ city }}: <b>{{ temp }}°C</b>, feels like {{ feelsLike }}°C, {{ description }} · sunrise {{ sunrise }} · sunset {{ sunset }}</sub>
+<a href="https://github.com/{{ me.username }}/{{ me.username }}/actions/workflows/main.yaml">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
+  <img alt="{{ statusAlt }}" src="assets/status-light.svg" width="100%">
+</picture>
+</a>
 
-{{ /weather }}
-<sub>This README rebuilds itself <b>every 3 hours</b> with GitHub Actions. Last refresh: {{ date }}</sub>
-
-[![README build](https://img.shields.io/github/actions/workflow/status/{{ me.username }}/{{ me.username }}/main.yaml?style=flat-square&label=README%20build&labelColor={{ brand.surface }}&logo=githubactions&logoColor=white)](https://github.com/{{ me.username }}/{{ me.username }}/actions/workflows/main.yaml)
+<p align="center"><img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=github.com%2F{{ me.username }}&amp;label=profile%20views&amp;labelColor=%23{{ brand.surface }}&amp;countColor=%23{{ brand.primary }}&amp;style=flat-square"></p>

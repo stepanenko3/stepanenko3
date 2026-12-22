@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Right now in Kyiv: 8°C, feels like 5°C, overcast. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Tue 22 Dec · 09:40 EET.">
-  <title>Right now in Kyiv: 8°C, feels like 5°C, overcast. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Tue 22 Dec · 09:40 EET.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Right now in Kyiv: 8°C, feels like 5°C, overcast. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Tue 22 Dec · 09:41 EET.">
+  <title>Right now in Kyiv: 8°C, feels like 5°C, overcast. Sunrise 07:56, sunset 15:56. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Tue 22 Dec · 09:41 EET.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
@@ -38,10 +38,10 @@
   <path d="M338,124 A112,54 0 0 1 562,124" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
   <text x="338" y="144" class="mono" style="font-size:11.5px;fill:#4b5563">↑ 07:56</text>
   <text x="562" y="144" text-anchor="end" class="mono" style="font-size:11.5px;fill:#4b5563">15:56 ↓</text>
-  <path d="M338,124 A112,54 0 0 1 362.9597,90.0167" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="362.9597" cy="90.0167" r="14" fill="#fbbf24" opacity=".25" filter="url(#soft)"><animate attributeName="r" dur="3s" repeatCount="indefinite" values="11;16;11" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></circle>
-  <circle cx="362.9597" cy="90.0167" r="7" fill="#fbbf24"/>
-  <text x="450" y="144" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">now 09:40</text>
+  <path d="M338,124 A112,54 0 0 1 363.4228,89.7428" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="363.4228" cy="89.7428" r="14" fill="#fbbf24" opacity=".25" filter="url(#soft)"><animate attributeName="r" dur="3s" repeatCount="indefinite" values="11;16;11" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></circle>
+  <circle cx="363.4228" cy="89.7428" r="7" fill="#fbbf24"/>
+  <text x="450" y="144" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">now 09:41</text>
   <line x1="600" y1="28" x2="600" y2="132" stroke="#e4defc"/>
   <text x="624" y="38" class="kicker">AUTO-REFRESH</text>
   <circle cx="630" cy="69" r="5" fill="#22c55e"/>
@@ -51,6 +51,6 @@
   </circle>
   <text x="646" y="74" style="font-size:16px;font-weight:700;fill:#1e1b4b">every 3 hours</text>
   <text x="624" y="96" style="font-size:12.5px;fill:#4b5563">rebuilt by GitHub Actions</text>
-  <text x="624" y="124" class="mono" style="font-size:12px;fill:#5b6170">last <tspan style="fill:#1e1b4b">Tue 22 Dec · 09:40 EET</tspan></text>
+  <text x="624" y="124" class="mono" style="font-size:12px;fill:#5b6170">last <tspan style="fill:#1e1b4b">Tue 22 Dec · 09:41 EET</tspan></text>
   <text x="624" y="144" class="mono" style="font-size:12px;fill:#5b6170">next <tspan style="fill:#1e1b4b">~11:17</tspan></text>
 </svg>

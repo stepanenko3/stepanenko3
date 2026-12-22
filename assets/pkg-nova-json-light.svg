@@ -34,7 +34,7 @@
   <text x="83.96800000000002" y="128" class="body" style="font-size:12.5px">downloads</text>
   <text x="420" y="128" text-anchor="end" style="font-size:13px;fill:#4b5563">★ 42</text>
   <rect x="20" y="140" width="400" height="6" rx="3" fill="#ede9fe"/>
-  <clipPath id="fill"><rect x="20" y="140" width="203.5333" height="6" rx="3"/></clipPath>
+  <clipPath id="fill"><rect x="20" y="140" width="203.5332" height="6" rx="3"/></clipPath>
   <g clip-path="url(#fill)">
     <rect x="20" y="140" width="400" height="6" fill="url(#accent)"/>
     <rect x="-50" y="140" width="70" height="6" fill="url(#sheen)">

@@ -47,13 +47,13 @@
   </g>
   <g>
     <rect x="24" y="204" width="312" height="78" rx="10" fill="#ffffff" stroke="#e4defc"/>
-    <text x="40" y="242" class="value">20 613</text>
+    <text x="40" y="242" class="value">20 615</text>
     <text x="40" y="266" class="label" style="font-size:11px">внесків</text>
   </g>
   <text x="24" y="314" class="heading">Мови, якими пишу</text>
   <text x="336" y="314" text-anchor="end" class="updated">оновлено 23 груд. 2026 р.</text>
   <clipPath id="barclip"><rect x="24" y="328" width="312" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barclip)"><rect x="24" y="328" width="141.7495" height="10" fill="#7c3aed"/><rect x="165.7495" y="328" width="123.1545" height="10" fill="#c4b5fd"/><rect x="288.904" y="328" width="21.491" height="10" fill="#4f46e5"/><rect x="310.395" y="328" width="11.4025" height="10" fill="#a78bfa"/><rect x="321.7975" y="328" width="11.0758" height="10" fill="#312e81"/><rect x="332.8733" y="328" width="2.0072" height="10" fill="#818cf8"/>
+  <g clip-path="url(#barclip)"><rect x="24" y="328" width="141.7489" height="10" fill="#7c3aed"/><rect x="165.7489" y="328" width="123.1538" height="10" fill="#c4b5fd"/><rect x="288.9028" y="328" width="21.4909" height="10" fill="#4f46e5"/><rect x="310.3937" y="328" width="11.4039" height="10" fill="#a78bfa"/><rect x="321.7975" y="328" width="11.0758" height="10" fill="#312e81"/><rect x="332.8733" y="328" width="2.0072" height="10" fill="#818cf8"/>
     <rect x="-46" y="328" width="70" height="10" fill="url(#sheen)">
       <animate attributeName="x" dur="7s" begin="-4.5005s" repeatCount="indefinite" values="-46;336;336" keyTimes="0;0.35;1"/>
     </rect>

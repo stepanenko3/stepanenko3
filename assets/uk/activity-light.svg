@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="213.9811320754717" viewBox="0 0 900 213.9811320754717" role="img" aria-label="15298 contributions in the last year">
-  <title>15298 contributions in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="213.9811320754717" viewBox="0 0 900 213.9811320754717" role="img" aria-label="15300 contributions in the last year">
+  <title>15300 contributions in the last year</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/>
@@ -22,7 +22,7 @@
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="899" height="212.9811320754717" rx="14" fill="url(#bg)" stroke="#ddd6fe"/>
-  <text x="28" y="34"><tspan class="total">15 298</tspan><tspan class="caption" dx="10">внесків за останній рік</tspan></text>
+  <text x="28" y="34"><tspan class="total">15 300</tspan><tspan class="caption" dx="10">внесків за останній рік</tspan></text>
   <text x="92.566" y="58" class="axis">Січ</text><text x="153.6981" y="58" class="axis">Лют</text><text x="214.8302" y="58" class="axis">Бер</text><text x="291.2453" y="58" class="axis">Кві</text><text x="352.3774" y="58" class="axis">Тра</text><text x="428.7925" y="58" class="axis">Чер</text><text x="489.9245" y="58" class="axis">Лип</text><text x="551.0566" y="58" class="axis">Сер</text><text x="627.4717" y="58" class="axis">Вер</text><text x="688.6038" y="58" class="axis">Жов</text><text x="749.7358" y="58" class="axis">Лис</text><text x="826.1509" y="58" class="axis">Гру</text>
   <text x="28" y="91.566" class="axis">Пн</text><text x="28" y="122.1321" class="axis">Ср</text><text x="28" y="152.6981" class="axis">Пт</text>
   <g>
@@ -78,14 +78,14 @@
     <g><rect x="810.8679" y="66" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="810.8679" y="81.283" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="810.8679" y="96.566" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="810.8679" y="111.8491" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="810.8679" y="127.1321" width="12.283" height="12.283" rx="2.5" fill="#7c3aed"/><rect x="810.8679" y="142.4151" width="12.283" height="12.283" rx="2.5" fill="#4c1d95"/><rect x="810.8679" y="157.6981" width="12.283" height="12.283" rx="2.5" fill="#7c3aed"/></g>
     <g><rect x="826.1509" y="66" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="826.1509" y="81.283" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="826.1509" y="96.566" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="826.1509" y="111.8491" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="826.1509" y="127.1321" width="12.283" height="12.283" rx="2.5" fill="#7c3aed"/><rect x="826.1509" y="142.4151" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="826.1509" y="157.6981" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/></g>
     <g><rect x="841.434" y="66" width="12.283" height="12.283" rx="2.5" fill="#f1effa"/><rect x="841.434" y="81.283" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="841.434" y="96.566" width="12.283" height="12.283" rx="2.5" fill="#7c3aed"/><rect x="841.434" y="111.8491" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="841.434" y="127.1321" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="841.434" y="142.4151" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="841.434" y="157.6981" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/></g>
-    <g><rect x="856.717" y="66" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="856.717" y="81.283" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="856.717" y="96.566" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="856.717" y="111.8491" width="12.283" height="12.283" rx="2.5" fill="#f1effa"/></g>
+    <g><rect x="856.717" y="66" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="856.717" y="81.283" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/><rect x="856.717" y="96.566" width="12.283" height="12.283" rx="2.5" fill="#a78bfa"/><rect x="856.717" y="111.8491" width="12.283" height="12.283" rx="2.5" fill="#ddd6fe"/></g>
   </g>
   <g clip-path="url(#gridclip)">
     <rect y="64" width="90" height="107.9811" fill="url(#scan)" x="-32">
       <animate attributeName="x" values="-32;873;873" keyTimes="0;0.7;1" dur="7s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <text x="28" y="197.9811320754717" class="facts">найдовша серія 61 дн.   ·   поточна серія 9 дн.   ·   рекорд 13 лист.: 942</text>
+  <text x="28" y="197.9811320754717" class="facts">найдовша серія 61 дн.   ·   поточна серія 10 дн.   ·   рекорд 13 лист.: 942</text>
   <text x="757" y="197.9811320754717" text-anchor="end" class="axis">менше</text>
   <rect x="763" y="187.9811320754717" width="11" height="11" rx="2.5" fill="#f1effa"/><rect x="778" y="187.9811320754717" width="11" height="11" rx="2.5" fill="#ddd6fe"/><rect x="793" y="187.9811320754717" width="11" height="11" rx="2.5" fill="#a78bfa"/><rect x="808" y="187.9811320754717" width="11" height="11" rx="2.5" fill="#7c3aed"/><rect x="823" y="187.9811320754717" width="11" height="11" rx="2.5" fill="#4c1d95"/>
   <text x="872" y="197.9811320754717" text-anchor="end" class="axis">більше</text>

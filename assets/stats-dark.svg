@@ -47,13 +47,13 @@
   </g>
   <g>
     <rect x="712.8" y="24" width="159.2" height="78" rx="10" fill="#151033" stroke="#352b70"/>
-    <text x="728.8" y="62" class="value">20,612</text>
+    <text x="728.8" y="62" class="value">20,613</text>
     <text x="728.8" y="86" class="label">contributions</text>
   </g>
   <text x="28" y="134" class="heading">Languages I ship in</text>
-  <text x="872" y="134" text-anchor="end" class="updated">updated 22 Dec 2026</text>
+  <text x="872" y="134" text-anchor="end" class="updated">updated 23 Dec 2026</text>
   <clipPath id="barclip"><rect x="28" y="148" width="844" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barclip)"><rect x="28" y="148" width="383.2758" height="10" fill="#7c3aed"/><rect x="411.2758" y="148" width="333.3593" height="10" fill="#c4b5fd"/><rect x="744.6351" y="148" width="58.1332" height="10" fill="#4f46e5"/><rect x="802.7683" y="148" width="30.7924" height="10" fill="#a78bfa"/><rect x="833.5607" y="148" width="29.9804" height="10" fill="#312e81"/><rect x="863.5412" y="148" width="5.4332" height="10" fill="#818cf8"/>
+  <g clip-path="url(#barclip)"><rect x="28" y="148" width="383.4505" height="10" fill="#7c3aed"/><rect x="411.4505" y="148" width="333.1487" height="10" fill="#c4b5fd"/><rect x="744.5992" y="148" width="58.136" height="10" fill="#4f46e5"/><rect x="802.7352" y="148" width="30.8451" height="10" fill="#a78bfa"/><rect x="833.5803" y="148" width="29.9615" height="10" fill="#312e81"/><rect x="863.5418" y="148" width="5.4298" height="10" fill="#818cf8"/>
     <rect x="-42" y="148" width="70" height="10" fill="url(#sheen)">
       <animate attributeName="x" dur="7s" begin="-4.5005s" repeatCount="indefinite" values="-42;872;872" keyTimes="0;0.35;1"/>
     </rect>
@@ -66,9 +66,9 @@
     <circle cx="314.3333" cy="182" r="5" fill="#4f46e5"/>
     <text x="325.3333" y="186" class="lang">Vue <tspan class="share">6.9%</tspan></text>
     <circle cx="455" cy="182" r="5" fill="#a78bfa"/>
-    <text x="466" y="186" class="lang">JavaScript <tspan class="share">3.6%</tspan></text>
+    <text x="466" y="186" class="lang">JavaScript <tspan class="share">3.7%</tspan></text>
     <circle cx="595.6667" cy="182" r="5" fill="#312e81"/>
-    <text x="606.6667" y="186" class="lang">Swift <tspan class="share">3.6%</tspan></text>
+    <text x="606.6667" y="186" class="lang">Swift <tspan class="share">3.5%</tspan></text>
     <circle cx="736.3333" cy="182" r="5" fill="#818cf8"/>
     <text x="747.3333" y="186" class="lang">Python <tspan class="share">0.6%</tspan></text>
   </g>

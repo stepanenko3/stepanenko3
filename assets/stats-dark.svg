@@ -51,7 +51,7 @@
     <text x="728.8" y="86" class="label">contributions</text>
   </g>
   <text x="28" y="134" class="heading">Languages I ship in</text>
-  <text x="872" y="134" text-anchor="end" class="updated">updated 23 Dec 2026</text>
+  <text x="872" y="134" text-anchor="end" class="updated">updated 24 Dec 2026</text>
   <clipPath id="barclip"><rect x="28" y="148" width="844" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barclip)"><rect x="28" y="148" width="383.4491" height="10" fill="#7c3aed"/><rect x="411.4491" y="148" width="333.1469" height="10" fill="#c4b5fd"/><rect x="744.596" y="148" width="58.1356" height="10" fill="#4f46e5"/><rect x="802.7316" y="148" width="30.8489" height="10" fill="#a78bfa"/><rect x="833.5805" y="148" width="29.9613" height="10" fill="#312e81"/><rect x="863.5419" y="148" width="5.4298" height="10" fill="#818cf8"/>
     <rect x="-42" y="148" width="70" height="10" fill="url(#sheen)">

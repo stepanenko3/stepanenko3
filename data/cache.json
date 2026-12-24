@@ -4,42 +4,42 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 20615,
-    "contributionsThisYear": 15277,
+    "contributionsTotal": 20630,
+    "contributionsThisYear": 15292,
     "languages": [
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 0.45432353566406547
+        "share": 0.4545074522696269
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.3947238223739631
+        "share": 0.3945913376061224
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06888110138945451
+        "share": 0.06885397539396519
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.036550830076649186
+        "share": 0.03653856218714618
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.0354992164317643
+        "share": 0.03548730150497016
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.006433358332092769
+        "share": 0.006434439624982145
       }
     ],
     "calendar": {
-      "total": 15300,
+      "total": 15315,
       "weeks": [
         [
           {
@@ -2351,14 +2351,14 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "count": 2,
+            "count": 13,
             "level": 1
           },
           {
             "date": "2026-12-24",
             "weekday": 4,
-            "count": 0,
-            "level": 0
+            "count": 4,
+            "level": 1
           }
         ]
       ]
@@ -2575,21 +2575,21 @@
     "description": "overcast",
     "code": 3,
     "temp": 4,
-    "feelsLike": 1,
+    "feelsLike": 2,
     "sunrise": "07:57",
     "sunset": "15:58",
-    "fetchedAt": 1798075753605
+    "fetchedAt": 1798107857290
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
-      "downloads": 81711,
-      "monthly": 13141,
+      "downloads": 81745,
+      "monthly": 13175,
       "description": "This Laravel Nova package allows you to set menu state collapsed as default",
       "version": "v2.0.0"
     },
     "stepanenko3/nova-boolean-group-field": {
-      "downloads": 31000,
-      "monthly": 247,
+      "downloads": 31005,
+      "monthly": 252,
       "description": "Nova BooleanGroup advanced field based on native Nova field",
       "version": "v2.0.1"
     },
@@ -2612,8 +2612,8 @@
       "version": "v2.0.1"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 144178,
-      "monthly": 4041,
+      "downloads": 144198,
+      "monthly": 4061,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v4.1.0"
     },
@@ -2624,26 +2624,26 @@
       "version": "v8.0.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163608,
-      "monthly": 3127,
+      "downloads": 163627,
+      "monthly": 3146,
       "description": "A Laravel Nova info cards.",
       "version": "v2.1.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 367238,
-      "monthly": 14946,
+      "downloads": 367328,
+      "monthly": 15036,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v5.1.0"
     },
     "stepanenko3/nova-health": {
-      "downloads": 81042,
-      "monthly": 1038,
+      "downloads": 81051,
+      "monthly": 1047,
       "description": "Laravel Nova tool for checking healthy of your Laravel app",
       "version": "v2.0.1"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1198871,
-      "monthly": 36646,
+      "downloads": 1199038,
+      "monthly": 36813,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v5.0.0"
     },
@@ -2660,8 +2660,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 171961,
-      "monthly": 3201,
+      "downloads": 171980,
+      "monthly": 3220,
       "description": "Get OS resources from Laravel",
       "version": "v2.0.0"
     },
@@ -2678,8 +2678,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-pagination": {
-      "downloads": 171939,
-      "monthly": 4551,
+      "downloads": 171959,
+      "monthly": 4571,
       "description": "Great pagination generator for Laravel",
       "version": "v2.0.0"
     },
@@ -2696,8 +2696,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-log-viewer": {
-      "downloads": 138300,
-      "monthly": 4273,
+      "downloads": 138320,
+      "monthly": 4293,
       "description": "Fast and easy-to-use log viewer for your Laravel application",
       "version": "v2.1.0"
     },
@@ -2708,8 +2708,8 @@
       "version": "v3.0.0"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1416861,
-      "monthly": 23121,
+      "downloads": 1417023,
+      "monthly": 23283,
       "description": "Helpers for laravel",
       "version": "v2.0.0"
     },

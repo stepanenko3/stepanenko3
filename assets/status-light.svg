@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Right now in Kyiv: 3°C, feels like 0°C, light rain. Sunrise 07:57, sunset 15:58. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Fri 25 Dec · 03:21 EET.">
-  <title>Right now in Kyiv: 3°C, feels like 0°C, light rain. Sunrise 07:57, sunset 15:58. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Fri 25 Dec · 03:21 EET.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Right now in Kyiv: 2°C, feels like -1°C, light drizzle. Sunrise 07:57, sunset 15:58. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Fri 25 Dec · 12:34 EET.">
+  <title>Right now in Kyiv: 2°C, feels like -1°C, light drizzle. Sunrise 07:57, sunset 15:58. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Fri 25 Dec · 12:34 EET.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
@@ -32,18 +32,19 @@
       <circle cx="17" cy="23.6" r="8.8"/><circle cx="28" cy="17" r="11"/><circle cx="39" cy="23.6" r="8.8"/>
       <rect x="8.2" y="21.4" width="39.6" height="11" rx="5.5"/>
     </g></g>
-  <text x="96" y="96" style="font-size:34px;font-weight:800;fill:url(#accent);letter-spacing:-1px">3°C</text>
-  <text x="96" y="120" style="font-size:14px;fill:#1e1b4b">Light rain</text>
-  <text x="96" y="138" style="font-size:12.5px;fill:#4b5563">feels like 0°C</text>
+  <text x="96" y="96" style="font-size:34px;font-weight:800;fill:url(#accent);letter-spacing:-1px">2°C</text>
+  <text x="96" y="120" style="font-size:14px;fill:#1e1b4b">Light drizzle</text>
+  <text x="96" y="138" style="font-size:12.5px;fill:#4b5563">feels like -1°C</text>
   <line x1="300" y1="28" x2="300" y2="132" stroke="#e4defc"/>
   <text x="324" y="38" class="kicker">DAYLIGHT</text><text x="576" y="38" text-anchor="end" class="mono" style="font-size:11.5px;fill:#5b6170">8h 01m</text>
   <line x1="324" y1="124" x2="576" y2="124" stroke="#c4b5fd" stroke-width="1.5"/>
   <path d="M338,124 A112,54 0 0 1 562,124" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
   <text x="338" y="144" class="mono" style="font-size:11.5px;fill:#4b5563">↑ 07:57</text>
   <text x="562" y="144" text-anchor="end" class="mono" style="font-size:11.5px;fill:#4b5563">15:58 ↓</text>
-  <g opacity=".9"><mask id="moonarc-light"><rect x="439" y="57" width="22" height="22" fill="#fff"/><circle cx="454.95" cy="64.85" r="7.65" fill="#000"/></mask>
-    <circle cx="450" cy="68" r="9" fill="#fcd34d" mask="url(#moonarc-light)"/></g>
-  <text x="450" y="144" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">night · 03:21</text>
+  <path d="M338,124 A112,54 0 0 1 476.4481,71.5272" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="476.4481" cy="71.5272" r="14" fill="#fbbf24" opacity=".25" filter="url(#soft)"><animate attributeName="r" dur="3s" repeatCount="indefinite" values="11;16;11" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></circle>
+  <circle cx="476.4481" cy="71.5272" r="7" fill="#fbbf24"/>
+  <text x="450" y="144" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#5b6170">now 12:34</text>
   <line x1="600" y1="28" x2="600" y2="132" stroke="#e4defc"/>
   <text x="624" y="38" class="kicker">AUTO-REFRESH</text>
   <circle cx="630" cy="69" r="5" fill="#22c55e"/>
@@ -53,6 +54,6 @@
   </circle>
   <text x="646" y="74" style="font-size:16px;font-weight:700;fill:#1e1b4b">every 3 hours</text>
   <text x="624" y="96" style="font-size:12.5px;fill:#4b5563">rebuilt by GitHub Actions</text>
-  <text x="624" y="124" class="mono" style="font-size:12px;fill:#5b6170">last <tspan style="fill:#1e1b4b">Fri 25 Dec · 03:21 EET</tspan></text>
-  <text x="624" y="144" class="mono" style="font-size:12px;fill:#5b6170">next <tspan style="fill:#1e1b4b">~05:17</tspan></text>
+  <text x="624" y="124" class="mono" style="font-size:12px;fill:#5b6170">last <tspan style="fill:#1e1b4b">Fri 25 Dec · 12:34 EET</tspan></text>
+  <text x="624" y="144" class="mono" style="font-size:12px;fill:#5b6170">next <tspan style="fill:#1e1b4b">~14:17</tspan></text>
 </svg>

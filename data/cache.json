@@ -2583,19 +2583,19 @@
     }
   },
   "weather": {
-    "emoji": "☁️",
-    "description": "overcast",
-    "code": 3,
-    "temp": 0,
+    "emoji": "🌨",
+    "description": "snow grains",
+    "code": 77,
+    "temp": -1,
     "feelsLike": -4,
     "sunrise": "07:57",
     "sunset": "15:59",
-    "fetchedAt": 1798306853919
+    "fetchedAt": 1798321828091
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
-      "downloads": 82130,
-      "monthly": 12912,
+      "downloads": 82152,
+      "monthly": 12934,
       "description": "This Laravel Nova package allows you to set menu state collapsed as default",
       "version": "v2.0.0"
     },
@@ -2612,8 +2612,8 @@
       "version": "v3.0.0"
     },
     "stepanenko3/nova-media-field": {
-      "downloads": 18106,
-      "monthly": 40,
+      "downloads": 18108,
+      "monthly": 42,
       "description": "A Laravel Nova field for laravel-medilibrary.",
       "version": "v4.0.1"
     },
@@ -2624,26 +2624,26 @@
       "version": "v2.0.1"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 144372,
-      "monthly": 4004,
+      "downloads": 144377,
+      "monthly": 4009,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v4.1.0"
     },
     "stepanenko3/nova-filemanager": {
-      "downloads": 34836,
-      "monthly": 290,
+      "downloads": 34838,
+      "monthly": 292,
       "description": "File manager tool for Laravel Nova",
       "version": "v8.0.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163691,
-      "monthly": 2973,
+      "downloads": 163703,
+      "monthly": 2985,
       "description": "A Laravel Nova info cards.",
       "version": "v2.1.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 367820,
-      "monthly": 14123,
+      "downloads": 367849,
+      "monthly": 14152,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v5.1.0"
     },
@@ -2654,8 +2654,8 @@
       "version": "v2.0.1"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1200555,
-      "monthly": 36302,
+      "downloads": 1200583,
+      "monthly": 36330,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v5.0.0"
     },
@@ -2672,8 +2672,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 172038,
-      "monthly": 3041,
+      "downloads": 172050,
+      "monthly": 3053,
       "description": "Get OS resources from Laravel",
       "version": "v2.0.0"
     },
@@ -2690,8 +2690,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-pagination": {
-      "downloads": 172154,
-      "monthly": 4521,
+      "downloads": 172161,
+      "monthly": 4528,
       "description": "Great pagination generator for Laravel",
       "version": "v2.0.0"
     },
@@ -2708,8 +2708,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-log-viewer": {
-      "downloads": 138511,
-      "monthly": 4244,
+      "downloads": 138516,
+      "monthly": 4249,
       "description": "Fast and easy-to-use log viewer for your Laravel application",
       "version": "v2.1.0"
     },
@@ -2720,8 +2720,8 @@
       "version": "v3.0.0"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1418281,
-      "monthly": 22743,
+      "downloads": 1418324,
+      "monthly": 22786,
       "description": "Helpers for laravel",
       "version": "v2.0.0"
     },

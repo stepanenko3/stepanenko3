@@ -2586,11 +2586,11 @@
     "emoji": "☁️",
     "description": "overcast",
     "code": 3,
-    "temp": 1,
-    "feelsLike": -2,
+    "temp": 0,
+    "feelsLike": -3,
     "sunrise": "07:57",
     "sunset": "15:59",
-    "fetchedAt": 1798247519492
+    "fetchedAt": 1798279174810
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2726,8 +2726,8 @@
       "version": "v2.0.0"
     },
     "@stepanenko3/js-toast": {
-      "downloads": 851,
-      "monthly": 298,
+      "downloads": 861,
+      "monthly": 307,
       "settled": {
         "until": "2026-10-02",
         "downloads": 518
@@ -2736,8 +2736,8 @@
       "version": "2.0.0"
     },
     "vue3-nestable": {
-      "downloads": 97295,
-      "monthly": 5315,
+      "downloads": 97469,
+      "monthly": 5314,
       "settled": {
         "until": "2026-04-14",
         "downloads": 56806
@@ -2746,8 +2746,8 @@
       "version": "4.0.0"
     },
     "@stepanenko3/js-utils": {
-      "downloads": 1911,
-      "monthly": 389,
+      "downloads": 1921,
+      "monthly": 398,
       "settled": {
         "until": "2026-10-02",
         "downloads": 1451

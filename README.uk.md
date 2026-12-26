@@ -123,7 +123,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 
 ## 📦 Open source
 
-**4 183 526 завантажень** у **25 пакетах** для Laravel, Laravel Nova та JavaScript.
+**4 183 720 завантажень** у **25 пакетах** для Laravel, Laravel Nova та JavaScript.
 
 <p><a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-helpers-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-helpers-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: Набір щоденних хелперів для Laravel-застосунків." src="assets/uk/pkg-laravel-helpers-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-command-runner-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-command-runner-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Запуск Artisan- і shell-команд прямо з Nova." src="assets/uk/pkg-nova-command-runner-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-json"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-json-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-json-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-json-dark.svg"><img alt="Nova JSON: Одна JSON-колонка як набір окремих полів Nova з валідацією." src="assets/uk/pkg-nova-json-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-pagination-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-pagination-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Зручний генератор пагінації для Laravel." src="assets/uk/pkg-laravel-pagination-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-system-resources-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-system-resources-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: CPU, RAM і диск сервера прямо з Laravel." src="assets/uk/pkg-laravel-system-resources-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-cards-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ карток для дашборду: ресурси системи, SSL, версії, задачі за розкладом, світовий час…" src="assets/uk/pkg-nova-cards-light.svg" width="50%"></picture></a></p>
 
@@ -166,9 +166,9 @@ Filament або Nova, плюс мої власні open-source інструме�
 
 | Пакет | Завантаження | ★ |
 | :-- | --: | --: |
-| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** [`4.0.0`](https://www.npmjs.com/package/vue3-nestable)<br/>Простий ієрархічний список з drag &amp; drop як Vue-компонент. | 97 295 | 14 |
-| **[JS Utils](https://github.com/stepanenko3/js-utils)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-utils)<br/>Утиліти для JavaScript і TypeScript. | 1 911 | 5 |
-| **[JS Toast](https://github.com/stepanenko3/js-toast)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-toast)<br/>Тости-сповіщення для JavaScript і TypeScript. | 851 | 5 |
+| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** [`4.0.0`](https://www.npmjs.com/package/vue3-nestable)<br/>Простий ієрархічний список з drag &amp; drop як Vue-компонент. | 97 469 | 14 |
+| **[JS Utils](https://github.com/stepanenko3/js-utils)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-utils)<br/>Утиліти для JavaScript і TypeScript. | 1 921 | 5 |
+| **[JS Toast](https://github.com/stepanenko3/js-toast)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-toast)<br/>Тости-сповіщення для JavaScript і TypeScript. | 861 | 5 |
 
 </details>
 
@@ -177,7 +177,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/status-dark.svg">
-  <img alt="Зараз у Києві: 1°C, відчувається як -2°C, хмарно. Схід сонця 07:57, захід 15:59. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: сб, 26 груд. · 03:12 EET." src="assets/uk/status-light.svg" width="100%">
+  <img alt="Зараз у Києві: 0°C, відчувається як -3°C, хмарно. Схід сонця 07:57, захід 15:59. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: сб, 26 груд. · 11:59 EET." src="assets/uk/status-light.svg" width="100%">
 </picture>
 </a>
 

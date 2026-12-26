@@ -123,7 +123,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 📦 Open source
 
-**4,183,526 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,183,720 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <p><a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-helpers-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-helpers-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: A toolbox of everyday helpers for Laravel apps." src="assets/pkg-laravel-helpers-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-command-runner-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-command-runner-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Run Artisan and shell commands straight from Nova." src="assets/pkg-nova-command-runner-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-json"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-json-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-json-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-json-dark.svg"><img alt="Nova JSON: Spread one JSON column across many validated Nova fields." src="assets/pkg-nova-json-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-pagination-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-pagination-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Great pagination generator for Laravel" src="assets/pkg-laravel-pagination-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-system-resources-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-system-resources-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: Read CPU, RAM and disk usage of the host from Laravel." src="assets/pkg-laravel-system-resources-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-cards-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock…" src="assets/pkg-nova-cards-light.svg" width="50%"></picture></a></p>
 
@@ -166,9 +166,9 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** [`4.0.0`](https://www.npmjs.com/package/vue3-nestable)<br/>A simple drag &amp; drop hierarchical list made as a vue component. | 97,295 | 14 |
-| **[JS Utils](https://github.com/stepanenko3/js-utils)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-utils)<br/>Javascript and Typescript utils | 1,911 | 5 |
-| **[JS Toast](https://github.com/stepanenko3/js-toast)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-toast)<br/>Toasts for Javascript and Typescript | 851 | 5 |
+| **[Vue3 Nestable](https://github.com/stepanenko3/vue3-nestable)** [`4.0.0`](https://www.npmjs.com/package/vue3-nestable)<br/>A simple drag &amp; drop hierarchical list made as a vue component. | 97,469 | 14 |
+| **[JS Utils](https://github.com/stepanenko3/js-utils)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-utils)<br/>Javascript and Typescript utils | 1,921 | 5 |
+| **[JS Toast](https://github.com/stepanenko3/js-toast)** [`2.0.0`](https://www.npmjs.com/package/@stepanenko3/js-toast)<br/>Toasts for Javascript and Typescript | 861 | 5 |
 
 </details>
 
@@ -177,7 +177,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <img alt="Right now in Kyiv: 1°C, feels like -2°C, overcast. Sunrise 07:57, sunset 15:59. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sat 26 Dec · 03:12 EET." src="assets/status-light.svg" width="100%">
+  <img alt="Right now in Kyiv: 0°C, feels like -3°C, overcast. Sunrise 07:57, sunset 15:59. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sat 26 Dec · 11:59 EET." src="assets/status-light.svg" width="100%">
 </picture>
 </a>
 

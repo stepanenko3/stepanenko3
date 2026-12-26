@@ -10,7 +10,7 @@
 <a href="https://github.com/stepanenko3/StandWithUkraine">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/ukraine-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/ukraine-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/ukraine-dark.svg">
-  <img alt="Підтримайте Україну. 1 766-й день повномасштабної війни росії. Допоможіть Україні зараз." src="assets/uk/ukraine-light.svg" width="100%">
+  <img alt="Підтримайте Україну. 1 767-й день повномасштабної війни росії. Допоможіть Україні зараз." src="assets/uk/ukraine-light.svg" width="100%">
 </picture>
 </a>
 
@@ -123,7 +123,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 
 ## 📦 Open source
 
-**4 182 982 завантажень** у **25 пакетах** для Laravel, Laravel Nova та JavaScript.
+**4 183 526 завантажень** у **25 пакетах** для Laravel, Laravel Nova та JavaScript.
 
 <p><a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-helpers-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-helpers-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: Набір щоденних хелперів для Laravel-застосунків." src="assets/uk/pkg-laravel-helpers-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-command-runner-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-command-runner-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Запуск Artisan- і shell-команд прямо з Nova." src="assets/uk/pkg-nova-command-runner-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-json"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-json-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-json-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-json-dark.svg"><img alt="Nova JSON: Одна JSON-колонка як набір окремих полів Nova з валідацією." src="assets/uk/pkg-nova-json-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-pagination-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-pagination-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Зручний генератор пагінації для Laravel." src="assets/uk/pkg-laravel-pagination-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-laravel-system-resources-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-laravel-system-resources-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: CPU, RAM і диск сервера прямо з Laravel." src="assets/uk/pkg-laravel-system-resources-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/pkg-nova-cards-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/pkg-nova-cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ карток для дашборду: ресурси системи, SSL, версії, задачі за розкладом, світовий час…" src="assets/uk/pkg-nova-cards-light.svg" width="50%"></picture></a></p>
 
@@ -134,12 +134,12 @@ Filament або Nova, плюс мої власні open-source інструме�
 
 | Пакет | Завантаження | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v5.0.0`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Запуск Artisan- і shell-команд прямо з Nova. | 1 200 108 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v5.1.0`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Одна JSON-колонка як набір окремих полів Nova з валідацією. | 367 679 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ карток для дашборду: ресурси системи, SSL, версії, задачі за розкладом, світовий час… | 163 672 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v4.1.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>Інструмент Laravel Nova для перегляду й контролю всіх лог-файлів. | 144 272 | 27 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Розділи меню Nova згорнуті за замовчуванням. | 81 988 | 12 |
-| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Перевірки здоровʼя Laravel-застосунку всередині Nova. | 81 065 | 13 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v5.0.0`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Запуск Artisan- і shell-команд прямо з Nova. | 1 200 286 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v5.1.0`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Одна JSON-колонка як набір окремих полів Nova з валідацією. | 367 742 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ карток для дашборду: ресурси системи, SSL, версії, задачі за розкладом, світовий час… | 163 681 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v4.1.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>Інструмент Laravel Nova для перегляду й контролю всіх лог-файлів. | 144 289 | 27 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Розділи меню Nova згорнуті за замовчуванням. | 82 055 | 12 |
+| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Перевірки здоровʼя Laravel-застосунку всередині Nova. | 81 067 | 13 |
 | **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v8.0.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>Файловий менеджер для Nova. | 34 836 | 16 |
 | **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>Розширене Markdown-поле на основі стандартного. | 31 578 | 10 |
 | **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Розширене поле BooleanGroup на основі стандартного поля Nova. | 31 005 | 7 |
@@ -151,10 +151,10 @@ Filament або Nova, плюс мої власні open-source інструме�
 
 | Пакет | Завантаження | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>Набір щоденних хелперів для Laravel-застосунків. | 1 417 773 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Зручний генератор пагінації для Laravel. | 172 045 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>CPU, RAM і диск сервера прямо з Laravel. | 172 021 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Швидкий і простий переглядач логів для Laravel-застосунку. | 138 403 | 6 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>Набір щоденних хелперів для Laravel-застосунків. | 1 417 933 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Зручний генератор пагінації для Laravel. | 172 065 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>CPU, RAM і диск сервера прямо з Laravel. | 172 030 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Швидкий і простий переглядач логів для Laravel-застосунку. | 138 422 | 6 |
 | **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>Зручний спосіб ініціалізувати застосунок. | 803 | 5 |
 | **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Схвалення чи відхилення будь-якої Eloquent-моделі перед публікацією. | 209 | 6 |
 | **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Керування версією Laravel-застосунку. | 179 | 5 |
@@ -177,7 +177,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/status-dark.svg">
-  <img alt="Зараз у Києві: 1°C, відчувається як -2°C, хмарно. Схід сонця 07:57, захід 15:58. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: пт, 25 груд. · 20:43 EET." src="assets/uk/status-light.svg" width="100%">
+  <img alt="Зараз у Києві: 1°C, відчувається як -2°C, хмарно. Схід сонця 07:57, захід 15:59. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: сб, 26 груд. · 03:12 EET." src="assets/uk/status-light.svg" width="100%">
 </picture>
 </a>
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="181" height="226" viewBox="0 -6 181 226" role="img" aria-label="Laravel System Resources v2.0.0: CPU, RAM і диск сервера прямо з Laravel. 172,021 downloads, 7 stars.">
-  <title>Laravel System Resources v2.0.0: CPU, RAM і диск сервера прямо з Laravel. 172,021 downloads, 7 stars.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="226" viewBox="0 -6 181 226" role="img" aria-label="Laravel System Resources v2.0.0: CPU, RAM і диск сервера прямо з Laravel. 172,030 downloads, 7 stars.">
+  <title>Laravel System Resources v2.0.0: CPU, RAM і диск сервера прямо з Laravel. 172,030 downloads, 7 stars.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/>
@@ -34,7 +34,7 @@
   <text x="13" y="180" style="font-size:19px;font-weight:800;fill:url(#accent)">172K</text>
   <text x="163" y="180" text-anchor="end" style="font-size:12.5px;fill:#4b5563">★ 7</text>
   <rect x="13" y="192" width="150" height="6" rx="3" fill="#ede9fe"/>
-  <clipPath id="fill"><rect x="13" y="192" width="52.2491" height="6" rx="3"/></clipPath>
+  <clipPath id="fill"><rect x="13" y="192" width="52.2475" height="6" rx="3"/></clipPath>
   <g clip-path="url(#fill)">
     <rect x="13" y="192" width="150" height="6" fill="url(#accent)"/>
     <rect x="-57" y="192" width="70" height="6" fill="url(#sheen)">

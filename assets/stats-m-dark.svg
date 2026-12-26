@@ -47,13 +47,13 @@
   </g>
   <g>
     <rect x="24" y="204" width="312" height="78" rx="10" fill="#151033" stroke="#352b70"/>
-    <text x="40" y="242" class="value">21,100</text>
+    <text x="40" y="242" class="value">21,102</text>
     <text x="40" y="266" class="label" style="font-size:11px">contributions</text>
   </g>
   <text x="24" y="314" class="heading">Languages I ship in</text>
-  <text x="336" y="314" text-anchor="end" class="updated">updated 25 Dec 2026</text>
+  <text x="336" y="314" text-anchor="end" class="updated">updated 26 Dec 2026</text>
   <clipPath id="barclip"><rect x="24" y="328" width="312" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#barclip)"><rect x="24" y="328" width="137.009" height="10" fill="#7c3aed"/><rect x="161.009" y="328" width="129.5068" height="10" fill="#c4b5fd"/><rect x="290.5158" y="328" width="20.7482" height="10" fill="#4f46e5"/><rect x="311.264" y="328" width="11.0161" height="10" fill="#a78bfa"/><rect x="322.2801" y="328" width="10.6936" height="10" fill="#312e81"/><rect x="332.9737" y="328" width="2" height="10" fill="#818cf8"/>
+  <g clip-path="url(#barclip)"><rect x="24" y="328" width="137.009" height="10" fill="#7c3aed"/><rect x="161.009" y="328" width="129.5067" height="10" fill="#c4b5fd"/><rect x="290.5158" y="328" width="20.7482" height="10" fill="#4f46e5"/><rect x="311.264" y="328" width="11.016" height="10" fill="#a78bfa"/><rect x="322.2801" y="328" width="10.6936" height="10" fill="#312e81"/><rect x="332.9737" y="328" width="2" height="10" fill="#818cf8"/>
     <rect x="-46" y="328" width="70" height="10" fill="url(#sheen)">
       <animate attributeName="x" dur="7s" begin="-4.5005s" repeatCount="indefinite" values="-46;336;336" keyTimes="0;0.35;1"/>
     </rect>

@@ -4,42 +4,42 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 21491,
-    "contributionsThisYear": 16153,
+    "contributionsTotal": 21493,
+    "contributionsThisYear": 16155,
     "languages": [
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 0.42903977172377594
+        "share": 0.42903645170890264
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.4285092587369692
+        "share": 0.42851368107234694
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06502185402134279
+        "share": 0.06502135086630527
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.03453405463837306
+        "share": 0.034533787405397025
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.03343336238056044
+        "share": 0.033433103665010774
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.006080997237328597
+        "share": 0.00608095018108206
       }
     ],
     "calendar": {
-      "total": 16176,
+      "total": 16178,
       "weeks": [
         [
           {
@@ -2333,8 +2333,8 @@
           {
             "date": "2026-12-27",
             "weekday": 0,
-            "count": 0,
-            "level": 0
+            "count": 2,
+            "level": 1
           }
         ]
       ]
@@ -2547,25 +2547,25 @@
     }
   },
   "weather": {
-    "emoji": "☁️",
-    "description": "overcast",
-    "code": 3,
+    "emoji": "🌫",
+    "description": "fog",
+    "code": 45,
     "temp": -1,
     "feelsLike": -4,
     "sunrise": "07:58",
     "sunset": "16:00",
-    "fetchedAt": 1798350355056
+    "fetchedAt": 1798377476422
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
-      "downloads": 82181,
-      "monthly": 12696,
+      "downloads": 82188,
+      "monthly": 12703,
       "description": "This Laravel Nova package allows you to set menu state collapsed as default",
       "version": "v2.0.0"
     },
     "stepanenko3/nova-boolean-group-field": {
-      "downloads": 31005,
-      "monthly": 189,
+      "downloads": 31006,
+      "monthly": 190,
       "description": "Nova BooleanGroup advanced field based on native Nova field",
       "version": "v2.0.1"
     },
@@ -2576,8 +2576,8 @@
       "version": "v3.0.0"
     },
     "stepanenko3/nova-media-field": {
-      "downloads": 18108,
-      "monthly": 36,
+      "downloads": 18112,
+      "monthly": 40,
       "description": "A Laravel Nova field for laravel-medilibrary.",
       "version": "v4.0.1"
     },
@@ -2588,44 +2588,44 @@
       "version": "v2.0.1"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 144383,
-      "monthly": 3926,
+      "downloads": 144403,
+      "monthly": 3946,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v4.1.0"
     },
     "stepanenko3/nova-filemanager": {
-      "downloads": 34838,
-      "monthly": 288,
+      "downloads": 34842,
+      "monthly": 292,
       "description": "File manager tool for Laravel Nova",
       "version": "v8.0.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163717,
-      "monthly": 2956,
+      "downloads": 163758,
+      "monthly": 2997,
       "description": "A Laravel Nova info cards.",
       "version": "v2.1.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 367869,
-      "monthly": 13740,
+      "downloads": 367893,
+      "monthly": 13764,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v5.1.0"
     },
     "stepanenko3/nova-health": {
-      "downloads": 81087,
-      "monthly": 943,
+      "downloads": 81088,
+      "monthly": 944,
       "description": "Laravel Nova tool for checking healthy of your Laravel app",
       "version": "v2.0.1"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1200606,
-      "monthly": 35838,
+      "downloads": 1200640,
+      "monthly": 35872,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v5.0.0"
     },
     "stepanenko3/nova-settings": {
-      "downloads": 26801,
-      "monthly": 689,
+      "downloads": 26802,
+      "monthly": 690,
       "description": "This Laravel Nova settings tool based on env, using nativ nova fields and resources",
       "version": "v2.0.1"
     },
@@ -2636,8 +2636,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 172064,
-      "monthly": 3024,
+      "downloads": 172105,
+      "monthly": 3065,
       "description": "Get OS resources from Laravel",
       "version": "v2.0.0"
     },
@@ -2654,8 +2654,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-pagination": {
-      "downloads": 172170,
-      "monthly": 4440,
+      "downloads": 172197,
+      "monthly": 4467,
       "description": "Great pagination generator for Laravel",
       "version": "v2.0.0"
     },
@@ -2672,8 +2672,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-log-viewer": {
-      "downloads": 138525,
-      "monthly": 4166,
+      "downloads": 138548,
+      "monthly": 4189,
       "description": "Fast and easy-to-use log viewer for your Laravel application",
       "version": "v2.1.0"
     },
@@ -2684,14 +2684,14 @@
       "version": "v3.0.0"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1418356,
-      "monthly": 22268,
+      "downloads": 1418444,
+      "monthly": 22356,
       "description": "Helpers for laravel",
       "version": "v2.0.0"
     },
     "@stepanenko3/js-toast": {
-      "downloads": 861,
-      "monthly": 307,
+      "downloads": 864,
+      "monthly": 309,
       "settled": {
         "until": "2026-10-02",
         "downloads": 518
@@ -2700,8 +2700,8 @@
       "version": "2.0.0"
     },
     "vue3-nestable": {
-      "downloads": 97469,
-      "monthly": 5314,
+      "downloads": 97559,
+      "monthly": 5232,
       "settled": {
         "until": "2026-04-14",
         "downloads": 56806
@@ -2710,8 +2710,8 @@
       "version": "4.0.0"
     },
     "@stepanenko3/js-utils": {
-      "downloads": 1921,
-      "monthly": 398,
+      "downloads": 1923,
+      "monthly": 399,
       "settled": {
         "until": "2026-10-02",
         "downloads": 1451

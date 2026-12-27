@@ -177,7 +177,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/status-dark.svg">
-  <img alt="Зараз у Києві: -1°C, відчувається як -4°C, туман. Схід сонця 07:58, захід 16:00. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: нд, 27 груд. · 15:18 EET." src="assets/uk/status-light.svg" width="100%">
+  <img alt="Зараз у Києві: -1°C, відчувається як -3°C, туман. Схід сонця 07:58, захід 16:00. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: нд, 27 груд. · 21:47 EET." src="assets/uk/status-light.svg" width="100%">
 </picture>
 </a>
 

@@ -4,42 +4,42 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 21493,
-    "contributionsThisYear": 16155,
+    "contributionsTotal": 21636,
+    "contributionsThisYear": 16298,
     "languages": [
-      {
-        "name": "TypeScript",
-        "color": "#3178c6",
-        "share": 0.42903645170890264
-      },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.42851368107234694
+        "share": 0.4313058901456555
+      },
+      {
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "share": 0.42683788052149296
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06502135086630527
+        "share": 0.06468815291071964
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.034533787405397025
+        "share": 0.0344000073262407
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.033433103665010774
+        "share": 0.03326177775987895
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.00608095018108206
+        "share": 0.006083245343121025
       }
     ],
     "calendar": {
-      "total": 16178,
+      "total": 16321,
       "weeks": [
         [
           {
@@ -2313,19 +2313,19 @@
           {
             "date": "2026-12-24",
             "weekday": 4,
-            "count": 215,
+            "count": 233,
             "level": 2
           },
           {
             "date": "2026-12-25",
             "weekday": 5,
-            "count": 109,
-            "level": 1
+            "count": 159,
+            "level": 2
           },
           {
             "date": "2026-12-26",
             "weekday": 6,
-            "count": 37,
+            "count": 83,
             "level": 1
           }
         ],
@@ -2333,7 +2333,7 @@
           {
             "date": "2026-12-27",
             "weekday": 0,
-            "count": 2,
+            "count": 31,
             "level": 1
           }
         ]
@@ -2551,10 +2551,10 @@
     "description": "fog",
     "code": 45,
     "temp": -1,
-    "feelsLike": -4,
+    "feelsLike": -3,
     "sunrise": "07:58",
     "sunset": "16:00",
-    "fetchedAt": 1798377476422
+    "fetchedAt": 1798400865101
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {

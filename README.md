@@ -10,7 +10,7 @@
 <a href="https://github.com/stepanenko3/StandWithUkraine">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/ukraine-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/ukraine-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ukraine-dark.svg">
-  <img alt="Stand with Ukraine. Day 1,768 of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
+  <img alt="Stand with Ukraine. Day 1,769 of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
 </picture>
 </a>
 
@@ -177,7 +177,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <img alt="Right now in Kyiv: -1°C, feels like -3°C, fog. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sun 27 Dec · 21:47 EET." src="assets/status-light.svg" width="100%">
+  <img alt="Right now in Kyiv: -1°C, feels like -3°C, light snow. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Mon 28 Dec · 03:06 EET." src="assets/status-light.svg" width="100%">
 </picture>
 </a>
 

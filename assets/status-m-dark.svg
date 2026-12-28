@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460" role="img" aria-label="Right now in Kyiv: -1°C, feels like -3°C, fog. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sun 27 Dec · 21:47 EET.">
-  <title>Right now in Kyiv: -1°C, feels like -3°C, fog. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sun 27 Dec · 21:47 EET.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460" role="img" aria-label="Right now in Kyiv: -1°C, feels like -3°C, light snow. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Mon 28 Dec · 03:06 EET.">
+  <title>Right now in Kyiv: -1°C, feels like -3°C, light snow. Sunrise 07:58, sunset 16:00. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Mon 28 Dec · 03:06 EET.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f0c24"/><stop offset="1" stop-color="#1a1442"/>
@@ -22,12 +22,18 @@
   <rect x="0.5" y="0.5" width="359" height="459" rx="14" fill="url(#bg)" stroke="#2e2560"/>
 
   <text x="24" y="38" class="kicker">KYIV · RIGHT NOW</text>
-  <g transform="translate(24,60)"><g fill="#d4cff5">
-      <circle cx="18" cy="18" r="8"/><circle cx="28" cy="12" r="10"/><circle cx="38" cy="18" r="8"/>
-      <rect x="10" y="16" width="36" height="10" rx="5"/>
-    </g><line x1="8" y1="34" x2="46" y2="34" stroke="#8f89c4" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" values="0 0;3 0;0 0" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></line><line x1="11" y1="41" x2="43" y2="41" stroke="#8f89c4" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" values="0 0;-3 0;0 0" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></line><line x1="14" y1="48" x2="40" y2="48" stroke="#8f89c4" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" values="0 0;3 0;0 0" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/></line></g>
+  <g transform="translate(24,60)"><g><circle cx="16" cy="36" r="2.2" fill="#e0e7ff"/>
+      <animateTransform attributeName="transform" type="translate" dur="2.4s" begin="0s" repeatCount="indefinite" values="0 0;0 12"/>
+      <animate attributeName="opacity" dur="2.4s" begin="0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.7;1"/></g><g><circle cx="27" cy="35" r="2.2" fill="#e0e7ff"/>
+      <animateTransform attributeName="transform" type="translate" dur="2.4s" begin="-0.8s" repeatCount="indefinite" values="0 0;0 12"/>
+      <animate attributeName="opacity" dur="2.4s" begin="-0.8s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.7;1"/></g><g><circle cx="38" cy="37" r="2.2" fill="#e0e7ff"/>
+      <animateTransform attributeName="transform" type="translate" dur="2.4s" begin="-1.6s" repeatCount="indefinite" values="0 0;0 12"/>
+      <animate attributeName="opacity" dur="2.4s" begin="-1.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.15;0.7;1"/></g><g fill="#d4cff5">
+      <circle cx="17" cy="23.6" r="8.8"/><circle cx="28" cy="17" r="11"/><circle cx="39" cy="23.6" r="8.8"/>
+      <rect x="8.2" y="21.4" width="39.6" height="11" rx="5.5"/>
+    </g></g>
   <text x="96" y="96" style="font-size:34px;font-weight:800;fill:url(#accent);letter-spacing:-1px">-1°C</text>
-  <text x="96" y="120" style="font-size:14px;fill:#f5f3ff">Fog</text>
+  <text x="96" y="120" style="font-size:14px;fill:#f5f3ff">Light snow</text>
   <text x="96" y="138" style="font-size:12.5px;fill:#a9a6c9">feels like -3°C</text>
   <line x1="24" y1="166" x2="336" y2="166" stroke="#352b70"/>
   <text x="24" y="190" class="kicker">DAYLIGHT</text><text x="336" y="190" text-anchor="end" class="mono" style="font-size:11.5px;fill:#8f8cb5">8h 02m</text>
@@ -37,7 +43,7 @@
   <text x="322" y="292" text-anchor="end" class="mono" style="font-size:11.5px;fill:#a9a6c9">16:00 ↓</text>
   <g opacity=".9"><mask id="moonarc-dark"><rect x="169" y="209" width="22" height="22" fill="#fff"/><circle cx="184.95" cy="216.85" r="7.65" fill="#000"/></mask>
     <circle cx="180" cy="220" r="9" fill="#fcd34d" mask="url(#moonarc-dark)"/></g>
-  <text x="180" y="292" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#8f8cb5">night · 21:47</text>
+  <text x="180" y="292" text-anchor="middle" class="mono" style="font-size:11.5px;fill:#8f8cb5">night · 03:06</text>
   <line x1="24" y1="322" x2="336" y2="322" stroke="#352b70"/>
   <text x="24" y="346" class="kicker">AUTO-REFRESH</text>
   <circle cx="30" cy="371" r="5" fill="#22c55e"/>
@@ -47,6 +53,6 @@
   </circle>
   <text x="46" y="376" style="font-size:16px;font-weight:700;fill:#f5f3ff">every 3 hours</text>
   <text x="24" y="398" style="font-size:12.5px;fill:#a9a6c9">rebuilt by GitHub Actions</text>
-  <text x="24" y="426" class="mono" style="font-size:12px;fill:#8f8cb5">last <tspan style="fill:#f5f3ff">Sun 27 Dec · 21:47 EET</tspan></text>
-  <text x="24" y="446" class="mono" style="font-size:12px;fill:#8f8cb5">next <tspan style="fill:#f5f3ff">~23:17</tspan></text>
+  <text x="24" y="426" class="mono" style="font-size:12px;fill:#8f8cb5">last <tspan style="fill:#f5f3ff">Mon 28 Dec · 03:06 EET</tspan></text>
+  <text x="24" y="446" class="mono" style="font-size:12px;fill:#8f8cb5">next <tspan style="fill:#f5f3ff">~05:17</tspan></text>
 </svg>

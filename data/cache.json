@@ -39,7 +39,7 @@
       }
     ],
     "calendar": {
-      "total": 16321,
+      "total": 16305,
       "weeks": [
         [
           {
@@ -2335,6 +2335,12 @@
             "weekday": 0,
             "count": 31,
             "level": 1
+          },
+          {
+            "date": "2026-12-28",
+            "weekday": 1,
+            "count": 0,
+            "level": 0
           }
         ]
       ]
@@ -2547,14 +2553,14 @@
     }
   },
   "weather": {
-    "emoji": "🌫",
-    "description": "fog",
-    "code": 45,
+    "emoji": "🌨",
+    "description": "light snow",
+    "code": 71,
     "temp": -1,
     "feelsLike": -3,
     "sunrise": "07:58",
     "sunset": "16:00",
-    "fetchedAt": 1798400865101
+    "fetchedAt": 1798419984137
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {

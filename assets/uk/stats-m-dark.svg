@@ -51,7 +51,7 @@
     <text x="40" y="266" class="label" style="font-size:11px">внесків</text>
   </g>
   <text x="24" y="314" class="heading">Мови, якими пишу</text>
-  <text x="336" y="314" text-anchor="end" class="updated">оновлено 27 груд. 2026 р.</text>
+  <text x="336" y="314" text-anchor="end" class="updated">оновлено 28 груд. 2026 р.</text>
   <clipPath id="barclip"><rect x="24" y="328" width="312" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barclip)"><rect x="24" y="328" width="134.5674" height="10" fill="#7c3aed"/><rect x="158.5674" y="328" width="133.1734" height="10" fill="#c4b5fd"/><rect x="291.7409" y="328" width="20.1827" height="10" fill="#4f46e5"/><rect x="311.9236" y="328" width="10.7328" height="10" fill="#a78bfa"/><rect x="322.6564" y="328" width="10.3777" height="10" fill="#312e81"/><rect x="333.034" y="328" width="2" height="10" fill="#818cf8"/>
     <rect x="-46" y="328" width="70" height="10" fill="url(#sheen)">

@@ -10,7 +10,7 @@
 <a href="https://github.com/stepanenko3/StandWithUkraine">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/ukraine-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/ukraine-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/ukraine-dark.svg">
-  <img alt="Підтримайте Україну. 1 769-й день повномасштабної війни росії. Допоможіть Україні зараз." src="assets/uk/ukraine-light.svg" width="100%">
+  <img alt="Підтримайте Україну. 1 770-й день повномасштабної війни росії. Допоможіть Україні зараз." src="assets/uk/ukraine-light.svg" width="100%">
 </picture>
 </a>
 
@@ -177,7 +177,7 @@ Filament або Nova, плюс мої власні open-source інструме�
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/uk/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/uk/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/uk/status-dark.svg">
-  <img alt="Зараз у Києві: 0°C, відчувається як -3°C, снігова крупа. Схід сонця 07:58, захід 16:00. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: пн, 28 груд. · 13:30 EET." src="assets/uk/status-light.svg" width="100%">
+  <img alt="Зараз у Києві: 0°C, відчувається як -3°C, невеликий сніг. Схід сонця 07:58, захід 16:01. Цей README оновлюється сам кожні 3 години через GitHub Actions. Останнє оновлення: вт, 29 груд. · 00:29 EET." src="assets/uk/status-light.svg" width="100%">
 </picture>
 </a>
 

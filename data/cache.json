@@ -4,42 +4,42 @@
     "stars": 405,
     "forks": 127,
     "publicRepos": 40,
-    "contributionsTotal": 21884,
-    "contributionsThisYear": 16546,
+    "contributionsTotal": 22351,
+    "contributionsThisYear": 17013,
     "languages": [
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "share": 0.44313962411821534
+        "share": 0.44040584193132243
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 0.41806388055119287
+        "share": 0.420431847678145
       },
       {
         "name": "Vue",
         "color": "#41b883",
-        "share": 0.06335843528813191
+        "share": 0.06353070146388912
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 0.03352241635792678
+        "share": 0.034031831381418104
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 0.03257805485149802
+        "share": 0.03237707687257351
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "share": 0.005984906336006164
+        "share": 0.0060030462857098964
       }
     ],
     "calendar": {
-      "total": 16553,
+      "total": 17020,
       "weeks": [
         [
           {
@@ -2257,7 +2257,7 @@
           {
             "date": "2026-12-15",
             "weekday": 2,
-            "count": 272,
+            "count": 303,
             "level": 3
           },
           {
@@ -2301,52 +2301,52 @@
           {
             "date": "2026-12-22",
             "weekday": 2,
-            "count": 322,
-            "level": 3
+            "count": 444,
+            "level": 4
           },
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "count": 242,
+            "count": 327,
             "level": 3
           },
           {
             "date": "2026-12-24",
             "weekday": 4,
-            "count": 247,
+            "count": 323,
             "level": 3
           },
           {
             "date": "2026-12-25",
             "weekday": 5,
-            "count": 159,
+            "count": 219,
             "level": 2
           },
           {
             "date": "2026-12-26",
             "weekday": 6,
-            "count": 83,
-            "level": 1
+            "count": 162,
+            "level": 2
           }
         ],
         [
           {
             "date": "2026-12-27",
             "weekday": 0,
-            "count": 128,
+            "count": 129,
             "level": 2
           },
           {
             "date": "2026-12-28",
             "weekday": 1,
-            "count": 23,
+            "count": 26,
             "level": 1
           },
           {
             "date": "2026-12-29",
             "weekday": 2,
-            "count": 0,
-            "level": 0
+            "count": 10,
+            "level": 1
           }
         ]
       ]
@@ -2555,6 +2555,10 @@
       "macshot": {
         "stars": 0,
         "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription."
+      },
+      "mh2p-cluster": {
+        "stars": 0,
+        "description": "CarPlay and Android Auto map in the Audi virtual cockpit (MH2p), installed from an SD card. Based on fifthBro/mh2p-cluster."
       }
     }
   },
@@ -2562,11 +2566,11 @@
     "emoji": "☁️",
     "description": "overcast",
     "code": 3,
-    "temp": 0,
-    "feelsLike": -3,
+    "temp": 2,
+    "feelsLike": -1,
     "sunrise": "07:58",
     "sunset": "16:01",
-    "fetchedAt": 1798528087599
+    "fetchedAt": 1798564626014
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2702,8 +2706,8 @@
       "version": "v2.0.0"
     },
     "@stepanenko3/js-toast": {
-      "downloads": 869,
-      "monthly": 312,
+      "downloads": 873,
+      "monthly": 315,
       "settled": {
         "until": "2026-10-02",
         "downloads": 518
@@ -2712,8 +2716,8 @@
       "version": "2.0.0"
     },
     "vue3-nestable": {
-      "downloads": 97681,
-      "monthly": 5087,
+      "downloads": 97881,
+      "monthly": 5233,
       "settled": {
         "until": "2026-04-14",
         "downloads": 56806
@@ -2722,8 +2726,8 @@
       "version": "4.0.0"
     },
     "@stepanenko3/js-utils": {
-      "downloads": 1933,
-      "monthly": 407,
+      "downloads": 1951,
+      "monthly": 422,
       "settled": {
         "until": "2026-10-02",
         "downloads": 1451

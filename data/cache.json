@@ -2559,37 +2559,37 @@
     }
   },
   "weather": {
-    "emoji": "🌨",
-    "description": "light snow",
-    "code": 71,
+    "emoji": "☁️",
+    "description": "overcast",
+    "code": 3,
     "temp": 0,
     "feelsLike": -3,
     "sunrise": "07:58",
     "sunset": "16:01",
-    "fetchedAt": 1798496938166
+    "fetchedAt": 1798528087599
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
-      "downloads": 82283,
-      "monthly": 12744,
+      "downloads": 82366,
+      "monthly": 12756,
       "description": "This Laravel Nova package allows you to set menu state collapsed as default",
       "version": "v2.0.0"
     },
     "stepanenko3/nova-boolean-group-field": {
-      "downloads": 31026,
-      "monthly": 198,
+      "downloads": 31041,
+      "monthly": 211,
       "description": "Nova BooleanGroup advanced field based on native Nova field",
       "version": "v2.0.1"
     },
     "stepanenko3/nova-markdown": {
-      "downloads": 31588,
-      "monthly": 177,
+      "downloads": 31589,
+      "monthly": 178,
       "description": "Nova Markdown advanced field",
       "version": "v3.0.0"
     },
     "stepanenko3/nova-media-field": {
-      "downloads": 18119,
-      "monthly": 47,
+      "downloads": 18127,
+      "monthly": 55,
       "description": "A Laravel Nova field for laravel-medilibrary.",
       "version": "v4.0.1"
     },
@@ -2600,38 +2600,38 @@
       "version": "v2.0.1"
     },
     "stepanenko3/nova-logs-tool": {
-      "downloads": 144438,
-      "monthly": 3920,
+      "downloads": 144522,
+      "monthly": 3980,
       "description": "A Laravel Nova tool to manage and keep track of each one of your logs files.",
       "version": "v4.1.0"
     },
     "stepanenko3/nova-filemanager": {
-      "downloads": 34866,
-      "monthly": 304,
+      "downloads": 34878,
+      "monthly": 312,
       "description": "File manager tool for Laravel Nova",
       "version": "v8.0.1"
     },
     "stepanenko3/nova-cards": {
-      "downloads": 163833,
-      "monthly": 3012,
+      "downloads": 163928,
+      "monthly": 3014,
       "description": "A Laravel Nova info cards.",
       "version": "v2.1.0"
     },
     "stepanenko3/nova-json": {
-      "downloads": 368123,
-      "monthly": 13894,
+      "downloads": 368481,
+      "monthly": 14088,
       "description": "Nova json field to spread a json column throughout multiple fields.",
       "version": "v5.1.0"
     },
     "stepanenko3/nova-health": {
-      "downloads": 81107,
-      "monthly": 940,
+      "downloads": 81122,
+      "monthly": 950,
       "description": "Laravel Nova tool for checking healthy of your Laravel app",
       "version": "v2.0.1"
     },
     "stepanenko3/nova-command-runner": {
-      "downloads": 1201072,
-      "monthly": 36144,
+      "downloads": 1202562,
+      "monthly": 37453,
       "description": "Laravel Nova tool for running Artisan and bash(shell) commands.",
       "version": "v5.0.0"
     },
@@ -2648,8 +2648,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-system-resources": {
-      "downloads": 172196,
-      "monthly": 3098,
+      "downloads": 172293,
+      "monthly": 3102,
       "description": "Get OS resources from Laravel",
       "version": "v2.0.0"
     },
@@ -2666,8 +2666,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-pagination": {
-      "downloads": 172245,
-      "monthly": 4442,
+      "downloads": 172342,
+      "monthly": 4508,
       "description": "Great pagination generator for Laravel",
       "version": "v2.0.0"
     },
@@ -2684,8 +2684,8 @@
       "version": "v2.0.0"
     },
     "stepanenko3/laravel-log-viewer": {
-      "downloads": 138589,
-      "monthly": 4169,
+      "downloads": 138674,
+      "monthly": 4227,
       "description": "Fast and easy-to-use log viewer for your Laravel application",
       "version": "v2.1.0"
     },
@@ -2696,8 +2696,8 @@
       "version": "v3.0.0"
     },
     "stepanenko3/laravel-helpers": {
-      "downloads": 1418882,
-      "monthly": 22549,
+      "downloads": 1419436,
+      "monthly": 22845,
       "description": "Helpers for laravel",
       "version": "v2.0.0"
     },

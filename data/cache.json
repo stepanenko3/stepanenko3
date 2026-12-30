@@ -2569,14 +2569,14 @@
     }
   },
   "weather": {
-    "emoji": "⛅️",
-    "description": "partly cloudy",
-    "code": 2,
+    "emoji": "☁️",
+    "description": "overcast",
+    "code": 3,
     "temp": 2,
     "feelsLike": -1,
     "sunrise": "07:58",
     "sunset": "16:02",
-    "fetchedAt": 1798587588146
+    "fetchedAt": 1798612100601
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {

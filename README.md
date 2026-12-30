@@ -177,7 +177,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <img alt="Right now in Kyiv: 2°C, feels like -1°C, partly cloudy. Sunrise 07:58, sunset 16:02. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Wed 30 Dec · 01:39 EET." src="assets/status-light.svg" width="100%">
+  <img alt="Right now in Kyiv: 2°C, feels like -1°C, overcast. Sunrise 07:58, sunset 16:02. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Wed 30 Dec · 08:28 EET." src="assets/status-light.svg" width="100%">
 </picture>
 </a>
 

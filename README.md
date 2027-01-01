@@ -10,7 +10,7 @@
 <a href="https://github.com/stepanenko3/StandWithUkraine">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/ukraine-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/ukraine-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ukraine-dark.svg">
-  <img alt="Stand with Ukraine. Day 1,773 of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
+  <img alt="Stand with Ukraine. Day 1,774 of Russia's full-scale war. Help Ukraine now." src="assets/ukraine-light.svg" width="100%">
 </picture>
 </a>
 
@@ -123,7 +123,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 ## 📦 Open source
 
-**4,200,665 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
+**4,201,025 downloads** across **25 packages** for Laravel, Laravel Nova and JavaScript.
 
 <p><a href="https://github.com/stepanenko3/laravel-helpers"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-helpers-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-helpers-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-helpers-dark.svg"><img alt="Laravel Helpers: A toolbox of everyday helpers for Laravel apps." src="assets/pkg-laravel-helpers-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-command-runner"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-command-runner-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-command-runner-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-command-runner-dark.svg"><img alt="Nova Command Runner: Run Artisan and shell commands straight from Nova." src="assets/pkg-nova-command-runner-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-json"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-json-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-json-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-json-dark.svg"><img alt="Nova JSON: Spread one JSON column across many validated Nova fields." src="assets/pkg-nova-json-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-system-resources"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-system-resources-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-system-resources-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-system-resources-dark.svg"><img alt="Laravel System Resources: Read CPU, RAM and disk usage of the host from Laravel." src="assets/pkg-laravel-system-resources-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/laravel-pagination"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-laravel-pagination-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-laravel-pagination-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-laravel-pagination-dark.svg"><img alt="Laravel Pagination: Great pagination generator for Laravel" src="assets/pkg-laravel-pagination-light.svg" width="50%"></picture></a><a href="https://github.com/stepanenko3/nova-cards"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/pkg-nova-cards-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/pkg-nova-cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pkg-nova-cards-dark.svg"><img alt="Nova Cards: 15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock…" src="assets/pkg-nova-cards-light.svg" width="50%"></picture></a></p>
 
@@ -134,27 +134,27 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v5.0.0`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,206,160 | 36 |
-| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v5.1.0`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 369,816 | 42 |
-| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 164,377 | 33 |
-| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v4.1.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 144,817 | 27 |
-| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 82,670 | 12 |
-| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 81,229 | 13 |
-| **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v8.0.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,891 | 16 |
+| **[Nova Command Runner](https://github.com/stepanenko3/nova-command-runner)** [`v5.0.0`](https://packagist.org/packages/stepanenko3/nova-command-runner)<br/>Run Artisan and shell commands straight from Nova. | 1,206,243 | 36 |
+| **[Nova JSON](https://github.com/stepanenko3/nova-json)** [`v5.1.0`](https://packagist.org/packages/stepanenko3/nova-json)<br/>Spread one JSON column across many validated Nova fields. | 369,958 | 42 |
+| **[Nova Cards](https://github.com/stepanenko3/nova-cards)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/nova-cards)<br/>15+ dashboard cards: system resources, SSL, versions, scheduled jobs, world clock… | 164,385 | 33 |
+| **[Nova Logs Tool](https://github.com/stepanenko3/nova-logs-tool)** [`v4.1.0`](https://packagist.org/packages/stepanenko3/nova-logs-tool)<br/>A Laravel Nova tool to manage and keep track of each one of your logs files. | 144,820 | 27 |
+| **[Nova Menu Collapsed](https://github.com/stepanenko3/nova-menu-collapsed)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/nova-menu-collapsed)<br/>Collapse Nova menu sections by default. | 82,682 | 12 |
+| **[Nova Health](https://github.com/stepanenko3/nova-health)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-health)<br/>Health checks of your Laravel app inside Nova. | 81,239 | 13 |
+| **[Nova Filemanager](https://github.com/stepanenko3/nova-filemanager)** [`v8.0.1`](https://packagist.org/packages/stepanenko3/nova-filemanager)<br/>A file manager tool for Nova. | 34,892 | 16 |
 | **[Nova Markdown](https://github.com/stepanenko3/nova-markdown)** [`v3.0.0`](https://packagist.org/packages/stepanenko3/nova-markdown)<br/>An extended Markdown field based on the native one. | 31,590 | 10 |
 | **[Nova Boolean Group Field](https://github.com/stepanenko3/nova-boolean-group-field)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-boolean-group-field)<br/>Nova BooleanGroup advanced field based on native Nova field | 31,062 | 7 |
 | **[Nova Settings](https://github.com/stepanenko3/nova-settings)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-settings)<br/>App settings managed with native Nova fields. | 26,840 | 33 |
-| **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** [`v4.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field)<br/>A Nova field for spatie/laravel-medialibrary. | 18,139 | 18 |
+| **[Nova Media Field](https://github.com/stepanenko3/nova-media-field)** [`v4.0.1`](https://packagist.org/packages/stepanenko3/nova-media-field)<br/>A Nova field for spatie/laravel-medialibrary. | 18,140 | 18 |
 | **[Nova Image Tags](https://github.com/stepanenko3/nova-image-tags)** [`v2.0.1`](https://packagist.org/packages/stepanenko3/nova-image-tags)<br/>An image tags picker field for Nova. | 161 | 7 |
 
 <h4>Laravel</h4>
 
 | Package | Downloads | ★ |
 | :-- | --: | --: |
-| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,421,981 | 7 |
-| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 172,733 | 7 |
-| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 172,666 | 7 |
-| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 138,982 | 6 |
+| **[Laravel Helpers](https://github.com/stepanenko3/laravel-helpers)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-helpers)<br/>A toolbox of everyday helpers for Laravel apps. | 1,422,064 | 7 |
+| **[Laravel System Resources](https://github.com/stepanenko3/laravel-system-resources)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-system-resources)<br/>Read CPU, RAM and disk usage of the host from Laravel. | 172,741 | 7 |
+| **[Laravel Pagination](https://github.com/stepanenko3/laravel-pagination)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-pagination)<br/>Great pagination generator for Laravel | 172,671 | 7 |
+| **[Laravel Log Viewer](https://github.com/stepanenko3/laravel-log-viewer)** [`v2.1.0`](https://packagist.org/packages/stepanenko3/laravel-log-viewer)<br/>Fast and easy-to-use log viewer for your Laravel application | 138,986 | 6 |
 | **[Laravel Initializer](https://github.com/stepanenko3/laravel-initializer)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-initializer)<br/>A convenient way to initialize your application | 803 | 5 |
 | **[Laravel Moderation](https://github.com/stepanenko3/laravel-moderation)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-moderation)<br/>Approve or reject any Eloquent model before it goes live. | 209 | 6 |
 | **[Laravel Version](https://github.com/stepanenko3/laravel-version)** [`v2.0.0`](https://packagist.org/packages/stepanenko3/laravel-version)<br/>Take control over your Laravel app version | 179 | 5 |
@@ -177,7 +177,7 @@ Draw the domain boundaries, untangle the modules step by step and pull out servi
 <a href="https://github.com/stepanenko3/stepanenko3/actions/workflows/main.yaml">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/status-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/status-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <img alt="Right now in Kyiv: 6°C, feels like 2°C, light rain. Sunrise 07:58, sunset 16:04. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Fri 1 Jan · 19:25 EET." src="assets/status-light.svg" width="100%">
+  <img alt="Right now in Kyiv: 6°C, feels like 4°C, light rain. Sunrise 07:58, sunset 16:05. This README rebuilds itself every 3 hours with GitHub Actions. Last refresh: Sat 2 Jan · 01:38 EET." src="assets/status-light.svg" width="100%">
 </picture>
 </a>
 

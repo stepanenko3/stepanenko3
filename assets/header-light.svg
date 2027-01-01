@@ -70,7 +70,7 @@
         <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5" calcMode="discrete"/>
       </rect>
     </g>
-  <text x="48" y="236" class="sans footer">Kyiv, Ukraine  ·  10+ years in production  ·  4.2M+ package downloads</text>
+  <text x="48" y="236" class="sans footer">Kyiv, Ukraine  ·  11+ years in production  ·  4.2M+ package downloads</text>
 
   <g>
   <rect x="560" y="40" width="312" height="190" rx="12" fill="#ffffff" stroke="#e4defc"/>

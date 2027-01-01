@@ -70,7 +70,7 @@
         <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5" calcMode="discrete"/>
       </rect>
     </g>
-  <text x="48" y="236" class="sans footer">Київ, Україна  ·  10+ років у продакшені  ·  4.2M+ завантажень пакетів</text>
+  <text x="48" y="236" class="sans footer">Київ, Україна  ·  11+ років у продакшені  ·  4.2M+ завантажень пакетів</text>
 
   <g>
   <rect x="560" y="40" width="312" height="190" rx="12" fill="#151033" stroke="#352b70"/>

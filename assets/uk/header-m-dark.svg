@@ -71,7 +71,7 @@
         <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5" calcMode="discrete"/>
       </rect>
     </g>
-  <text x="24" y="212" class="sans footer">Київ, Україна  ·  10+ років у продакшені</text>
+  <text x="24" y="212" class="sans footer">Київ, Україна  ·  11+ років у продакшені</text>
   <text x="24" y="230" class="sans footer">4.2M+ завантажень пакетів</text>
 
   <g transform="translate(-536,208)">

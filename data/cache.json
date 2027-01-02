@@ -2587,14 +2587,14 @@
     }
   },
   "weather": {
-    "emoji": "⛅️",
-    "description": "partly cloudy",
-    "code": 2,
-    "temp": 4,
-    "feelsLike": 3,
+    "emoji": "☁️",
+    "description": "overcast",
+    "code": 3,
+    "temp": 7,
+    "feelsLike": 4,
     "sunrise": "07:58",
     "sunset": "16:05",
-    "fetchedAt": 1798870601005
+    "fetchedAt": 1798898017087
   },
   "packages": {
     "stepanenko3/nova-menu-collapsed": {
@@ -2730,8 +2730,8 @@
       "version": "v2.0.0"
     },
     "@stepanenko3/js-toast": {
-      "downloads": 882,
-      "monthly": 320,
+      "downloads": 883,
+      "monthly": 317,
       "settled": {
         "until": "2026-10-02",
         "downloads": 518
@@ -2740,8 +2740,8 @@
       "version": "2.0.0"
     },
     "vue3-nestable": {
-      "downloads": 98292,
-      "monthly": 5003,
+      "downloads": 98372,
+      "monthly": 4887,
       "settled": {
         "until": "2026-04-14",
         "downloads": 56806
@@ -2750,8 +2750,8 @@
       "version": "4.0.0"
     },
     "@stepanenko3/js-utils": {
-      "downloads": 1965,
-      "monthly": 420,
+      "downloads": 1967,
+      "monthly": 405,
       "settled": {
         "until": "2026-10-02",
         "downloads": 1451
